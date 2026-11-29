@@ -1,0 +1,60 @@
+{
+  "slug": "corma",
+  "checked": "Nov 29, 2026",
+  "depth": "full",
+  "founded": 2025,
+  "hq": "Tel Aviv, Israel and San Francisco, CA",
+  "headcount_est": {
+    "value": "~25 (Calcalist, Nov 2026); 20 at Aug 2026 launch",
+    "as_of": "Aug-Nov 2026",
+    "source": "https://www.calcalistech.com/ctechnews/article/bjiqapu0me"
+  },
+  "leadership": [
+    {
+      "name": "Alon Pluda",
+      "title": "Co-founder & CEO (Unit 8200 alum; co-founder and ex-CTO of Miggo Security)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://corma.ai/blog/three-months-in"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-08",
+      "amount": "$60M",
+      "valuation": null,
+      "lead": "Sequoia Capital (with Khosla Ventures, Coatue)",
+      "source": "https://www.calcalistech.com/ctechnews/article/h1cwzhvigg"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-11",
+      "amount": "$125M",
+      "valuation": "$1B",
+      "lead": "NEA (with Sequoia, Khosla Ventures, Coatue)",
+      "source": "https://corma.ai/blog/three-months-in"
+    }
+  ],
+  "total_raised": "$185M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Raised $125M Series A at $1B valuation led by NEA; total funding $185M",
+      "url": "https://corma.ai/blog/three-months-in"
+    },
+    {
+      "date": "2026-08",
+      "headline": "Emerged from stealth with $60M seed led by Sequoia; working with Fortune 100/500 firms",
+      "url": "https://www.calcalistech.com/ctechnews/article/h1cwzhvigg"
+    }
+  ],
+  "competitors": [
+    "7AI",
+    "Dropzone AI",
+    "Torq",
+    "Google Security (Gemini agents)",
+    "Microsoft Security Copilot"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "runta",
+  "checked": "Nov 29, 2026",
+  "depth": "full",
+  "founded": 2025,
+  "hq": "San Mateo / San Francisco Bay Area, CA (plus Singapore office)",
+  "headcount_est": {
+    "value": "~7 (LinkedIn, Nov 2026); CEO said ~10 in Aug 2026",
+    "as_of": "Aug-Nov 2026",
+    "source": "https://linkedin.com/company/runtahq"
+  },
+  "leadership": [
+    {
+      "name": "Guanlan Dai",
+      "title": "Founder & CEO (ex-Cloudflare edge tech lead, ex-Kong core proxy lead)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://runta.com/about/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-07",
+      "amount": "$20M",
+      "valuation": "$100M+ post-money (reported by The Information)",
+      "lead": "Andreessen Horowitz (Martin Casado); angels Jeff Dean, Fei-Fei Li, Ali Ghodsi, Ram Shriram, Thomas Wolf",
+      "source": "https://runta.com/blog/runta-the-execution-layer-for-agents"
+    }
+  ],
+  "total_raised": "$20M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Released FrontierHarness Eval v1.1; 27,280 agent eval trials run on Runta runtimes",
+      "url": "https://linkedin.com/company/runtahq"
+    },
+    {
+      "date": "2026-08",
+      "headline": "CEO interview: ~10-person team, orders in the hundreds of thousands of dollars",
+      "url": "https://elsewhere.news/en/crossing/infrarunta"
+    },
+    {
+      "date": "2026-07",
+      "headline": "Raised $20M seed led by a16z's Martin Casado at a reported $100M+ post-money",
+      "url": "https://a16z.com/announcement/investing-in-runta/"
+    }
+  ],
+  "competitors": [
+    "E2B",
+    "Modal",
+    "Daytona",
+    "Cloud provider sandboxes (AWS, Cloudflare)",
+    "Model-lab agent runtimes"
+  ]
+}

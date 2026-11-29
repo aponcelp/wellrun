@@ -44950,5 +44950,159 @@
    }
   ],
   "hiring_locations": []
+ },
+ {
+  "name": "Runta",
+  "slug": "runta",
+  "site": "https://runta.com",
+  "careers_url": "https://jobs.ashbyhq.com/runta",
+  "what_they_do": "Secure runtimes that run, govern and record what AI agents do",
+  "problem": "Companies can't hand agents real work without risking leaked credentials, runaway token spend and actions they can't see or undo",
+  "industry": "AI agent infrastructure / runtime security",
+  "stage": "Seed",
+  "last_round": "$20M",
+  "last_round_date": "Jul 2026",
+  "lead_investors": "Andreessen Horowitz (Martin Casado)",
+  "total_open_roles": "4",
+  "ops_roles": "",
+  "hiring_trend": "Tiny team: ~7-10 staff (LinkedIn 6 → 7 since Sep 2026); 4 engineering roles open, Singapore office opened",
+  "headcount": "~7-10",
+  "latest_news": "Raised $20M seed led by a16z's Martin Casado at a reported $100M+ post-money",
+  "latest_news_date": "Jul 2026",
+  "latest_news_url": "https://runta.com/blog/runta-the-execution-layer-for-agents",
+  "traction": "Early: CEO says orders in the hundreds of thousands of dollars; design-partner stage",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes: approved by Alfredo Nov 29, 2026; private a16z-backed seed, AI-infra heavy and engineering-only hiring so far",
+  "is_new": true,
+  "last_checked": "Nov 29, 2026",
+  "engine": "None yet",
+  "distance": "Unproven",
+  "distance_why": "Strong systems team and a16z backing, but no named customers yet; clouds and model labs ship sandboxes too.",
+  "distance_sources": [
+   {
+    "label": "a16z: Investing in Runta (Jul 2026)",
+    "url": "https://a16z.com/announcement/investing-in-runta/"
+   },
+   {
+    "label": "Runta: the execution layer for agents (Jul 2026)",
+    "url": "https://runta.com/blog/runta-the-execution-layer-for-agents"
+   }
+  ],
+  "hiring_locations": [
+   "San Mateo"
+  ]
+ },
+ {
+  "name": "Corma",
+  "slug": "corma",
+  "site": "https://corma.ai",
+  "careers_url": "https://corma.ai/join",
+  "what_they_do": "Cyber-trained foundation models deployed as an AI security workforce inside enterprise security teams",
+  "problem": "Security teams can't keep up as AI makes attacks faster and cheaper; too much defensive work goes undone",
+  "industry": "Cybersecurity / AI security agents",
+  "stage": "Series A",
+  "last_round": "$125M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "NEA",
+  "total_open_roles": "n.a.",
+  "ops_roles": "",
+  "hiring_trend": "~20 staff at Aug 2026 launch → ~25 by Nov 2026 (Calcalist); no public job board, general apply form for researchers/engineers",
+  "headcount": "~25",
+  "latest_news": "Raised $125M Series A at $1B valuation led by NEA, three months after leaving stealth",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://corma.ai/blog/three-months-in",
+  "traction": "Production deployments at Fortune 100/500 firms; server capacity up 24x; revenue undisclosed",
+  "red_flags": "Watch (not scored): CEO Alon Pluda left his prior startup Miggo Security after a dispute with co-founders (reported settled).",
+  "red_flags_sources": [
+   {
+    "label": "Globes: Corma raises $125m at $1b valuation (Nov 2026)",
+    "url": "https://en.globes.co.il/en/article-defensive-ai-agents-co-corma-raises-125-million-at-1b-valuation-1001563580"
+   }
+  ],
+  "score": "2.75",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes: approved by Alfredo Nov 29, 2026; private Israeli-US AI security lab (Tel Aviv + SF), research-heavy hiring",
+  "is_new": true,
+  "last_checked": "Nov 29, 2026",
+  "engine": "Data",
+  "distance": "Unproven",
+  "distance_why": "Own cyber models and fast Fortune 500 uptake, but results are self-reported and rivals like 7AI sell agents already.",
+  "distance_sources": [
+   {
+    "label": "NEA: Corma, superintelligence for cyber defenders (Nov 2026)",
+    "url": "https://www.nea.com/blog/corma-superintelligence-for-cyber-defenders"
+   },
+   {
+    "label": "TechCrunch: Corma reaches $1B valuation in about 3 months (Nov 2026)",
+    "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/"
+   }
+  ],
+  "hiring_locations": []
+ },
+ {
+  "name": "LanceDB",
+  "slug": "lancedb",
+  "site": "https://www.lancedb.com",
+  "careers_url": "https://jobs.ashbyhq.com/lancedb",
+  "what_they_do": "Multimodal lakehouse to store, search, curate and train on AI data, built on open Lance format",
+  "problem": "AI teams lose weeks wrangling video, image and sensor data across stitched-together systems before each training run",
+  "industry": "AI data infrastructure / multimodal lakehouse",
+  "stage": "Series B",
+  "last_round": "$57.5M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "Bessemer Venture Partners, Innovation Endeavors",
+  "total_open_roles": "11",
+  "ops_roles": "Senior Support Engineer",
+  "hiring_trend": "Headcount ~37 → ~54 (Revelio, to Jun 2026), ~68 on LinkedIn (Nov 2026); 11 open roles, up from ~6 postings earlier in 2026",
+  "headcount": "~55-68",
+  "latest_news": "Raised $57.5M Series B co-led by Bessemer and Innovation Endeavors; total $98.5M",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.lancedb.com/blog/lancedb-series-b-funding",
+  "traction": "Revenue up 10x+ YoY (company claim, est. $1-10M); 120M+ OSS downloads; Netflix, Microsoft AI, Runway",
+  "red_flags": "Watch (not scored): Aug 2026 reorg; a senior AI engineering lead said he was let go amid a change in company culture.",
+  "red_flags_sources": [
+   {
+    "label": "Prashanth Rao on LinkedIn: left LanceDB after a reorg (Aug 2026)",
+    "url": "https://www.linkedin.com/posts/prrao87_its-the-start-of-a-new-week-and-a-new-chapter-activity-7490041325728276480-bFyC"
+   }
+  ],
+  "score": "3.5",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes: approved by Alfredo Nov 29, 2026; private YC-born open-source AI data infra company, engineering-heavy",
+  "is_new": true,
+  "last_checked": "Nov 29, 2026",
+  "engine": "Network + Lock-in",
+  "distance": "Half",
+  "distance_why": "Open Lance format is spreading (120M downloads, Hugging Face, NVIDIA) and data layers are sticky; Databricks and Iceberg loom.",
+  "distance_sources": [
+   {
+    "label": "LanceDB: Series B announcement (Nov 2026)",
+    "url": "https://www.lancedb.com/blog/lancedb-series-b-funding"
+   },
+   {
+    "label": "Bessemer: LanceDB, the data layer for multimodal AI (Nov 2026)",
+    "url": "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai"
+   }
+  ],
+  "hiring_locations": [
+   "SF Bay Area",
+   "Americas",
+   "Remote (US)"
+  ]
  }
 ]

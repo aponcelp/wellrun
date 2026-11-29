@@ -971,6 +971,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "corma": {
+  "url": "https://cdn.prod.website-files.com/6ae33ff73b06ff14bade31c8/6af4428ccbb40dcb84f27ac3_corma-og-home.jpg",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-11-29"
+ },
  "corner-health": {
   "url": "https://cdn.prod.website-files.com/6a39648cd14145b069bdc646/6abe945fe1ae69ce9244e5a2_4fdc46d9019a9c607bc73cacd4b0d961_Open%20graph.webp",
   "kind": "og",
@@ -2146,6 +2152,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-11-12"
+ },
+ "lancedb": {
+  "url": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/6b00a860deb01f5c5dd62335_lancedb-homepage-og-glyphs-2026-11.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-11-29"
  },
  "langchain": {
   "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a907b277587adb77be09e34_Website%20preview%20.png",
@@ -3538,6 +3550,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "runta": {
+  "url": "https://runta.com/social.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-11-29"
  },
  "runway": {
   "url": "https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v3.webp",

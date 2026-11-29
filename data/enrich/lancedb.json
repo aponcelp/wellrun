@@ -1,0 +1,95 @@
+{
+  "slug": "lancedb",
+  "checked": "Nov 29, 2026",
+  "depth": "full",
+  "founded": 2022,
+  "hq": "San Francisco, CA",
+  "headcount_est": {
+    "value": "~54 (Revelio, Jun 2026; ~37 in 2025) / ~68 (LinkedIn, Nov 2026)",
+    "as_of": "Jun-Nov 2026",
+    "source": "https://www.reveliolabs.com/companies/lancedb-system/employees"
+  },
+  "leadership": [
+    {
+      "name": "Chang She",
+      "title": "Co-founder & CEO (pandas co-author; ex-Tubi ML engineering)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai"
+    },
+    {
+      "name": "Lei Xu",
+      "title": "Co-founder & CTO (ex-Cloudera HDFS, ex-Cruise ML infra)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2024-05",
+      "amount": "~$11M pre-A total (est. from $98.5M total)",
+      "valuation": null,
+      "lead": "CRV",
+      "source": "https://www.trueup.io/co/lancedb"
+    },
+    {
+      "round": "Series A",
+      "date": "2025-06",
+      "amount": "$30M",
+      "valuation": "~$120M (Dealroom)",
+      "lead": "Theory Ventures",
+      "source": "https://www.lancedb.com/blog/series-a-funding"
+    },
+    {
+      "round": "Series B",
+      "date": "2026-11",
+      "amount": "$57.5M",
+      "valuation": "$250-500M range (Dealroom, undisclosed)",
+      "lead": "Bessemer Venture Partners, Innovation Endeavors",
+      "source": "https://www.lancedb.com/blog/lancedb-series-b-funding"
+    }
+  ],
+  "total_raised": "$98.5M",
+  "revenue_est": {
+    "value": "$1-10M (Dealroom range); company says revenue grew 10x+ YoY",
+    "as_of": "2026",
+    "basis": "estimate (Dealroom range) + company-stated growth",
+    "source": "https://dealroom.co/companies/lancedb/"
+  },
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Raised $57.5M Series B co-led by Bessemer and Innovation Endeavors; launched Realtime Engine",
+      "url": "https://www.lancedb.com/blog/lancedb-series-b-funding"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Hosted Reverie summit for AI builders (NVIDIA, Runway, Netflix, Luma AI)",
+      "url": "https://www.lancedb.com/reverie"
+    },
+    {
+      "date": "2026-08",
+      "headline": "Reorg: AI engineering lead Prashanth Rao says he was let go",
+      "url": "https://www.linkedin.com/posts/prrao87_its-the-start-of-a-new-week-and-a-new-chapter-activity-7490041325728276480-bFyC"
+    },
+    {
+      "date": "2026-07",
+      "headline": "CrewAI rebuilt agent memory on LanceDB (2B+ agent executions)",
+      "url": "https://www.lancedb.com/blog/crewai-rebuilt-agent-memory-on-lancedb"
+    },
+    {
+      "date": "2025-06",
+      "headline": "Raised $30M Series A led by Theory Ventures; launched Multimodal Lakehouse",
+      "url": "https://www.lancedb.com/blog/series-a-funding"
+    }
+  ],
+  "competitors": [
+    "Databricks (Delta Lake)",
+    "Apache Iceberg",
+    "Pinecone",
+    "Chroma",
+    "Weaviate"
+  ]
+}
