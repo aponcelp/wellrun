@@ -1,0 +1,132 @@
+{
+ "week": "2026-11-29",
+ "title": "Sierra doubles to $30B, Albert Invent and XDOF climb back in",
+ "lede": "One new closing this week: Sierra's $1.75B Series F at a $30B valuation. It was already at full funding points, so it holds #19. The real moves came from hiring: Albert Invent and XDOF hit 30 roles and are back in the 100, while Function Health and Valon slid on small role dips.",
+ "sections": [
+  {
+   "heading": "The climbers",
+   "items": [
+    {
+     "slug": "albert-invent",
+     "name": "Albert Invent",
+     "move": "#101 → #71",
+     "score": "4.75 → 5.0",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles reached 30, full hiring points. Back in the 100."
+    },
+    {
+     "slug": "xdof",
+     "name": "XDOF",
+     "move": "#107 → #84",
+     "score": "4.75 → 5.0",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles reached 30, full hiring points. Back in the 100."
+    },
+    {
+     "slug": "imprint",
+     "name": "Imprint",
+     "move": "#73 → #50",
+     "score": "5.0 → 5.25",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles grew from 18 to 22, one step up in hiring points."
+    },
+    {
+     "slug": "heidi-health",
+     "name": "Heidi Health",
+     "move": "#84 → #54",
+     "score": "5.0 → 5.25",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles grew from 18 to 20. Note: the board still carries its Nov 5 layoff and co-founder exits as an unscored watch item."
+    },
+    {
+     "slug": "treeline",
+     "name": "Treeline",
+     "move": "#488 → #397",
+     "score": "3.0 → 3.5",
+     "zone": "Steady → Tempo",
+     "why": "Open roles grew from 2 to 6, two steps up in hiring points. Biggest jump outside the 100."
+    }
+   ]
+  },
+  {
+   "heading": "The big deals",
+   "items": [
+    {
+     "slug": "sierra",
+     "name": "Sierra",
+     "move": "#19 → #19",
+     "score": "5.5 → 5.5",
+     "zone": "Sprint → Sprint",
+     "why": "A $1.75B Series F at a $30B valuation (Nov 23), co-led by Greenoaks and Lightspeed with Benchmark, Sequoia, GV and Tiger Global returning. ARR is above $400M. It was already at full funding points."
+    },
+    {
+     "slug": "openrouter",
+     "name": "OpenRouter",
+     "move": "—",
+     "score": "—",
+     "zone": "Sprint",
+     "why": "Stripe confirmed the OpenRouter acquisition closed (Nov 10). It stays on the board for now."
+    }
+   ]
+  },
+  {
+   "heading": "The drops",
+   "items": [
+    {
+     "slug": "function-health",
+     "name": "Function Health",
+     "move": "#61 → #99",
+     "score": "5.0 → 4.75",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles slipped from 30 to 29, one step down in hiring points, and the rank gap is tight at the top."
+    },
+    {
+     "slug": "valon",
+     "name": "Valon",
+     "move": "#20 → #46",
+     "score": "5.5 → 5.25",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles slipped from 30 to 29, one step down in hiring points."
+    },
+    {
+     "slug": "whop",
+     "name": "Whop",
+     "move": "#137 → #277",
+     "score": "4.5 → 3.75",
+     "zone": "Race → Tempo",
+     "why": "Open roles fell from 30 to 12, three steps down in hiring points."
+    },
+    {
+     "slug": "lightfield",
+     "name": "Lightfield",
+     "move": "#269 → #377",
+     "score": "4.0 → 3.5",
+     "zone": "Tempo → Tempo",
+     "why": "Open roles fell from 20 to 14, two steps down in hiring points."
+    }
+   ]
+  },
+  {
+   "heading": "The exits",
+   "items": [
+    {
+     "slug": "ridgeline",
+     "name": "Ridgeline",
+     "move": "#77 → #107",
+     "score": "5.0 → 4.75",
+     "zone": "Sprint → Sprint",
+     "why": "Open roles slipped from 30 to 27, one step down in hiring points. Out of the 100."
+    },
+    {
+     "slug": "cape",
+     "name": "Cape",
+     "move": "#99 → #102",
+     "score": "4.75 → 4.75",
+     "zone": "Sprint → Sprint",
+     "why": "No score change. Pushed out by Albert Invent and XDOF coming in above it."
+    }
+   ]
+  }
+ ],
+ "outro": "The chart re-ranks every Sunday."
+}
