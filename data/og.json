@@ -1949,6 +1949,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "hone-health": {
+  "url": "https://honehealth.com/wp-content/uploads/2026/11/hone-og-image.webp",
+  "kind": "og",
+  "type": "image/webp",
+  "checked": "2026-11-30"
+ },
  "horizon3-ai": {
   "url": "https://horizon3.ai/wp-content/uploads/2026/07/Website-Preview-Image_1200x628.png",
   "kind": "og",

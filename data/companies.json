@@ -45043,5 +45043,75 @@
    "Americas",
    "Remote (US)"
   ]
+ },
+ {
+  "name": "Hone Health",
+  "slug": "hone-health",
+  "site": "https://honehealth.com",
+  "careers_url": "https://job-boards.greenhouse.io/honehealth",
+  "what_they_do": "Online clinic for hormone, weight and longevity care with labs and physician prescribing",
+  "problem": "Adults with fatigue, low hormones or menopause symptoms get dismissed and can't easily get testing and ongoing physician care",
+  "industry": "Consumer telehealth / longevity & hormone care",
+  "stage": "Series A",
+  "last_round": "$28M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "MarcyPen Capital Partners",
+  "total_open_roles": "12",
+  "ops_roles": "Pharmacy Operations Specialist; Senior Technical Product Manager, Care Engine",
+  "hiring_trend": "Flat: ~214 staff, -2% Jul 2025 to Jul 2026 (LeadIQ est.); 11-12 open roles since Oct",
+  "headcount": "~214",
+  "latest_news": "Raised $228M: $28M Series A extension led by MarcyPen plus $200M General Catalyst CVF growth financing",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/",
+  "traction": "$100M+ recurring revenue in 2025 (CEO), ~$114M ARR +82% YoY (Sacra est.); ~200,000 patients",
+  "red_flags": "Watch (not scored): $200M of the $228M is General Catalyst CVF growth financing repaid from new-patient revenue, not equity (total equity $65M). Patient-service complaints (PissedConsumer 1.5/5, 43 reviews) and a 3.0 Glassdoor score on 5 reviews, one citing weaker benefits for the care team. Sells some compounded drugs (enclomiphene, creams) amid FDA telehealth scrutiny; no FDA warning letter found.",
+  "red_flags_sources": [
+   {
+    "label": "Fortune: only $28M of the $228M is equity; CVF repaid from patient revenue (Nov 2026)",
+    "url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+   },
+   {
+    "label": "PissedConsumer: Hone Health complaints, 1.5/5 on 43 reviews",
+    "url": "https://hone-health.pissedconsumer.com/complaints/RT-P.html"
+   },
+   {
+    "label": "Glassdoor: Hone Health reviews (3.0, 5 reviews)",
+    "url": "https://www.glassdoor.com/Reviews/Hone-Health-Reviews-E8479651.htm"
+   },
+   {
+    "label": "FDA: guidance to telehealth companies promoting compounded drugs (Jun 2026)",
+    "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-telehealth-companies-what-know-when-promoting-compounded-drugs"
+   }
+  ],
+  "score": "4.25",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "3.0",
+  "glassdoor_reviews": "5",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Hone-Health-Reviews-E8479651.htm",
+  "keep": "yes: approved by Alfredo Nov 30, 2026; private NYC DTC telehealth brand, remote-first, $100M+ revenue",
+  "is_new": true,
+  "last_checked": "Nov 30, 2026",
+  "engine": "Data",
+  "distance": "10K",
+  "distance_why": "Real scale ($100M+ revenue, ~200,000 patients, 750,000 lab tests) feeds a growing patient-data and trials play, but it is a mid-size player in crowded DTC telehealth against Hims & Hers, Ro and Function Health.",
+  "distance_sources": [
+   {
+    "label": "Fortune: $100M+ recurring revenue, ~200,000 patients (Nov 2026)",
+    "url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+   },
+   {
+    "label": "Sacra: Hone Health at $114M ARR growing 82% YoY",
+    "url": "https://sacra.com/research/hone-health-at-114m-arr-growing-82-yoy/"
+   },
+   {
+    "label": "MedCity News: Hone Health $228M, 200,000+ patients (Nov 2026)",
+    "url": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/"
+   }
+  ],
+  "hiring_locations": [
+   "Jersey City",
+   "Remote (US)"
+  ]
  }
 ]
