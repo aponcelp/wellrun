@@ -128,5 +128,56 @@
    ]
   }
  ],
- "outro": "The chart re-ranks every Sunday."
+ "outro": "The chart re-ranks every Sunday.",
+ "spotlight": {
+  "label": "Featured this week",
+  "slug": "corma",
+  "name": "Corma",
+  "tagline": "Its own AI models, trained for one job: defending companies from cyberattacks.",
+  "facts": [
+   {
+    "k": "Does",
+    "v": "Trains its own foundation models for defensive cybersecurity and deploys them as an AI security workforce that works inside a company's security team, using its existing tools."
+   },
+   {
+    "k": "Money",
+    "v": "$185M raised: a $60M seed led by Sequoia in Aug 2026, then a $125M Series A at a $1B valuation led by NEA on Nov 16, 2026."
+   },
+   {
+    "k": "Team",
+    "v": "About 25 people, based in Tel Aviv and San Francisco."
+   },
+   {
+    "k": "Traction",
+    "v": "Working with Fortune 100 and 500 companies. Revenue isn't disclosed. The company says its biggest constraint is getting enough compute to meet demand."
+   },
+   {
+    "k": "The trend",
+    "v": "CB Insights found 14 of the 30 most valuable vertical AI companies now train their own models. Healthcare leads with 7 of 9."
+   },
+   {
+    "k": "Risk",
+    "v": "Results so far are company claims, there's no public job board, and rivals like 7AI already sell security agents."
+   },
+   {
+    "k": "Board",
+    "v": "Steady, 2.75"
+   }
+  ],
+  "why": "The race in AI isn't only about who builds the biggest model anymore. It's about who builds the best model for one job, industry by industry, use case by use case. Corma's bet is simple: general AI is great at attacking (writing code, finding exploits) but weak at defending (reading logs, finding the few real alerts in the noise). So they built a model just for defense. Investors bought it fast, $1B in three months. It starts in Steady because there's no public hiring or revenue yet, but it's one to watch.",
+  "sources": [
+   {
+    "label": "Corma: Three months in",
+    "url": "https://www.corma.ai/blog/three-months-in"
+   },
+   {
+    "label": "Corma homepage",
+    "url": "https://www.corma.ai/"
+   },
+   {
+    "label": "CB Insights: 14 of the 30 most valuable vertical AI companies now train their own models",
+    "url": "https://www.cbinsights.com/research/most-valuable-vertical-ai-research-lab-model-ownership/"
+   }
+  ]
+ }
 }
