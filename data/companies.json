@@ -13656,67 +13656,6 @@
   ]
  },
  {
-  "name": "Anthropic",
-  "slug": "anthropic",
-  "site": "https://www.anthropic.com",
-  "careers_url": "https://job-boards.greenhouse.io/anthropic",
-  "what_they_do": "Frontier AI lab building the Claude models and products",
-  "problem": "Businesses and people need capable, safe AI models",
-  "industry": "AI model lab",
-  "stage": "Series H",
-  "last_round": "$65B",
-  "last_round_date": "May 2026",
-  "lead_investors": "Altimeter, Dragoneer, Greenoaks, Sequoia",
-  "total_open_roles": "634",
-  "ops_roles": "AI Infrastructure Operations, Demand Planning; Applied AI Architect,  Beneficial Deployments (Life Sciences Community & Enablement); AV Operations Specialist; Capacity Deployment Lead - Data Center Operations",
-  "hiring_trend": "644 open roles; S-1 filed, IPO expected after Nov midterms",
-  "headcount": "",
-  "latest_news": "Raised $65B Series H at $965B valuation",
-  "latest_news_date": "May 2026",
-  "latest_news_url": "https://www.theguardian.com/technology/2026/may/28/anthropic-ai-valuation",
-  "traction": "~$65B revenue run-rate (Jul 2026)",
-  "red_flags": "$1.5B authors copyright settlement approved Jul 2026; Pentagon blacklist dispute (blocked by judge Aug 2026) Watch (not scored): Elvis Presley's rights holders filed a $41M copyright suit (Oct 2026); FTC demanded executive testimony in an AI safety probe (Oct 2026).",
-  "red_flags_sources": [
-   {
-    "label": "PCMag, Jul 2026",
-    "url": "https://www.pcmag.com/news/judge-approves-anthropics-15-billion-copyright-settlement-for-authors"
-   },
-   {
-    "label": "NBC News: Elvis Presley rights holders sue Anthropic (Oct 2026)",
-    "url": "https://www.nbcnews.com/tech/tech-news/elvis-presleys-rights-holders-sue-anthropic-saying-trained-ai-music-rcna605551"
-   },
-   {
-    "label": "Axios: FTC AI safety probe of Anthropic and OpenAI (Oct 2026)",
-    "url": "https://www.axios.com/2026/10/26/ftc-ai-safety-probe-anthropic-openai"
-   }
-  ],
-  "score": "5.5",
-  "zone": "Sprint",
-  "status": "new",
-  "glassdoor_rating": "",
-  "glassdoor_reviews": "",
-  "glassdoor_url": "",
-  "keep": "yes",
-  "is_new": true,
-  "last_checked": "Nov 29, 2026",
-  "engine": "Scale",
-  "distance": "Marathon",
-  "distance_why": "Top-two AI lab with ~$65B revenue run-rate, leading in coding and enterprise; copyright and compute costs are risks.",
-  "distance_sources": [
-   {
-    "label": "VentureBeat: Anthropic $30B run rate, Claude Code (May 2026)",
-    "url": "https://venturebeat.com/technology/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth"
-   }
-  ],
-  "hiring_locations": [
-   "San Francisco",
-   "New York",
-   "Seattle",
-   "Remote (US)",
-   "Remote (Australia)"
-  ]
- },
- {
   "name": "Vercel",
   "slug": "vercel",
   "site": "https://vercel.com",
