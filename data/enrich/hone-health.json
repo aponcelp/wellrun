@@ -1,0 +1,83 @@
+{
+  "slug": "hone-health",
+  "checked": "Nov 30, 2026",
+  "depth": "full",
+  "founded": 2020,
+  "hq": "New York, NY (remote-first)",
+  "headcount_est": {
+    "value": "~214 (LeadIQ; -2% Jul 2025 to Jul 2026); LinkedIn 51-200",
+    "as_of": "Jul 2026",
+    "source": "https://leadiq.com/c/hone-health/5ef1ac7d2fd07506cb550ca5/employee-directory"
+  },
+  "leadership": [
+    {
+      "name": "Saad Alam",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+    },
+    {
+      "name": "Stuart Blitz",
+      "title": "Co-founder & COO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://devcuration.com/articles/hone-health-28m-equity-200m-growth-financing"
+    },
+    {
+      "name": "Ashley Camerini",
+      "title": "SVP, Strategic Growth Initiatives",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.prnewswire.com/news-releases/ashley-camerini-joins-hone-health-as-new-svp-of-strategic-growth-initiatives-302683820.html"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2025-01",
+      "amount": "$33M",
+      "valuation": "$313M (reported, Dealroom)",
+      "lead": "MarcyPen Capital Partners (disclosed Nov 2026)",
+      "source": "https://medcitynews.com/2025/01/telehealth-clinic-hone-health-secures-33m-acquires-home-health-company/"
+    },
+    {
+      "round": "Series A extension",
+      "date": "2026-11",
+      "amount": "$28M",
+      "valuation": null,
+      "lead": "MarcyPen Capital Partners (with Pentland, Kinship Ventures, Hanwha); plus $200M General Catalyst CVF growth financing (not equity)",
+      "source": "https://www.prnewswire.com/news-releases/hone-health-raises-228m-to-expand-physician-led-longevity-care-for-men-and-women-302943964.html"
+    }
+  ],
+  "total_raised": "$65M equity (company-stated), plus $200M CVF growth financing",
+  "revenue_est": {
+    "value": "$100M+ recurring revenue in 2025 (CEO); ~$114M ARR Sep 2025, +82% YoY (Sacra est.)",
+    "as_of": "2025",
+    "source": "https://sacra.com/research/hone-health-at-114m-arr-growing-82-yoy/"
+  },
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Raised $228M ($28M Series A extension led by MarcyPen + $200M General Catalyst CVF); launched Hone Black concierge tier",
+      "url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+    },
+    {
+      "date": "2026-02",
+      "headline": "Hired Ashley Camerini as SVP of Strategic Growth Initiatives",
+      "url": "https://www.prnewswire.com/news-releases/ashley-camerini-joins-hone-health-as-new-svp-of-strategic-growth-initiatives-302683820.html"
+    },
+    {
+      "date": "2025-01",
+      "headline": "Raised $33M Series A and acquired ivee (in-home blood draws and IV therapy)",
+      "url": "https://medcitynews.com/2025/01/telehealth-clinic-hone-health-secures-33m-acquires-home-health-company/"
+    }
+  ],
+  "competitors": [
+    "Hims & Hers",
+    "Ro",
+    "Function Health",
+    "Marek Health",
+    "Defy Medical"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "compute-desk",
+  "checked": "Nov 30, 2026",
+  "depth": "full",
+  "founded": 2025,
+  "hq": "San Francisco, CA (also New York; engineering office in London; legal entity The Compute Index, Inc.)",
+  "headcount_est": {
+    "value": "~12-15 (LinkedIn 12, +25% monthly; PitchBook 15)",
+    "as_of": "Nov 2026",
+    "source": "https://pitchbook.com/profiles/company/1230629-59"
+  },
+  "leadership": [
+    {
+      "name": "Andrawes (Andy) Bahou",
+      "title": "Co-founder & CEO (led GPU build-outs at Meta; ex-Credit Suisse exotic options quant)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/andrawes-b",
+      "source": "https://www.computedesk.com/about"
+    },
+    {
+      "name": "David Lopez Mateos",
+      "title": "Co-founder & CTO (CERN Higgs boson team lead; ex-Winton commodities quant)",
+      "founder": true,
+      "linkedin": "https://uk.linkedin.com/in/davidlopezmateos",
+      "source": "https://www.computedesk.com/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-11",
+      "amount": "$45M",
+      "valuation": "EV est. ~$135M (Asymmetrix); Dealroom $180-270M",
+      "lead": "Lightspeed Venture Partners (with Menlo Ventures/Anthology, Hedosophia, Motive Partners, Crucible, Inovia, Soma, Mythos, Blue Wire, Firesteak, Drysdale)",
+      "source": "https://lsvp.com/stories/building-the-clearing-platform-for-compute-why-we-invested-in-compute-desk/"
+    }
+  ],
+  "total_raised": "$45M",
+  "revenue_est": {
+    "value": "~$2.0M FY2026 (Asymmetrix est.); generating revenue (Axios, PitchBook)",
+    "as_of": "Nov 2026",
+    "source": "https://asymmetrixintelligence.substack.com/p/everyone-wants-a-piece-of-the-futures"
+  },
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Kalshi reportedly working with Compute Desk to launch GPU compute futures",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-18/kalshi-turns-to-compute-desk-in-renewed-push-for-gpu-futures"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Runner-up, FIA 2026 Innovators Pavilion",
+      "url": "https://www.fia.org/fia/articles/bridgeport-named-fias-2026-innovator-year"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Out of stealth with $45M seed led by Lightspeed",
+      "url": "https://www.computedesk.com/media-insights/press-release-compute-desk-raises-45m"
+    },
+    {
+      "date": "2026-09",
+      "headline": "Nodal Exchange and Compute Desk plan GPU compute futures (launch early 2027, pending approval)",
+      "url": "https://www.nodalexchange.com/nodal-exchange-and-compute-desk-to-launch-compute-futures-contracts/"
+    },
+    {
+      "date": "2026-08",
+      "headline": "GPU indexes now calculated by General Index under UK BMR / IOSCO",
+      "url": "https://www.general-index.com/post/compute-desks-indexes-are-now-regulated"
+    },
+    {
+      "date": "2026-07",
+      "headline": "Architect partnership for ComputeConnect exchange-for-physical market",
+      "url": "https://architect.co/insights/press/architect-compute-desk-computeconnect"
+    }
+  ],
+  "competitors": [
+    "Silicon Data (CME compute futures)",
+    "Ornn",
+    "Compute Exchange",
+    "Hyperbolic"
+  ]
+}

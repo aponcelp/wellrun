@@ -45043,5 +45043,129 @@
    "Americas",
    "Remote (US)"
   ]
+ },
+ {
+  "name": "Hone Health",
+  "slug": "hone-health",
+  "site": "https://honehealth.com",
+  "careers_url": "https://job-boards.greenhouse.io/honehealth",
+  "what_they_do": "Online clinic for hormone, weight and longevity care with labs and physician prescribing",
+  "problem": "Adults with fatigue, low hormones or menopause symptoms get dismissed and can't easily get testing and ongoing physician care",
+  "industry": "Consumer telehealth / longevity & hormone care",
+  "stage": "Series A",
+  "last_round": "$28M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "MarcyPen Capital Partners",
+  "total_open_roles": "12",
+  "ops_roles": "Pharmacy Operations Specialist; Senior Technical Product Manager, Care Engine",
+  "hiring_trend": "Flat: ~214 staff, -2% Jul 2025 to Jul 2026 (LeadIQ est.); 11-12 open roles since Oct",
+  "headcount": "~214",
+  "latest_news": "Raised $228M: $28M Series A extension led by MarcyPen plus $200M General Catalyst CVF growth financing",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/",
+  "traction": "$100M+ recurring revenue in 2025 (CEO), ~$114M ARR +82% YoY (Sacra est.); ~200,000 patients",
+  "red_flags": "Watch (not scored): $200M of the $228M is General Catalyst CVF growth financing repaid from new-patient revenue, not equity (total equity $65M). Patient-service complaints (PissedConsumer 1.5/5, 43 reviews) and a 3.0 Glassdoor score on 5 reviews, one citing weaker benefits for the care team. Sells some compounded drugs (enclomiphene, creams) amid FDA telehealth scrutiny; no FDA warning letter found.",
+  "red_flags_sources": [
+   {
+    "label": "Fortune: only $28M of the $228M is equity; CVF repaid from patient revenue (Nov 2026)",
+    "url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+   },
+   {
+    "label": "PissedConsumer: Hone Health complaints, 1.5/5 on 43 reviews",
+    "url": "https://hone-health.pissedconsumer.com/complaints/RT-P.html"
+   },
+   {
+    "label": "Glassdoor: Hone Health reviews (3.0, 5 reviews)",
+    "url": "https://www.glassdoor.com/Reviews/Hone-Health-Reviews-E8479651.htm"
+   },
+   {
+    "label": "FDA: guidance to telehealth companies promoting compounded drugs (Jun 2026)",
+    "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-telehealth-companies-what-know-when-promoting-compounded-drugs"
+   }
+  ],
+  "score": "4.25",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "3.0",
+  "glassdoor_reviews": "5",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Hone-Health-Reviews-E8479651.htm",
+  "keep": "yes: approved by Alfredo Nov 30, 2026; private NYC DTC telehealth brand, remote-first, $100M+ revenue",
+  "is_new": true,
+  "last_checked": "Nov 30, 2026",
+  "engine": "Data",
+  "distance": "10K",
+  "distance_why": "Real scale ($100M+ revenue, ~200,000 patients, 750,000 lab tests) feeds a growing patient-data and trials play, but it is a mid-size player in crowded DTC telehealth against Hims & Hers, Ro and Function Health.",
+  "distance_sources": [
+   {
+    "label": "Fortune: $100M+ recurring revenue, ~200,000 patients (Nov 2026)",
+    "url": "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/"
+   },
+   {
+    "label": "Sacra: Hone Health at $114M ARR growing 82% YoY",
+    "url": "https://sacra.com/research/hone-health-at-114m-arr-growing-82-yoy/"
+   },
+   {
+    "label": "MedCity News: Hone Health $228M, 200,000+ patients (Nov 2026)",
+    "url": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/"
+   }
+  ],
+  "hiring_locations": [
+   "Jersey City",
+   "Remote (US)"
+  ]
+ },
+ {
+  "name": "Compute Desk",
+  "slug": "compute-desk",
+  "site": "https://www.computedesk.com",
+  "careers_url": "https://jobs.ashbyhq.com/compute-desk",
+  "what_they_do": "GPU rental price indexes, hedging tools and physical clearing for compute",
+  "problem": "Compute is bought on opaque, rigid multi-year offtake contracts, so buyers, sellers and lenders can't price or hedge it",
+  "industry": "Fintech / compute market infrastructure",
+  "stage": "Seed",
+  "last_round": "$45M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "Lightspeed Venture Partners",
+  "total_open_roles": "3",
+  "ops_roles": "",
+  "hiring_trend": "Tiny team: ~12-15 staff (LinkedIn 12, PitchBook 15), up from ~10 in Sep 2026; 3 engineering roles open",
+  "headcount": "~12-15",
+  "latest_news": "Came out of stealth with a $45M Lightspeed-led seed; Kalshi reportedly working with it on GPU futures",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.computedesk.com/media-insights/press-release-compute-desk-raises-45m",
+  "traction": "Early: est. ~$2M FY2026 revenue (Asymmetrix); indexes on Bloomberg/Refinitiv, Meta uses pricing",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes: approved by Alfredo Nov 30, 2026; private Lightspeed-backed seed, fintech market infrastructure for compute, engineering-only hiring so far",
+  "is_new": true,
+  "last_checked": "Nov 30, 2026",
+  "engine": "Data",
+  "distance": "Unproven",
+  "distance_why": "Regulated GPU price benchmarks fed by private neocloud transaction data could become the reference rate, but futures await CFTC approval and Silicon Data (CME) and Ornn compete for the same role.",
+  "distance_sources": [
+   {
+    "label": "Lightspeed: Why we invested in Compute Desk (Nov 2026)",
+    "url": "https://lsvp.com/stories/building-the-clearing-platform-for-compute-why-we-invested-in-compute-desk/"
+   },
+   {
+    "label": "Asymmetrix: Everyone wants a piece of the future(s) (Nov 2026)",
+    "url": "https://asymmetrixintelligence.substack.com/p/everyone-wants-a-piece-of-the-futures"
+   },
+   {
+    "label": "Nodal Exchange and Compute Desk to launch compute futures (Sep 2026)",
+    "url": "https://www.nodalexchange.com/nodal-exchange-and-compute-desk-to-launch-compute-futures-contracts/"
+   }
+  ],
+  "hiring_locations": [
+   "London",
+   "East Coast",
+   "Remote"
+  ]
  }
 ]
