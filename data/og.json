@@ -3767,6 +3767,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "skimmer": {
+  "url": "https://cdn.prod.website-files.com/65a030104721b7388caf6724/677ff1ae2e5b1b4b725ced5d_Generic.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-01"
+ },
  "skydio": {
   "url": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/bf366d0ae6f6314fe046bc3af0ec56a5c913d52a-1200x650.png?w=3000&fit=max&auto=format",
   "kind": "og",

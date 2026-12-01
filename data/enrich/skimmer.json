@@ -1,0 +1,138 @@
+{
+  "slug": "skimmer",
+  "checked": "Dec 1, 2026",
+  "depth": "light",
+  "founded": 2017,
+  "hq": "Austin, TX",
+  "headcount_est": {
+    "value": "~106",
+    "as_of": "Jun 2026",
+    "source": "https://www.reveliolabs.com/companies/skimmer/employees"
+  },
+  "leadership": [
+    {
+      "name": "Ronny Hash",
+      "title": "Founder (original developer, 2017)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.getskimmer.com/why-skimmer/about-us"
+    },
+    {
+      "name": "Jack Nelson",
+      "title": "CEO",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/jack-nelson-8a19aa5",
+      "source": "https://mainsailpartners.com/portfolio/skimmer/"
+    },
+    {
+      "name": "Peter Freeland",
+      "title": "Executive Chairman (Unbundled Capital)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.getskimmer.com/blog/skimmer-raises-74m-in-growth-capital-from-mainsail-partners"
+    },
+    {
+      "name": "Neel Parikh",
+      "title": "CFO",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/np-parikh",
+      "source": "https://linkedin.com/in/np-parikh"
+    },
+    {
+      "name": "Kevin Wilson",
+      "title": "CRO",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/kevinwilsonsales",
+      "source": "https://linkedin.com/in/kevinwilsonsales"
+    },
+    {
+      "name": "Evan Fort",
+      "title": "CTO",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://theorg.com/org/skimmer-inc/org-chart/evan-fort"
+    },
+    {
+      "name": "Andrew Wilcox",
+      "title": "VP of Product",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.getskimmer.com/blog/10-takeaways-from-skimmers-fueling-your-2026-growth-webinar"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Early VC",
+      "date": "2020-10",
+      "amount": "$5M",
+      "valuation": null,
+      "lead": "Unbundled Capital",
+      "source": "https://www.prnewswire.com/news-releases/skimmer-raises-additional-5m-in-capital-to-add-key-employees-301469651.html"
+    },
+    {
+      "round": "Series A-II",
+      "date": "2022-01",
+      "amount": "$5M",
+      "valuation": null,
+      "lead": "Unbundled Capital (existing investors and employees)",
+      "source": "https://www.prnewswire.com/news-releases/skimmer-raises-additional-5m-in-capital-to-add-key-employees-301469651.html"
+    },
+    {
+      "round": "Early VC",
+      "date": "2023-04",
+      "amount": "$5M",
+      "valuation": "$25M",
+      "lead": null,
+      "source": "https://app.dealroom.co/companies/skimmer"
+    },
+    {
+      "round": "PE growth",
+      "date": "2024-10",
+      "amount": "$74M",
+      "valuation": null,
+      "lead": "Mainsail Partners",
+      "source": "https://mainsailpartners.com/skimmer-receives-growth-investment-from-mainsail-partners"
+    }
+  ],
+  "total_raised": "$89M (PitchBook)",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Ranks #127 on Deloitte Technology Fast 500 with 561% revenue growth 2022-2025",
+      "url": "https://www.businesswire.com/news/home/20261118497933/en/Skimmer-Ranked-127th-Fastest-Growing-Technology-Company-in-North-America-on-the-2026-Deloitte-Technology-Fast-500"
+    },
+    {
+      "date": "2026-10",
+      "headline": "POOLCORP integration brings dealer pricing and ordering into Skimmer",
+      "url": "https://www.getskimmer.com/blog/poolcorp-and-skimmer-expand-digital-tools-for-pool-service-professionals-through-new-integration"
+    },
+    {
+      "date": "2026-08",
+      "headline": "Acquires Pool Builder Geek and Poologics, expanding into pool construction software",
+      "url": "https://www.businesswire.com/news/home/20260824918376/en/Skimmer-Expands-into-Pool-Construction-Software-with-Acquisitions-of-Pool-Builder-Geek-and-Poologics"
+    },
+    {
+      "date": "2026-08",
+      "headline": "No. 615 on the 2026 Inc. 5000, fourth straight year on the list",
+      "url": "https://www.getskimmer.com/blog/skimmer-ranks-no-615-on-the-2026-inc-5000-list-of-americas-fastest-growing-private-companies"
+    },
+    {
+      "date": "2026-07",
+      "headline": "Launches direct ordering with Heritage Pool Supply inside Skimmer",
+      "url": "https://www.getskimmer.com/blog/skimmer-and-heritage-pool-supply-launch-direct-ordering-expanding-their-strategic-partnership"
+    },
+    {
+      "date": "2026-01",
+      "headline": "Adds Hal Denbar to its board",
+      "url": "https://www.businesswire.com/news/home/20260128101966/en/Skimmer-Adds-Hal-Denbar-to-Board-as-Veteran-Operator-Backs-Platform-Built-for-the-Future-of-Pool-Service"
+    }
+  ],
+  "competitors": [
+    "Pool Brain",
+    "ProValet",
+    "Pool Office Manager",
+    "Jobber",
+    "ServiceTitan"
+  ]
+}

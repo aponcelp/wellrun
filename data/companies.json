@@ -45167,5 +45167,59 @@
    "East Coast",
    "Remote"
   ]
+ },
+ {
+  "name": "Skimmer",
+  "slug": "skimmer",
+  "site": "https://www.getskimmer.com",
+  "careers_url": "https://jobs.ashbyhq.com/skimmer",
+  "what_they_do": "All-in-one routing, scheduling, billing and payments software for pool service companies",
+  "problem": "Pool service owners run routes, chemistry logs and billing on paper and lose hours chasing payments",
+  "industry": "Vertical SaaS / field service (pool & spa)",
+  "stage": "PE growth",
+  "last_round": "$74M",
+  "last_round_date": "Oct 2024",
+  "lead_investors": "Mainsail Partners",
+  "total_open_roles": "3",
+  "ops_roles": "Data Analyst (B2B SaaS - Revenue Operations)",
+  "hiring_trend": "Headcount ~42 (2023) → ~106 Jun 2026, +43% YoY (Revelio); R&D 12 → ~40 in 2026; 3 open roles",
+  "headcount": "~106-120",
+  "latest_news": "Ranked #127 on 2026 Deloitte Technology Fast 500 with 561% revenue growth 2022-2025",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.businesswire.com/news/home/20261118497933/en/Skimmer-Ranked-127th-Fastest-Growing-Technology-Company-in-North-America-on-the-2026-Deloitte-Technology-Fast-500",
+  "traction": "561% revenue growth 2022-2025 (Deloitte Fast 500); ~7,000 customers, 30,000+ pool pros",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "2.25",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "5.0",
+  "glassdoor_reviews": "4",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Skimmer-Reviews-E4481440.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 1, 2026",
+  "engine": "Lock-in",
+  "distance": "Half",
+  "distance_why": "The most-used pool service platform in North America (~7,000 companies), with routing, billing and embedded payments that are hard to rip out, plus new construction and supply-ordering lines; still a niche market where Jobber and ServiceTitan and smaller pool tools (Pool Brain, ProValet) compete.",
+  "distance_sources": [
+   {
+    "label": "Skimmer: #127 on 2026 Deloitte Fast 500, 561% revenue growth (Nov 2026)",
+    "url": "https://www.getskimmer.com/blog/skimmer-ranked-number-127-fastest-growing-technology-company-2026-deloitte-technology"
+   },
+   {
+    "label": "Business Wire: Skimmer acquires Pool Builder Geek and Poologics (Aug 2026)",
+    "url": "https://www.businesswire.com/news/home/20260824918376/en/Skimmer-Expands-into-Pool-Construction-Software-with-Acquisitions-of-Pool-Builder-Geek-and-Poologics"
+   },
+   {
+    "label": "Mainsail Partners: Skimmer raises $74M growth capital (Oct 2024)",
+    "url": "https://mainsailpartners.com/skimmer-receives-growth-investment-from-mainsail-partners"
+   }
+  ],
+  "hiring_locations": [
+   "Austin",
+   "Toronto",
+   "Remote"
+  ]
  }
 ]
