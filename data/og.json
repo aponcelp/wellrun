@@ -2129,6 +2129,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "kernel": {
+  "url": "https://www.kernel.sh/og-image.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-02"
+ },
  "ketch": {
   "url": "https://www.ketch.com/og/ketch-default.png",
   "kind": "og",
@@ -3035,6 +3041,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "petual": {
+  "url": "https://petual.com/assets/images/og/page-home.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-02"
+ },
  "phantom": {
   "url": "https://phantom.com/_web_platform_assets/images/og-image.jpg",
   "kind": "og",
@@ -3262,6 +3274,12 @@
   "kind": "og",
   "type": "image/jpeg",
   "checked": "2026-11-20"
+ },
+ "pure": {
+  "url": "https://www.collectpure.com/opengraph-image-nkrg6m?be4c50b14b639d19",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-02"
  },
  "pylon": {
   "url": "https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6ac6a7c25f73a94a812c0d67_pylon%20open%20graph%20image.png",

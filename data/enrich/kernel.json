@@ -1,0 +1,84 @@
+{
+  "slug": "kernel",
+  "checked": "Dec 1, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "San Francisco, CA",
+  "headcount_est": {
+    "value": "~26",
+    "as_of": "Dec 2026",
+    "source": "https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet"
+  },
+  "leadership": [
+    {
+      "name": "Catherine Jue",
+      "title": "Co-founder & CEO (ex-Cash App forward deployed engineering lead)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents/"
+    },
+    {
+      "name": "Rafael Garcia",
+      "title": "Co-founder & CTO (co-founder of Clever)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Accelerator (YC S25)",
+      "date": "2025-08",
+      "amount": "$125K",
+      "valuation": null,
+      "lead": "Y Combinator",
+      "source": "https://app.dealroom.co/companies/kernel_10"
+    },
+    {
+      "round": "Seed + Series A",
+      "date": "2025-10",
+      "amount": "$22M",
+      "valuation": null,
+      "lead": "Accel",
+      "source": "https://www.kernel.sh/blog/series-a-announcement"
+    },
+    {
+      "round": "Series B",
+      "date": "2026-12",
+      "amount": "$60M",
+      "valuation": "$600M",
+      "lead": "Lightspeed Venture Partners",
+      "source": "https://www.finsmes.com/2026/12/kernel-raises-60m-in-series-b-funding.html"
+    }
+  ],
+  "total_raised": "$82M",
+  "revenue_est": "Above $5M ARR (The Information via Tiger Brokers, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $60M Series B at $600M valuation led by Lightspeed",
+      "url": "https://www.finsmes.com/2026/12/kernel-raises-60m-in-series-b-funding.html"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Discloses security incident: leaked API key, logging-provider data download, cryptominers on four servers",
+      "url": "https://www.kernel.sh/blog/public-notice-of-security-incident-nov-4-2026"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Named to The Information's 50 most promising startups of 2026",
+      "url": "https://www.kernel.sh/blog/series-b-announcement"
+    },
+    {
+      "date": "2025-10",
+      "headline": "Raises $22M seed and Series A led by Accel",
+      "url": "https://www.kernel.sh/blog/series-a-announcement"
+    }
+  ],
+  "competitors": [
+    "Browserbase",
+    "Anchor Browser",
+    "Steel",
+    "Hyperbrowser"
+  ]
+}

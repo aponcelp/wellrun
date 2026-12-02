@@ -45221,5 +45221,168 @@
    "Toronto",
    "Remote"
   ]
+ },
+ {
+  "name": "Kernel",
+  "slug": "kernel",
+  "site": "https://www.kernel.sh",
+  "careers_url": "https://jobs.ashbyhq.com/usekernel",
+  "what_they_do": "Cloud browsers that let AI agents log in, browse and pay on websites",
+  "problem": "Teams building agents can't reliably run, scale and secure browsers that stay logged in and pass bot checks",
+  "industry": "AI infrastructure / browser infrastructure for agents",
+  "stage": "Series B",
+  "last_round": "$60M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Lightspeed Venture Partners",
+  "total_open_roles": "17",
+  "ops_roles": "",
+  "hiring_trend": "26 staff (Dec 2026), founded 2025; 17 open roles, plans to expand product, engineering and GTM",
+  "headcount": "~26",
+  "latest_news": "Raised $60M Series B at $600M valuation led by Lightspeed",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.finsmes.com/2026/12/kernel-raises-60m-in-series-b-funding.html",
+  "traction": "4,000+ customers, 200M browsers created; ARR +50% MoM since Jan (company); revenue >$5M (reported)",
+  "red_flags": "Nov 2026 security breach: attacker used a leaked API key to download customer API keys and app secrets from its logging provider, then ran cryptominers on four servers (0.28% of customers affected).",
+  "red_flags_sources": [
+   {
+    "label": "Kernel: Public notice of security incident (Nov 4, 2026)",
+    "url": "https://www.kernel.sh/blog/public-notice-of-security-incident-nov-4-2026"
+   },
+   {
+    "label": "Nullify: Kernel security incident, what was exposed (Nov 2026)",
+    "url": "https://www.nullify.ai/incidents/kernel-security-incident-2026-11"
+   }
+  ],
+  "score": "2.75",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 1, 2026",
+  "engine": "Scale",
+  "distance": "10K",
+  "distance_why": "Fast-growing #2 in cloud browsers for agents with 4,000+ customers and identity/login/payments add-ons, but Browserbase is roughly ten times its revenue, the category is crowded (Anchor, Steel, Hyperbrowser) and a November breach dents trust in a security-sensitive product.",
+  "distance_sources": [
+   {
+    "label": "Business Wire: KERNEL raises $60M Series B (Dec 2026)",
+    "url": "https://www.businesswire.com/news/home/20261201789893/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet"
+   },
+   {
+    "label": "Sacra: Browserbase ~$45M annualized revenue (Oct 2026)",
+    "url": "https://sacra.com/c/browserbase"
+   },
+   {
+    "label": "Tiger Brokers (The Information): Kernel revenue above $5M (Nov 2026)",
+    "url": "https://www.itiger.com/news/1163196273"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "New York",
+   "Cincinnati",
+   "Remote"
+  ]
+ },
+ {
+  "name": "Petual",
+  "slug": "petual",
+  "site": "https://petual.com",
+  "careers_url": "https://jobs.ashbyhq.com/petual",
+  "what_they_do": "AI agents that run SOX and internal audit control tests and write the workpapers",
+  "problem": "Internal audit and SOX teams spend weeks on manual evidence handling, testing and documentation",
+  "industry": "AI for audit, risk and compliance (GRC)",
+  "stage": "Series A",
+  "last_round": "$25M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "ICONIQ",
+  "total_open_roles": "9",
+  "ops_roles": "Customer Success Partner; Forward Deployed Auditor",
+  "hiring_trend": "Headcount ~18, +150% YoY (+12 people, LinkedIn); 9 open roles, all San Francisco",
+  "headcount": "~18-20",
+  "latest_news": "Raised $25M Series A led by ICONIQ, seven months after a $20M a16z seed",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://petual.com/news/petual-raises-25m-series-a-led-by-iconiq",
+  "traction": "50+ customers incl. Fortune 500 (e.g. Vulcan Materials); 68-80% SOX efficiency gains (company)",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.25",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 1, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Early (founded 2024, ~20 staff) with real enterprise logos and auditor-built workpapers that embed in each customer's audit cycle, but AuditBoard, Workiva and in-house LLM builds compete for the same budget and adoption is still small.",
+  "distance_sources": [
+   {
+    "label": "Petual: $25M Series A led by ICONIQ (Dec 2026)",
+    "url": "https://petual.com/news/petual-raises-25m-series-a-led-by-iconiq"
+   },
+   {
+    "label": "a16z: Investing in Petual (Apr 2026)",
+    "url": "https://a16z.com/announcement/investing-in-petual"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "Salt Lake City",
+   "New York"
+  ]
+ },
+ {
+  "name": "Pure",
+  "slug": "pure",
+  "site": "https://www.collectpure.com",
+  "careers_url": "https://jobs.ashbyhq.com/pure",
+  "what_they_do": "Order-book marketplace for gold, silver bullion and rare coins, with vault storage",
+  "problem": "Buying and selling bullion means trusting dealers who set prices and keep wide spreads",
+  "industry": "Marketplace / precious metals trading",
+  "stage": "Series A",
+  "last_round": "$12.5M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Andreessen Horowitz",
+  "total_open_roles": "5",
+  "ops_roles": "",
+  "hiring_trend": "~12 staff (Tracxn, Aug 2026); 5 open roles, mostly Los Angeles",
+  "headcount": "~12",
+  "latest_news": "Raised $12.5M Series A led by a16z; marketplace passes $1B in annualized volume",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+  "traction": "$70M+ monthly volume (~$1B annualized), up from ~$45M/mo a year ago; ~1% take rate",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 1, 2026",
+  "engine": "Network",
+  "distance": "Unproven",
+  "distance_why": "A liquid order book gets better as more buyers, sellers and market makers join, and its LA vault adds custody stickiness, but it is small (~12 staff) against entrenched dealers like APMEX and JM Bullion and its ~1% fee rides on gold prices.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Pure raises $12.5M (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+   },
+   {
+    "label": "a16z: Investing in Pure (Dec 2026)",
+    "url": "https://a16z.com/announcement/investing-in-pure/"
+   }
+  ],
+  "hiring_locations": [
+   "Los Angeles",
+   "Remote"
+  ]
  }
 ]

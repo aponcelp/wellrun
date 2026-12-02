@@ -1,0 +1,84 @@
+{
+  "slug": "pure",
+  "checked": "Dec 1, 2026",
+  "depth": "light",
+  "founded": 2022,
+  "hq": "Los Angeles, CA",
+  "headcount_est": {
+    "value": "~12",
+    "as_of": "Aug 2026",
+    "source": "https://tracxn.com/d/companies/pure/__knPEGGnsN0258OpTCp6EsZSoGbGPVLycOpBkvGw1ryI"
+  },
+  "leadership": [
+    {
+      "name": "Trey Benedict",
+      "title": "Co-founder & CEO (former numismatist, Smithsonian research)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://a16z.com/announcement/investing-in-pure/"
+    },
+    {
+      "name": "David Gordillo",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://a16z.com/announcement/investing-in-pure/"
+    },
+    {
+      "name": "Olivia Moore",
+      "title": "Board member (a16z partner)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Accelerator (YC S23)",
+      "date": "2023-01",
+      "amount": "$500K",
+      "valuation": null,
+      "lead": "Y Combinator",
+      "source": "https://pitchbook.com/profiles/company/534523-42"
+    },
+    {
+      "round": "Seed",
+      "date": "2023-07",
+      "amount": null,
+      "valuation": null,
+      "lead": "Ludlow Ventures / Pioneer Fund",
+      "source": "https://pitchbook.com/profiles/company/534523-42"
+    },
+    {
+      "round": "Early VC",
+      "date": "2025-11",
+      "amount": "$15.6M",
+      "valuation": null,
+      "lead": null,
+      "source": "https://pitchbook.com/profiles/company/534523-42"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$12.5M",
+      "valuation": null,
+      "lead": "Andreessen Horowitz",
+      "source": "https://www.prnewswire.com/news-releases/pure-announces-12-5-million-series-a-led-by-andreessen-horowitz-as-marketplace-passes-1-billion-in-transactions-302953426.html"
+    }
+  ],
+  "total_raised": "$12.5M Series A plus earlier rounds (PitchBook lists $15.6M Nov 2025; may overlap)",
+  "revenue_est": "~$10M (est. from ~1% fee on ~$1B annualized volume)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $12.5M Series A led by a16z; passes $1B annualized volume",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    }
+  ],
+  "competitors": [
+    "APMEX",
+    "JM Bullion",
+    "SD Bullion",
+    "eBay"
+  ]
+}
