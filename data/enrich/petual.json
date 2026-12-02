@@ -1,0 +1,80 @@
+{
+  "slug": "petual",
+  "checked": "Dec 1, 2026",
+  "depth": "light",
+  "founded": 2024,
+  "hq": "San Francisco, CA",
+  "headcount_est": {
+    "value": "~18",
+    "as_of": "Nov 2026",
+    "source": "https://www.linkedin.com/company/petual"
+  },
+  "leadership": [
+    {
+      "name": "Snir Kodesh",
+      "title": "Founder & CEO (ex-Retool and Lyft engineering leader; sold Hitch to Lyft)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/snirkodesh/",
+      "source": "https://petual.ai/about"
+    },
+    {
+      "name": "Eliot Walker",
+      "title": "Founding team, AI engineering (ex-Lyft Fleet CTO)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/eliot-walker-43b6b824/",
+      "source": "https://petual.ai/about"
+    },
+    {
+      "name": "David Coulombe",
+      "title": "Head of Audit (former Chief Audit Executive, Lyft)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://petual.com/about"
+    },
+    {
+      "name": "Brian Roberts",
+      "title": "Board member (a16z GP, former CFO Lyft and Splunk)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://petual.com/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-04",
+      "amount": "$20M",
+      "valuation": null,
+      "lead": "Andreessen Horowitz ($17M) and First Round ($3.2M)",
+      "source": "https://www.prnewswire.com/news-releases/petual-raises-20m-to-bring-agentic-ai-to-enterprise-audit-and-compliance-302751889.html"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$25M",
+      "valuation": null,
+      "lead": "ICONIQ",
+      "source": "https://petual.com/news/petual-raises-25m-series-a-led-by-iconiq"
+    }
+  ],
+  "total_raised": "$45M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $25M Series A led by ICONIQ (closed July, per Fortune)",
+      "url": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/"
+    },
+    {
+      "date": "2026-04",
+      "headline": "Raises $20M seed led by a16z and First Round",
+      "url": "https://www.prnewswire.com/news-releases/petual-raises-20m-to-bring-agentic-ai-to-enterprise-audit-and-compliance-302751889.html"
+    }
+  ],
+  "competitors": [
+    "AuditBoard",
+    "Workiva",
+    "Trullion",
+    "in-house LLM builds"
+  ]
+}
