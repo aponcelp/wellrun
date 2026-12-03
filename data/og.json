@@ -89,6 +89,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "adaptive-innovations": {
+  "url": "https://www.adaptive.co/og-image-2026-11.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
+ },
  "affinity": {
   "url": "https://cdn.prod.website-files.com/69e63af550c7ba21cdac9029/6a4bc58bcd7fe64c7039f999_41ad633027b129917f4f24362cf2991e_Opengraph_Affinity.webp",
   "kind": "og",
@@ -197,6 +203,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "amp": {
+  "url": "https://ampcode.com/og-home-luminous-orb.jpg",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-12-03"
+ },
  "anaconda": {
   "url": "https://www.anaconda.com/wp-content/uploads/2026/10/scale-logo.png",
   "kind": "og",
@@ -298,6 +310,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-20"
+ },
+ "arcfront": {
+  "url": "https://cdn.prod.website-files.com/6af321066827f0bff06ff477/6af76df5a2921fd4b33a6c12_271fc521701ab3e69ba8504f0e73cd40_OG%20Image%20A.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
  },
  "archy": {
   "url": "https://cdn.prod.website-files.com/651122b54162cd123e42c9cf/68f97043ef9b5a7b1027cb91_og-graph-25.avif",
@@ -1253,6 +1271,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "e2b": {
+  "url": "https://e2b.dev/og/homepage.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
+ },
  "e2e": {
   "url": "https://e2e.tester.army/v2/share/e2e-og-image.png",
   "kind": "og",
@@ -1402,6 +1426,12 @@
   "kind": "og",
   "type": "image/webp",
   "checked": "2026-11-12"
+ },
+ "everlaw": {
+  "url": "https://images.ctfassets.net/jqxgjfvolqmr/1eksw4WdEu6mMlLiMw256e/d8895e572812e04b936442ef03ff54d5/CS-Card-Everlaw.png?w=1200&h=1200&fit=fill&q=75&fm=jpg&fl=progressive",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-12-03"
  },
  "every-io": {
   "url": "https://cdn.prod.website-files.com/67bd8516c05e6b61bc3f959f/67e2117b63cbe67b72ac7a08_og_image_02img.jpg",
@@ -1756,6 +1786,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "glia": {
+  "url": "https://cdn.prod.website-files.com/680f1550811d9719bdbcf21b/6aceabe1e863413b7a54419b_OG%20Image%202026-10.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
  },
  "glide": {
   "url": "https://www.glideapps.com/opengraph-image-dxwb7g.jpg?opengraph-image.0mot73jo-5ozn.jpg",
@@ -3208,6 +3244,12 @@
   "kind": "og",
   "type": "image/jpeg",
   "checked": "2026-10-19"
+ },
+ "polymarket": {
+  "url": "https://polymarket.com/images/homepage-twitter-card.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
  },
  "positron-ai": {
   "url": "https://www.positron.ai/opengraph-image-pwu6ef.png?dc038bfad54e9e0b",

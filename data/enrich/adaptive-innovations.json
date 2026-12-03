@@ -1,0 +1,85 @@
+{
+  "slug": "adaptive-innovations",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "New York, NY and Dallas, TX",
+  "headcount_est": {
+    "value": "~400",
+    "as_of": "Jun 2026",
+    "source": "https://www.dmagazine.com/healthcare-business/2026/06/adaptive-innovations-bets-ai-can-solve-home-healthcares-administrative-burden/"
+  },
+  "leadership": [
+    {
+      "name": "Alex Wendland",
+      "title": "Co-founder & Co-CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.adaptive.co/about"
+    },
+    {
+      "name": "Logan Stinson",
+      "title": "Co-founder & Co-CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.adaptive.co/about"
+    },
+    {
+      "name": "Hunter Stinson",
+      "title": "Co-founder & CPO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.adaptive.co/about"
+    },
+    {
+      "name": "Ryan Tolsma",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.adaptive.co/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2025",
+      "amount": "$10M",
+      "valuation": null,
+      "lead": "Bain Capital Ventures",
+      "source": "https://baincapitalventures.com/insight/curing-the-cost-disease-our-investment-in-adaptive-innovations"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-06",
+      "amount": "$50M",
+      "valuation": null,
+      "lead": "Felicis",
+      "source": "https://www.felicis.com/blog/healthcare-s-first-ai-native-home-health-provider"
+    }
+  ],
+  "total_raised": "$60M",
+  "revenue_est": "$100M+ annualized revenue (company, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Passes $100M annualized revenue; admissions tripled YTD",
+      "url": "https://www.adaptive.co/blog/ai-agents-behind-100m-revenue"
+    },
+    {
+      "date": "2026-06",
+      "headline": "Out of stealth with $60M: $50M Series A led by Felicis, $10M seed led by BCV",
+      "url": "https://www.adaptive.co/blog/introducing-adaptive-innovations/"
+    },
+    {
+      "date": "2026-01",
+      "headline": "Law firm opens data-breach investigation into Adaptive Home Health",
+      "url": "https://straussborrelli.com/2026/01/06/adaptive-home-health-data-breach-investigation/"
+    }
+  ],
+  "competitors": [
+    "Enhabit",
+    "Amedisys",
+    "BrightSpring",
+    "Pennant Group"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "amp",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "San Francisco, CA",
+  "headcount_est": {
+    "value": "21",
+    "as_of": "Nov 2026",
+    "source": "https://ampcode.com/about"
+  },
+  "leadership": [
+    {
+      "name": "Quinn Slack",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://ampcode.com/about"
+    },
+    {
+      "name": "Beyang Liu",
+      "title": "Co-founder",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies"
+    },
+    {
+      "name": "Thorsten Ball",
+      "title": "Co-founder",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://latent.space/wiki/amp-code"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Spinout from Sourcegraph (no new capital)",
+      "date": "2025-12",
+      "amount": null,
+      "valuation": null,
+      "lead": null,
+      "source": "https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies"
+    }
+  ],
+  "total_raised": "$0 new capital (Sourcegraph investors hold shares)",
+  "revenue_est": "$100M+ ARR, profitable (CEO, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Quinn Slack says Amp passed $100M+ ARR with 21 people, profitably",
+      "url": "https://www.arr.club/signal/amp-passed-100m-arr-with-21-people-profitable"
+    },
+    {
+      "date": "2026-10",
+      "headline": "OpenAI case study: OpenAI models carry most tokens in Amp",
+      "url": "https://openai.com/index/amp-beyond-coding/"
+    },
+    {
+      "date": "2026-09",
+      "headline": "New pricing makes Amp free with user-supplied compute",
+      "url": "https://latent.space/wiki/amp-code"
+    },
+    {
+      "date": "2025-12",
+      "headline": "Spins out of Sourcegraph as Amp Inc.",
+      "url": "https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies"
+    }
+  ],
+  "competitors": [
+    "Cursor",
+    "Claude Code",
+    "OpenAI Codex",
+    "Factory"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "polymarket",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2020,
+  "hq": "New York, NY",
+  "headcount_est": {
+    "value": "~600",
+    "as_of": "Oct 2026",
+    "source": "https://tracxn.com/d/companies/polymarket/__tyGnhK6h0nNQwFjEILKwDY6EySuY3ysyYIqXEnHEd9g"
+  },
+  "leadership": [
+    {
+      "name": "Shayne Coplan",
+      "title": "Founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "http://www.igamingrepublic.com/companies/polymarket"
+    },
+    {
+      "name": "Warren Jenson",
+      "title": "CFO (ex-Amazon, EA, Delta)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://frontofficesports.com/article/polymarket-cuts-jobs-amid-push-to-professionalize/"
+    },
+    {
+      "name": "Travis VanderZanden",
+      "title": "Chief Growth Officer (ex-Uber, Bird)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://frontofficesports.com/article/polymarket-cuts-jobs-amid-push-to-professionalize/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Strategic (ICE)",
+      "date": "2025-10",
+      "amount": "up to $2B",
+      "valuation": "$9B",
+      "lead": "Intercontinental Exchange",
+      "source": "https://defillama.com/pre-ipo/polymarket"
+    },
+    {
+      "round": "Series E",
+      "date": "2026-03",
+      "amount": "$600M",
+      "valuation": "~$15B",
+      "lead": null,
+      "source": "https://www.msci.com/downloads/web/msci-com/research-and-insights/paper/private-company-insights-kalshi-and-polymarket/Private%20Company%20Insights_Kalshi%20and%20Polymarket-v2.pdf"
+    },
+    {
+      "round": "Series F (reported, not announced)",
+      "date": "2026-10",
+      "amount": "$1B",
+      "valuation": "$21B",
+      "lead": "1789 Capital",
+      "source": "https://www.bloomberg.com/news/articles/2026-08-31/polymarket-funding-round-led-by-1789-values-firm-at-21-billion"
+    }
+  ],
+  "total_raised": "~$3.3B (incl. reported Series F)",
+  "revenue_est": "$1.8B+ annualized revenue (company to CNBC, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Says annualized revenue topped $1.8B",
+      "url": "https://www.cnbc.com/2026/11/10/polymarket-annualized-revenue-us-growth.html"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Reorg cuts contractors and some staff ahead of possible 2027 IPO",
+      "url": "https://frontofficesports.com/article/polymarket-cuts-jobs-amid-push-to-professionalize/"
+    },
+    {
+      "date": "2026-11",
+      "headline": "US exchange unit sues Arkansas to block gambling-law enforcement",
+      "url": "https://www.financialmarkets.com/article/polymarket-sued-arkansas-cut-staff-and-says-revenue-is-running-above-18-billion"
+    },
+    {
+      "date": "2026-10",
+      "headline": "CFTC reportedly reopens probe into 2022 settlement compliance",
+      "url": "https://www.reuters.com/business/finance/us-agency-is-again-probing-if-polymarket-broke-2022-settlement-sources-says-2026-10-27"
+    },
+    {
+      "date": "2026-08",
+      "headline": "1789 Capital to lead $1B round at $21B",
+      "url": "https://www.bloomberg.com/news/articles/2026-08-31/polymarket-funding-round-led-by-1789-values-firm-at-21-billion"
+    }
+  ],
+  "competitors": [
+    "Kalshi",
+    "Crypto.com (OG)",
+    "Robinhood prediction markets",
+    "DraftKings Predictions"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "everlaw",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2010,
+  "hq": "Oakland, CA",
+  "headcount_est": {
+    "value": "~535",
+    "as_of": "Nov 2026",
+    "source": "https://siliconvalleyinvestclub.com/companies/everlaw"
+  },
+  "leadership": [
+    {
+      "name": "AJ Shankar",
+      "title": "Founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.everlaw.com/press/release/everlaw-surpasses-200-million-run-rate"
+    },
+    {
+      "name": "Wesley Pua",
+      "title": "CFO (since Aug 2026)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.everlaw.com/blog/everlaw/meet-everlaw-cfo-wesley-pua/"
+    },
+    {
+      "name": "Max Christoff",
+      "title": "CTO",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.linkedin.com/posts/maxchristoff_last-month-we-hit-a-milestone-that-few-saas-activity-7528174870954901506-vmqq"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series C",
+      "date": "2020-03",
+      "amount": "$62M",
+      "valuation": null,
+      "lead": "Menlo Ventures (co-lead)",
+      "source": "https://www.lawnext.com/2021/11/everlaw-becomes-legal-techs-latest-unicorn-with-202m-raise-at-2b-valuation.html"
+    },
+    {
+      "round": "Series D",
+      "date": "2021-11",
+      "amount": "$202M",
+      "valuation": "$2B+",
+      "lead": "TPG Growth",
+      "source": "https://www.prnewswire.com/news-releases/everlaw-announces-202m-series-d-to-fuel-ediscovery-transformation-301413393.html"
+    }
+  ],
+  "total_raised": "~$299M",
+  "revenue_est": "$200M+ revenue run rate (company, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Surpasses $200M revenue run rate",
+      "url": "https://www.everlaw.com/press/release/everlaw-surpasses-200-million-run-rate"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Launches Everlaw Omni and Workflows at Everlaw Summit",
+      "url": "https://www.everlaw.com/press/release/everlaw-omni-and-workflows-agentic-intelligence-review-automation/"
+    },
+    {
+      "date": "2026-08",
+      "headline": "Names Wesley Pua CFO",
+      "url": "https://www.everlaw.com/blog/everlaw/meet-everlaw-cfo-wesley-pua/"
+    },
+    {
+      "date": "2021-11",
+      "headline": "Raises $202M Series D led by TPG Growth at $2B+",
+      "url": "https://www.reuters.com/legal/transactional/everlaw-secures-202-mlnunicorn-status-with-series-d-round-2021-11-02"
+    }
+  ],
+  "competitors": [
+    "Relativity",
+    "DISCO",
+    "Reveal",
+    "Harvey"
+  ]
+}

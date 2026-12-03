@@ -1,0 +1,83 @@
+{
+  "slug": "ro",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2017,
+  "hq": "New York, NY",
+  "headcount_est": {
+    "value": "~406",
+    "as_of": "Oct 2026",
+    "source": "https://pulse2.com/ro-3-billion-plus-revenue-run-rate-reflects-nearly-10-fold-growth-following-2022-company-restructuring"
+  },
+  "leadership": [
+    {
+      "name": "Zachariah Reitano",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://x.com/ZReitano/status/2120502035455811893"
+    },
+    {
+      "name": "Saman Rahmanian",
+      "title": "Co-founder",
+      "founder": true,
+      "linkedin": null,
+      "source": "http://ro.co/news/new-funding"
+    },
+    {
+      "name": "Rob Schutz",
+      "title": "Co-founder (advisory role since 2022)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.nytimes.com/2026/11/11/business/dealbook/ro-revenue-glp1.html"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series D",
+      "date": "2021-03",
+      "amount": "$500M",
+      "valuation": "$5B",
+      "lead": "General Catalyst",
+      "source": "https://bloom10x.com/breakdowns/ro"
+    },
+    {
+      "round": "Series D extension (insider)",
+      "date": "2022-02",
+      "amount": "$150M",
+      "valuation": "$7B",
+      "lead": "ShawSpring Partners",
+      "source": "https://ro.co/press/ro-raises-150-million-from-existing-investors"
+    }
+  ],
+  "total_raised": "~$1B",
+  "revenue_est": "$3B+ annualized run rate (company, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Says it passed a $3B+ revenue run rate, nearly 10x since its 2022 refounding",
+      "url": "https://www.nytimes.com/2026/11/11/business/dealbook/ro-revenue-glp1.html"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Proposed TCPA class action over marketing texts filed in N.D. Texas",
+      "url": "https://claimmoney.com/lawsuits/ro-marketing-texts-after-stop-lawsuit/"
+    },
+    {
+      "date": "2026-02",
+      "headline": "First Super Bowl ad, 'Healthier on Ro', with Serena Williams",
+      "url": "https://bloom10x.com/breakdowns/ro"
+    },
+    {
+      "date": "2022-02",
+      "headline": "Raises $150M from existing investors at $7B",
+      "url": "https://techcrunch.com/2022/02/15/existing-investors-double-down-on-ro-at-boosted-7-billion-valuation"
+    }
+  ],
+  "competitors": [
+    "Hims & Hers",
+    "LifeMD",
+    "WeightWatchers Med+",
+    "Noom Med"
+  ]
+}
