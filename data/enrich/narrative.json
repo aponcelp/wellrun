@@ -1,0 +1,68 @@
+{
+  "slug": "narrative",
+  "checked": "Dec 2, 2026",
+  "depth": "light",
+  "founded": 2023,
+  "hq": "New York, NY",
+  "headcount_est": {
+    "value": "~22",
+    "as_of": "Dec 2026",
+    "source": "https://linkedin.com/company/thenarrative"
+  },
+  "leadership": [
+    {
+      "name": "Gokul Dhingra",
+      "title": "Co-founder & CEO (built products in regulated industries; Stanford GSB)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/gokuldhingra/",
+      "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+    },
+    {
+      "name": "Jeff Silver",
+      "title": "Co-founder & COO (ex-legal and compliance leadership at PayPal, LendingClub, Capchase)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/jeff-silver-88452426/",
+      "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+    },
+    {
+      "name": "Duncan Buck",
+      "title": "CTO",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/duncanbuck",
+      "source": "https://linkedin.com/in/duncanbuck"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": null,
+      "amount": "~$5M (est., $30M total less $25M A)",
+      "valuation": null,
+      "lead": "Slow Ventures",
+      "source": "https://99d.substack.com/p/narrative"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$25M",
+      "valuation": null,
+      "lead": "Threshold Ventures",
+      "source": "https://99d.substack.com/p/narrative"
+    }
+  ],
+  "total_raised": "$30M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Emerges from stealth with $30M total; $25M Series A led by Threshold Ventures",
+      "url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+    }
+  ],
+  "competitors": [
+    "Norm Ai",
+    "Hummingbird",
+    "Unit21",
+    "Sardine"
+  ]
+}

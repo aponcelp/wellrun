@@ -2645,6 +2645,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "narrative": {
+  "url": "https://framerusercontent.com/assets/RentxsC3ml31Ji0xOYPVv8JPWxU.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
+ },
  "nas-com": {
   "url": "https://framerusercontent.com/assets/xp7yvGIz48tXAfXvfpsaJIat1RE.jpg",
   "kind": "og",
@@ -2860,6 +2866,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-11-12"
+ },
+ "ora": {
+  "url": "https://ora.ai/opengraph-image?81f3fc946f42a59a",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-03"
  },
  "orderful": {
   "url": "https://www.orderful.com/cms/og-image.png",

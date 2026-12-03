@@ -45384,5 +45384,99 @@
    "Los Angeles",
    "Remote"
   ]
+ },
+ {
+  "name": "Narrative",
+  "slug": "narrative",
+  "site": "https://narrative.co",
+  "careers_url": "https://jobs.ashbyhq.com/narrative",
+  "what_they_do": "AI agents that run risk and compliance reviews for banks and fintechs",
+  "problem": "Compliance teams can't scale expert review as products and partners multiply, and past decisions get lost",
+  "industry": "Compliance & risk AI / regtech",
+  "stage": "Series A",
+  "last_round": "$25M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Threshold Ventures, Slow Ventures",
+  "total_open_roles": "0",
+  "ops_roles": "",
+  "hiring_trend": "~22 staff on LinkedIn (Dec 2026), founded 2023; Ashby board has 0 open roles; plans to grow eng and GTM",
+  "headcount": "~22",
+  "latest_news": "Emerged from stealth with $30M total; $25M Series A led by Threshold",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+  "traction": "Live with Lead Bank, Rain and Happen Bank; no revenue or customer count disclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "2.25",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 2, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Aims to become the system of record for a bank's risk decisions, which would be sticky, but it just exited stealth with three named customers and competes in a crowded compliance-AI field.",
+  "distance_sources": [
+   {
+    "label": "Business Wire: Narrative raises $30M, emerges from stealth (Dec 2026)",
+    "url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+   },
+   {
+    "label": "Slow Ventures (Yoni Rechtman): $25M Series A led by Threshold on top of Slow-led seed (Dec 2026)",
+    "url": "https://99d.substack.com/p/narrative"
+   }
+  ],
+  "hiring_locations": []
+ },
+ {
+  "name": "Ora",
+  "slug": "ora",
+  "site": "https://ora.ai",
+  "careers_url": "https://jobs.ashbyhq.com/ora",
+  "what_they_do": "Scores and fixes how well AI agents can use a company's website",
+  "problem": "AI agents fail or burn tokens on sites built for humans, so businesses lose agent-driven sign-ups and sales",
+  "industry": "AI infrastructure / agent experience (AX)",
+  "stage": "Series A",
+  "last_round": "$50M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "Bessemer Venture Partners (A); Sequoia, Index Ventures (seed)",
+  "total_open_roles": "5",
+  "ops_roles": "",
+  "hiring_trend": "25 staff (SF + Tel Aviv), founded May 2026; 5 open roles, all Tel Aviv",
+  "headcount": "~25",
+  "latest_news": "Emerged from stealth with $75M (seed + Series A) at $435M valuation",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "traction": "Dozens of paying customers incl. MongoDB, Vercel; 160K+ businesses used scorer; revenue undisclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 2, 2026",
+  "engine": "Data",
+  "distance": "Unproven",
+  "distance_why": "Six months old; its edge is a growing corpus of agent runs across 200K+ scanned sites plus standards work with Google, Anthropic and OpenAI, but revenue is undisclosed and labs or Cloudflare could ship the same layer.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Ora's $75M to make the web ready for AI agents (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+   },
+   {
+    "label": "Ora: We raised $75M (Dec 2026)",
+    "url": "https://ora.ai/blog/we-raised-75m"
+   }
+  ],
+  "hiring_locations": [
+   "Tel Aviv"
+  ]
  }
 ]
