@@ -1,0 +1,84 @@
+{
+  "slug": "e2b",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2023,
+  "hq": "San Francisco, CA (R&D in Prague)",
+  "headcount_est": {
+    "value": "~55",
+    "as_of": "Nov 2026",
+    "source": "https://please.untaint.us/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fe2b-dev%3Ftrk%3Dsimilar-pages"
+  },
+  "leadership": [
+    {
+      "name": "Vasek Mlejnsky",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://sacra.com/c/e2b"
+    },
+    {
+      "name": "Tomas Valenta",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://e2b.dev/blog/postmortem-service-disruption-on-jan-13-2026"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Pre-seed",
+      "date": "2023-09",
+      "amount": "~$2.5M",
+      "valuation": null,
+      "lead": "Kaya VC",
+      "source": "https://agentunfolded.com/e2b/"
+    },
+    {
+      "round": "Seed",
+      "date": "2024-10",
+      "amount": "$11.5M",
+      "valuation": null,
+      "lead": "Decibel Partners",
+      "source": "https://agentunfolded.com/e2b/"
+    },
+    {
+      "round": "Series A",
+      "date": "2025-07",
+      "amount": "$21M",
+      "valuation": null,
+      "lead": "Insight Partners",
+      "source": "https://e2b.dev/about"
+    }
+  ],
+  "total_raised": "~$35M",
+  "revenue_est": "$120M annualized run rate (company, Oct 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Passes 3B sandboxes started",
+      "url": "https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Announces $120M annualized run rate, up 15x YoY",
+      "url": "https://www.businesswire.com/news/home/20261105034133/en/E2B-Which-Gives-AI-Agents-Their-Own-Cloud-Computers-Passes-%24120-Million-in-Annualized-Run-Rate-With-100-Inbound"
+    },
+    {
+      "date": "2026-09",
+      "headline": "Researcher publishes four unpatched security advisories on its open-source infra",
+      "url": "https://volkankutal.com/research/e2b-ninety-days.html"
+    },
+    {
+      "date": "2025-07",
+      "headline": "Raises $21M Series A led by Insight Partners",
+      "url": "https://e2b.dev/about"
+    }
+  ],
+  "competitors": [
+    "Modal",
+    "Daytona",
+    "Vercel Sandbox",
+    "Cloudflare Containers"
+  ]
+}

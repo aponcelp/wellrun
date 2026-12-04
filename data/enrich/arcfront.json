@@ -1,0 +1,58 @@
+{
+  "slug": "arcfront",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "San Francisco, CA (team in Bengaluru)",
+  "headcount_est": {
+    "value": "~200",
+    "as_of": "Nov 2026",
+    "source": "https://linkedin.com/company/144116676"
+  },
+  "leadership": [
+    {
+      "name": "Anshuman Singh",
+      "title": "Co-founder & CEO (co-founder of Scaler, InterviewBit)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.linkedin.com/posts/anshumansingh26_today-were-launching-arcfront-with-naman-activity-7529615738509099010-LDmM"
+    },
+    {
+      "name": "Naman Bhalla",
+      "title": "Co-founder (ex-Scaler Head of AI Products, ex-Google)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ciol.com/news/scaler-cofounder-anshuman-singh-launches-ai-startup-arcfront-12834819"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-11",
+      "amount": "~$2M",
+      "valuation": null,
+      "lead": "Kearny Jackson",
+      "source": "https://sriramkrishnan.substack.com/p/arcfront"
+    }
+  ],
+  "total_raised": "~$2M",
+  "revenue_est": "~$70-80M monthly revenue, ~$1B run rate (founder and investor claims, Nov 2026; unverified)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Launches out of stealth; says four of five frontier labs are customers",
+      "url": "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Coverage questions Scaler ownership ties and revenue claims",
+      "url": "https://i10x.ai/news/arcfront-launch-frontier-labs-1-billion-run-rate-rl-environments"
+    }
+  ],
+  "competitors": [
+    "Mercor",
+    "Surge AI",
+    "Turing",
+    "Proximal"
+  ]
+}

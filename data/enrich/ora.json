@@ -1,0 +1,65 @@
+{
+  "slug": "ora",
+  "checked": "Dec 2, 2026",
+  "depth": "light",
+  "founded": 2026,
+  "hq": "San Francisco, CA (R&D in Tel Aviv)",
+  "headcount_est": {
+    "value": "~25",
+    "as_of": "Dec 2026",
+    "source": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+  },
+  "leadership": [
+    {
+      "name": "Assaf Elovic",
+      "title": "Co-founder & CEO (co-founded Tavily, acquired by Nebius; ex-head of AI at monday.com)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/assafe",
+      "source": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "name": "Liad Yosef",
+      "title": "Co-founder & CTO (led agentic commerce at Shopify; co-created MCP Apps)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-09",
+      "amount": "$25M",
+      "valuation": null,
+      "lead": "Sequoia Capital, Index Ventures",
+      "source": "https://www.calcalistech.com/ctechnews/article/rjwe796j7x"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-11",
+      "amount": "$50M",
+      "valuation": "$435M",
+      "lead": "Bessemer Venture Partners",
+      "source": "https://www.calcalistech.com/ctechnews/article/rjwe796j7x"
+    }
+  ],
+  "total_raised": "$75M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Emerges from stealth with $75M (seed + Series A) at $435M valuation",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Publishes first AX research paper from 37,927 agent runs; launches AgentReady.org standard",
+      "url": "https://ora.ai/about"
+    }
+  ],
+  "competitors": [
+    "Profound",
+    "Browserbase",
+    "Cloudflare (agent controls)"
+  ]
+}

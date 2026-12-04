@@ -45384,5 +45384,556 @@
    "Los Angeles",
    "Remote"
   ]
+ },
+ {
+  "name": "Narrative",
+  "slug": "narrative",
+  "site": "https://narrative.co",
+  "careers_url": "https://jobs.ashbyhq.com/narrative",
+  "what_they_do": "AI agents that run risk and compliance reviews for banks and fintechs",
+  "problem": "Compliance teams can't scale expert review as products and partners multiply, and past decisions get lost",
+  "industry": "Compliance & risk AI / regtech",
+  "stage": "Series A",
+  "last_round": "$25M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Threshold Ventures, Slow Ventures",
+  "total_open_roles": "0",
+  "ops_roles": "",
+  "hiring_trend": "~22 staff on LinkedIn (Dec 2026), founded 2023; Ashby board has 0 open roles; plans to grow eng and GTM",
+  "headcount": "~22",
+  "latest_news": "Emerged from stealth with $30M total; $25M Series A led by Threshold",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+  "traction": "Live with Lead Bank, Rain and Happen Bank; no revenue or customer count disclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "2.25",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 2, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Aims to become the system of record for a bank's risk decisions, which would be sticky, but it just exited stealth with three named customers and competes in a crowded compliance-AI field.",
+  "distance_sources": [
+   {
+    "label": "Business Wire: Narrative raises $30M, emerges from stealth (Dec 2026)",
+    "url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+   },
+   {
+    "label": "Slow Ventures (Yoni Rechtman): $25M Series A led by Threshold on top of Slow-led seed (Dec 2026)",
+    "url": "https://99d.substack.com/p/narrative"
+   }
+  ],
+  "hiring_locations": []
+ },
+ {
+  "name": "Ora",
+  "slug": "ora",
+  "site": "https://ora.ai",
+  "careers_url": "https://jobs.ashbyhq.com/ora",
+  "what_they_do": "Scores and fixes how well AI agents can use a company's website",
+  "problem": "AI agents fail or burn tokens on sites built for humans, so businesses lose agent-driven sign-ups and sales",
+  "industry": "AI infrastructure / agent experience (AX)",
+  "stage": "Series A",
+  "last_round": "$50M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "Bessemer Venture Partners (A); Sequoia, Index Ventures (seed)",
+  "total_open_roles": "5",
+  "ops_roles": "",
+  "hiring_trend": "25 staff (SF + Tel Aviv), founded May 2026; 5 open roles, all Tel Aviv",
+  "headcount": "~25",
+  "latest_news": "Emerged from stealth with $75M (seed + Series A) at $435M valuation",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "traction": "Dozens of paying customers incl. MongoDB, Vercel; 160K+ businesses used scorer; revenue undisclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 2, 2026",
+  "engine": "Data",
+  "distance": "Unproven",
+  "distance_why": "Six months old; its edge is a growing corpus of agent runs across 200K+ scanned sites plus standards work with Google, Anthropic and OpenAI, but revenue is undisclosed and labs or Cloudflare could ship the same layer.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Ora's $75M to make the web ready for AI agents (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+   },
+   {
+    "label": "Ora: We raised $75M (Dec 2026)",
+    "url": "https://ora.ai/blog/we-raised-75m"
+   }
+  ],
+  "hiring_locations": [
+   "Tel Aviv"
+  ]
+ },
+ {
+  "name": "Ro",
+  "slug": "ro",
+  "site": "https://ro.co",
+  "careers_url": "https://jobs.lever.co/ro",
+  "what_they_do": "Direct-to-patient telehealth and pharmacy for weight loss (GLP-1s), sexual health, hair and skin",
+  "problem": "Patients struggle to get affordable, convenient prescriptions and ongoing care without insurance hassles or clinic visits",
+  "industry": "Telehealth / direct-to-patient healthcare",
+  "stage": "Series D (self-funded since 2022)",
+  "last_round": "$150M",
+  "last_round_date": "Feb 2022",
+  "lead_investors": "ShawSpring Partners (2022); General Catalyst, FirstMark, TQ Ventures",
+  "total_open_roles": "53",
+  "ops_roles": "Manager, Practice Operations (NY or Remote); Director, Care Delivery Learning & Development (NY or Remote); Director, Pharmacy Automation; Fulfillment Supervisor",
+  "hiring_trend": "406 staff (Oct 2026) vs 596 peak (May 2022) after the 2022 refounding; 53 open roles incl. Boynton Beach, FL pharmacy",
+  "headcount": "~406",
+  "latest_news": "CEO says Ro passed a $3B+ revenue run rate, nearly 10x since its 2022 refounding",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.nytimes.com/2026/11/11/business/dealbook/ro-revenue-glp1.html",
+  "traction": "$3B+ annualized revenue run rate (Nov 2026), 100%+ revenue CAGR for three years; self-funding",
+  "red_flags": "Watch (not scored): law-firm mass-arbitration campaigns over health data shared via ad trackers (2026) and TCPA marketing-text class actions (Oct-Nov 2026, no class certified); revenue concentrated in GLP-1s priced by Novo/Lilly. No FDA warning letter found.",
+  "red_flags_sources": [
+   {
+    "label": "PII.ai: law firm ad recruiting Ro users for health-privacy arbitration (Oct 2026)",
+    "url": "https://www.pii.ai/blog/ro-health-privacy-lawsuit-ad"
+   },
+   {
+    "label": "Claim: Wolf v. Roman Health Ventures TCPA class action, N.D. Tex. (Oct 2026)",
+    "url": "https://claimmoney.com/lawsuits/ro-marketing-texts-after-stop-lawsuit/"
+   }
+  ],
+  "score": "5.0",
+  "zone": "Sprint",
+  "status": "new",
+  "glassdoor_rating": "3.6",
+  "glassdoor_reviews": "187",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Ro-Reviews-E2170136.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Scale",
+  "distance": "Half",
+  "distance_why": "A leading US direct-to-patient telehealth brand with its own pharmacies and patients in nearly every county, scaling GLP-1 care to a $3B+ run rate; Hims & Hers is a larger public rival and drug pricing sits with Novo Nordisk and Lilly.",
+  "distance_sources": [
+   {
+    "label": "Z Reitano: Refounding Ro to $3B+ run rate (Nov 2026)",
+    "url": "https://x.com/ZReitano/status/2120502035455811893"
+   },
+   {
+    "label": "Pulse 2.0: Ro $3B+ run rate, 406 staff (Nov 2026)",
+    "url": "https://pulse2.com/ro-3-billion-plus-revenue-run-rate-reflects-nearly-10-fold-growth-following-2022-company-restructuring"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Romeoville",
+   "Los Angeles",
+   "Remote"
+  ]
+ },
+ {
+  "name": "Polymarket",
+  "slug": "polymarket",
+  "site": "https://polymarket.com",
+  "careers_url": "https://jobs.ashbyhq.com/polymarket",
+  "what_they_do": "Prediction market for trading on real-world events, with a CFTC-regulated US exchange",
+  "problem": "People want a liquid, real-money way to express and read forecasts on elections, sports and news",
+  "industry": "Prediction markets / fintech",
+  "stage": "Series E (Series F pending)",
+  "last_round": "$600M",
+  "last_round_date": "Mar 2026",
+  "lead_investors": "Intercontinental Exchange (strategic, ~$1.6B invested); 1789 Capital leading a reported $1B round at $21B",
+  "total_open_roles": "29",
+  "ops_roles": "Technical Program Manager, CX Tooling (NY); Incubation Management Lead, CX (NY/remote); Trust and Safety Program Manager (NY); Workplace Lead (NY)",
+  "hiring_trend": "~380 (Jun 2026) → ~600 staff (Oct-Nov 2026, Tracxn/LinkedIn); Nov 2026 reorg cut contractors and some staff",
+  "headcount": "~600",
+  "latest_news": "Says annualized revenue topped $1.8B, driven by its US exchange",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.cnbc.com/2026/11/10/polymarket-annualized-revenue-us-growth.html",
+  "traction": "$1.8B+ annualized revenue (Nov 2026), up from $1B+ in June; US monthly volume +266% Jun-Oct",
+  "red_flags": "CFTC reopened a probe (Oct 2026) into whether Polymarket broke its 2022 settlement (geofencing, US advertising, onboarding), while its US exchange fights state enforcement and litigation over sports contracts. Watch (not scored): Nov 2026 reorg cut contractors and some full-time staff (company says not cash-driven; viral 30% figure denied); insider-trading indictments of users on its international platform; the $1B Series F is reported, not announced.",
+  "red_flags_sources": [
+   {
+    "label": "Reuters: US agency again probing whether Polymarket broke 2022 settlement (Oct 2026)",
+    "url": "https://www.reuters.com/business/finance/us-agency-is-again-probing-if-polymarket-broke-2022-settlement-sources-says-2026-10-27"
+   },
+   {
+    "label": "Front Office Sports: Polymarket scrutiny intensifies (2026)",
+    "url": "https://frontofficesports.com/article/polymarket-scrutiny-intensifies-lawsuit/"
+   },
+   {
+    "label": "Front Office Sports: Polymarket cuts jobs amid push to professionalize (Nov 2026)",
+    "url": "https://frontofficesports.com/article/polymarket-cuts-jobs-amid-push-to-professionalize/"
+   }
+  ],
+  "score": "3.75",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "3.8",
+  "glassdoor_reviews": "6",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Polymarket-Reviews-E6828642.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Network",
+  "distance": "Half",
+  "distance_why": "Strong #2 prediction market with the best-known global brand and an ICE partnership, but Kalshi handles roughly three of every four US dollars traded and the US business is exposed to state and CFTC action.",
+  "distance_sources": [
+   {
+    "label": "Front Office Sports: Kalshi 73% vs Polymarket ~18% of Q3 volume (Nov 2026)",
+    "url": "https://frontofficesports.com/newsletter/asset-class-polymarket-layoffs/"
+   },
+   {
+    "label": "CNBC: Polymarket annualized revenue tops $1.8B (Nov 2026)",
+    "url": "https://www.cnbc.com/2026/11/10/polymarket-annualized-revenue-us-growth.html"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Remote"
+  ]
+ },
+ {
+  "name": "E2B",
+  "slug": "e2b",
+  "site": "https://e2b.dev",
+  "careers_url": "https://jobs.ashbyhq.com/e2b",
+  "what_they_do": "Secure cloud sandboxes where AI agents run code, browse and work with files",
+  "problem": "Teams shipping agents need isolated, fast computers to run untrusted AI-generated code safely at scale",
+  "industry": "AI infrastructure / agent sandboxes",
+  "stage": "Series A",
+  "last_round": "$21M",
+  "last_round_date": "Jul 2025",
+  "lead_investors": "Insight Partners",
+  "total_open_roles": "19",
+  "ops_roles": "Partnerships & Startup Program Manager (SF); Business Analytics Engineer (SF); Support Engineer (Prague)",
+  "hiring_trend": "~20 → ~55 staff in a year (LinkedIn); 19 open roles, SF and Prague",
+  "headcount": "~55",
+  "latest_news": "Passed $120M annualized run rate, up 15x from $8M a year earlier, all inbound",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.businesswire.com/news/home/20261105034133/en/E2B-Which-Gives-AI-Agents-Their-Own-Cloud-Computers-Passes-%24120-Million-in-Annualized-Run-Rate-With-100-Inbound",
+  "traction": "$120M annualized run rate (Oct 2026), up 15x YoY; 3B+ sandboxes started; 94 of Fortune 100 signed up",
+  "red_flags": "Watch (not scored): a researcher published in Sep 2026 that four security advisories (one rated critical) on its open-source infra sat unpatched for 90 days; several short regional outages in 2026 (full 29-min outage Jun 25). No layoffs, lawsuits or down round found.",
+  "red_flags_sources": [
+   {
+    "label": "Volkan Kutal: four unpatched findings in E2B's open-source sandbox platform (Sep 2026)",
+    "url": "https://volkankutal.com/research/e2b-ninety-days.html"
+   },
+   {
+    "label": "E2B status: Jun 25, 2026 outage write-up",
+    "url": "https://status.e2b.dev/incidents/01KVYDD98RNPD48XQ9RREZFPN3/write-up"
+   }
+  ],
+  "score": "3.5",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Scale",
+  "distance": "Half",
+  "distance_why": "A leading agent-sandbox platform with broad adoption (Manus, 94 of the Fortune 100, 15M+ monthly SDK downloads) and open-source pull, but Modal, Daytona and the big clouds sell the same compute primitive.",
+  "distance_sources": [
+   {
+    "label": "Dealroom: E2B passes 3B sandboxes on $120M run rate (Nov 2026)",
+    "url": "https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate"
+   },
+   {
+    "label": "Sacra: E2B $120M annualized revenue (Oct 2026)",
+    "url": "https://sacra.com/c/e2b"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "Prague",
+   "Remote (Europe)"
+  ]
+ },
+ {
+  "name": "Glia",
+  "slug": "glia",
+  "site": "https://www.glia.com",
+  "careers_url": "https://jobs.ashbyhq.com/glia",
+  "what_they_do": "Banking AI platform: voice and digital AI agents, staff copilot and CRM for banks and credit unions",
+  "problem": "Community banks and credit unions can't afford megabank-level digital service and contact-center efficiency",
+  "industry": "Vertical AI / banking customer service",
+  "stage": "Series D",
+  "last_round": "$45M",
+  "last_round_date": "Mar 2022",
+  "lead_investors": "Insight Partners",
+  "total_open_roles": "26",
+  "ops_roles": "Renewals and Commercial Operations Manager (US-Remote); Banking AI Advisor, Customer Success (US-Remote); Senior Associate, Launch Manager (Mexico); Financial Institution Advisor (US-Remote)",
+  "hiring_trend": "191 (Oct 2024) → 268 staff (Sep 2026) per 6figr; +6% past year (TrueUp); 26 open roles",
+  "headcount": "~270-390",
+  "latest_news": "Passed $100M ARR and turned cash-flow positive; AI sales up 93% YoY",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.glia.com/news/glia-surpasses-100m-arr-powered-by-accelerated-adoption-of-its-banking-ai-platform",
+  "traction": "$100M+ ARR, cash-flow positive (Nov 2026); AI product sales +93% YoY in Q3; 700+ banks and credit unions",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "4.75",
+  "zone": "Sprint",
+  "status": "new",
+  "glassdoor_rating": "4.3",
+  "glassdoor_reviews": "185",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Glia-Reviews-E1041718.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Lock-in",
+  "distance": "Half",
+  "distance_why": "A category leader in AI customer service for community banks and credit unions (700+ institutions, core-banking integrations, compliance-grade AI), competing with NICE, Genesys and other contact-center vendors.",
+  "distance_sources": [
+   {
+    "label": "Business Wire: Glia passes $100M ARR, cash-flow positive (Nov 2026)",
+    "url": "https://www.businesswire.com/news/home/20261109459451/en/Glia-Accelerates-Past-%24100M-ARR-With-Positive-Cash-Flow-Driven-by-Rapid-Adoption-of-its-Banking-AI-Platform"
+   }
+  ],
+  "hiring_locations": [
+   "Tallinn",
+   "Tartu",
+   "Vancouver",
+   "Remote (US)",
+   "Remote (Poland)"
+  ]
+ },
+ {
+  "name": "Everlaw",
+  "slug": "everlaw",
+  "site": "https://www.everlaw.com",
+  "careers_url": "https://boards.greenhouse.io/everlaw",
+  "what_they_do": "Cloud ediscovery and AI litigation platform for law firms, corporations and government",
+  "problem": "Legal teams must search, review and build cases from huge volumes of evidence quickly, securely and defensibly",
+  "industry": "Legal tech / ediscovery",
+  "stage": "Series D",
+  "last_round": "$202M",
+  "last_round_date": "Nov 2021",
+  "lead_investors": "TPG Growth",
+  "total_open_roles": "40",
+  "ops_roles": "Sr. Partner Onboarding & Success Manager (Oakland); Renewals Manager (Oakland); Customer Success Manager I (NY, Oakland); Design Program Manager (Oakland)",
+  "hiring_trend": "Headcount +21% Jan 2024 → Sep 2026 (workforce.ai, ~535 staff); 40 open roles",
+  "headcount": "~535",
+  "latest_news": "Surpassed $200M revenue run rate; becomes evidence layer for seven AI platforms",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.everlaw.com/press/release/everlaw-surpasses-200-million-run-rate",
+  "traction": "$200M+ run rate (Nov 2026), doubled in three years and accelerating; 1,700+ customers incl. DOJ, 93 of Am Law 200",
+  "red_flags": "Watch (not scored): 2026 Glassdoor reviews cite redundancies, 'frequent layoffs with little transparency' and a top-heavy People team; last reported layoff was ~10% in May 2023, outside the window.",
+  "red_flags_sources": [
+   {
+    "label": "Glassdoor: Everlaw reviews (3.9, 176 reviews)",
+    "url": "https://www.glassdoor.com/Reviews/Everlaw-Reviews-E750075.htm"
+   },
+   {
+    "label": "TrueUp: Everlaw layoff history (May 2023, 10%)",
+    "url": "https://www.trueup.io/co/everlaw"
+   }
+  ],
+  "score": "3.5",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "3.9",
+  "glassdoor_reviews": "176",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Everlaw-Reviews-E750075.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Lock-in",
+  "distance": "Half",
+  "distance_why": "Leading cloud ediscovery platform with deep government and Am Law adoption and new AI-connector revenue, but Relativity remains larger and legal AI players (Harvey, Legora) are moving into review work.",
+  "distance_sources": [
+   {
+    "label": "Everlaw: surpasses $200M run rate (Nov 2026)",
+    "url": "https://www.everlaw.com/press/release/everlaw-surpasses-200-million-run-rate"
+   }
+  ],
+  "hiring_locations": [
+   "Oakland",
+   "New York",
+   "Washington, DC"
+  ]
+ },
+ {
+  "name": "Adaptive Innovations",
+  "slug": "adaptive-innovations",
+  "site": "https://www.adaptive.co",
+  "careers_url": "https://jobs.ashbyhq.com/adaptive-innovations",
+  "what_they_do": "AI-native home health provider: own clinicians, with AI agents running intake, scheduling and billing",
+  "problem": "About 40% of home health referrals are turned away because paperwork and coordination cost more than the visit pays",
+  "industry": "AI-native healthcare provider / home health",
+  "stage": "Series A",
+  "last_round": "$50M",
+  "last_round_date": "Jun 2026",
+  "lead_investors": "Felicis (A); Bain Capital Ventures (seed)",
+  "total_open_roles": "283",
+  "ops_roles": "Special Projects Lead (NYC); Manager, Live Operations (NYC, Dallas, Austin); Revenue Operations Manager (Remote); Revenue Cycle Manager (Remote)",
+  "hiring_trend": "~400 staff (Jun 2026), patient admissions 3x YTD; 12 corporate + 271 care roles open, incl. Florida sales leadership (Miami)",
+  "headcount": "~400",
+  "latest_news": "Passed $100M annualized revenue as AI agents tripled patient admissions",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.adaptive.co/blog/ai-agents-behind-100m-revenue",
+  "traction": "$100M+ annualized revenue (Nov 2026) about 18 months after launch; 5,000+ active patients; admissions 3x YTD",
+  "red_flags": "Watch (not scored): Jan 2026 law-firm data-breach investigation into Standards Home Health d/b/a Adaptive Home Health; Indeed reviews (3.3/28) cite micromanagement and growing too fast.",
+  "red_flags_sources": [
+   {
+    "label": "Strauss Borrelli: Adaptive Home Health data breach investigation (Jan 2026)",
+    "url": "https://straussborrelli.com/2026/01/06/adaptive-home-health-data-breach-investigation/"
+   },
+   {
+    "label": "Indeed: Adaptive Home Health reviews",
+    "url": "https://www.indeed.com/cmp/Adaptive-Home-Health-1/reviews"
+   }
+  ],
+  "score": "4.5",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "4.3",
+  "glassdoor_reviews": "22",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Adaptive-Home-Health-Reviews-E6894502.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Scale",
+  "distance": "Unproven",
+  "distance_why": "Fast start ($100M revenue in ~18 months across four states, lower rehospitalization rates), but it is a young roll-up in a fragmented, heavily scrutinized Medicare-adjacent market, too early to judge durability.",
+  "distance_sources": [
+   {
+    "label": "Adaptive: The AI agents behind $100M revenue (Nov 2026)",
+    "url": "https://www.adaptive.co/blog/ai-agents-behind-100m-revenue"
+   },
+   {
+    "label": "Home Health Care News: Adaptive Innovations lands $50M Series A (Jun 2026)",
+    "url": "https://homehealthcarenews.com/2026/06/ai-powered-home-health-provider-adaptive-innovations-lands-50m-series-a"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Las Vegas",
+   "Florida",
+   "Remote"
+  ]
+ },
+ {
+  "name": "Amp",
+  "slug": "amp",
+  "site": "https://ampcode.com",
+  "careers_url": "https://ampcode.com/about",
+  "what_they_do": "Frontier AI coding agent and cloud dev environment (Orbs), spun out of Sourcegraph",
+  "problem": "Developers want agents that build, test and ship software end to end without managing the infrastructure",
+  "industry": "AI coding agents / developer tools",
+  "stage": "Spinout (no outside raise)",
+  "last_round": "none (profitable spinout)",
+  "last_round_date": "Dec 2025",
+  "lead_investors": "Cap table carried over from Sourcegraph: Sequoia, a16z, Redpoint, Craft, Goldcrest; Felicis",
+  "total_open_roles": "n.a.",
+  "ops_roles": "",
+  "hiring_trend": "21 people; a year-long hiring freeze tied to the spinout ended Nov 2026; no public job board",
+  "headcount": "~21",
+  "latest_news": "CEO Quinn Slack says Amp passed $100M+ ARR with 21 people, profitably",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.arr.club/signal/amp-passed-100m-arr-with-21-people-profitable",
+  "traction": "$100M+ ARR with 21 people, profitable (Nov 2026, CEO); ~$4.8M ARR per employee",
+  "red_flags": "Watch (not scored): revenue and profit figures are self-reported in a conference talk; Sep 2026 pricing made Amp free with user-supplied compute; crowded field (Claude Code, Codex, Cursor).",
+  "red_flags_sources": [
+   {
+    "label": "Sean Weldon: Amp's $100M+ ARR figures are self-reported (Nov 2026)",
+    "url": "https://www.sean-weldon.com/blog/2026-11-30-how-21-people-built-a-100m-agent-company-quinn-slack-amp"
+   },
+   {
+    "label": "Latent Space wiki: Amp Code pricing change (Sep 2026)",
+    "url": "https://latent.space/wiki/amp-code"
+   }
+  ],
+  "score": "3.0",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "None yet",
+  "distance": "10K",
+  "distance_why": "Respected, profitable frontier coding agent with enterprise users (Intel, Westpac, Indeed), but a follower behind Cursor and the labs' own agents (Claude Code, Codex) that sell directly to the same developers.",
+  "distance_sources": [
+   {
+    "label": "Amp: About (team of 21, customers, investors)",
+    "url": "https://ampcode.com/about"
+   },
+   {
+    "label": "ARR Club: Amp passed $100M+ ARR (Nov 2026)",
+    "url": "https://www.arr.club/signal/amp-passed-100m-arr-with-21-people-profitable"
+   }
+  ],
+  "hiring_locations": []
+ },
+ {
+  "name": "Arcfront",
+  "slug": "arcfront",
+  "site": "https://arcfront.ai",
+  "careers_url": "https://jobs.ashbyhq.com/Arcfront",
+  "what_they_do": "Turns records of expert decisions into training data, RL environments and evals for frontier labs",
+  "problem": "Frontier models ace benchmarks but lack the judgment experts use on real work, and labs lack data that captures it",
+  "industry": "AI training data / RL environments",
+  "stage": "Seed",
+  "last_round": "$2M",
+  "last_round_date": "Nov 2026",
+  "lead_investors": "Kearny Jackson",
+  "total_open_roles": "15",
+  "ops_roles": "Engagement Manager, Frontier Labs (SF); Finance Director (SF)",
+  "hiring_trend": "~200 staff on LinkedIn (Nov 2026), built in ~12 months; 15 open roles, SF and Bengaluru",
+  "headcount": "~200",
+  "latest_news": "Out of stealth: says four of five frontier labs are customers; investors cite ~$1B run rate",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront",
+  "traction": "~$70-80M monthly revenue in ~11 months (founder, lead investor); 4 of 5 frontier labs, 300+ enterprise partners",
+  "red_flags": "Watch (not scored): ownership unclear (operates as Evaratus Inc., formerly Scaler AI Labs); revenue claims come from the founder and investors, labs unnamed, and much of it is project-based rather than recurring; likely high customer concentration.",
+  "red_flags_sources": [
+   {
+    "label": "Inc42: Arcfront operates under Evaratus Inc., formerly Scaler AI Labs (Nov 2026)",
+    "url": "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront"
+   },
+   {
+    "label": "i10X: what Arcfront's $1B run rate does and doesn't confirm (Nov 2026)",
+    "url": "https://i10x.ai/news/arcfront-launch-frontier-labs-1-billion-run-rate-rl-environments"
+   }
+  ],
+  "score": "4.5",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 3, 2026",
+  "engine": "Data",
+  "distance": "Unproven",
+  "distance_why": "Remarkable first-year scale with four of five frontier labs, but just out of stealth, revenue unverified and concentrated in a few lab budgets, in a crowded data-vendor field (Mercor, Surge, Turing).",
+  "distance_sources": [
+   {
+    "label": "Sriram Krishnan: Arcfront launch (Nov 2026)",
+    "url": "https://sriramkrishnan.substack.com/p/arcfront"
+   },
+   {
+    "label": "i10X: Arcfront $1B run rate, what is confirmed (Nov 2026)",
+    "url": "https://i10x.ai/news/arcfront-launch-frontier-labs-1-billion-run-rate-rl-environments"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "Bengaluru"
+  ]
  }
 ]

@@ -1,0 +1,72 @@
+{
+  "slug": "glia",
+  "checked": "Dec 3, 2026",
+  "depth": "light",
+  "founded": 2012,
+  "hq": "New York, NY",
+  "headcount_est": {
+    "value": "~268",
+    "as_of": "Sep 2026",
+    "source": "https://6figr.com/company/glia"
+  },
+  "leadership": [
+    {
+      "name": "Dan Michaeli",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.glia.com/blog/youve-compromised-long-enough"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B",
+      "date": "2019-03",
+      "amount": "$20M",
+      "valuation": null,
+      "lead": "Insight Partners",
+      "source": "https://yespress.io/glia"
+    },
+    {
+      "round": "Series C",
+      "date": "2021-01",
+      "amount": "$78M",
+      "valuation": null,
+      "lead": "Insight Partners",
+      "source": "https://yespress.io/glia"
+    },
+    {
+      "round": "Series D",
+      "date": "2022-03",
+      "amount": "$45M",
+      "valuation": "$1B+",
+      "lead": "Insight Partners",
+      "source": "https://tracxn.com/d/companies/glia/__qWv1c7Ea-ol84yRYrtUAisZeJHUMKhAFGjDppAZFJdg/funding-and-investors"
+    }
+  ],
+  "total_raised": "~$152M",
+  "revenue_est": "$100M+ ARR, cash-flow positive (company, Nov 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-11",
+      "headline": "Passes $100M ARR with positive cash flow; AI sales +93% YoY",
+      "url": "https://www.glia.com/news/glia-surpasses-100m-arr-powered-by-accelerated-adoption-of-its-banking-ai-platform"
+    },
+    {
+      "date": "2026-09",
+      "headline": "Launches Glia Relationship Management (banking CRM) and Glia Branch",
+      "url": "https://www.glia.com/news/glia-introduces-banking-crm-and-branch-intelligence-to-supercharge-agentic-banking"
+    },
+    {
+      "date": "2022-03",
+      "headline": "Raises $45M Series D at $1B+ led by Insight Partners",
+      "url": "https://tracxn.com/d/companies/glia/__qWv1c7Ea-ol84yRYrtUAisZeJHUMKhAFGjDppAZFJdg/funding-and-investors"
+    }
+  ],
+  "competitors": [
+    "NICE",
+    "Genesys",
+    "Kasisto",
+    "Interface.ai"
+  ]
+}
