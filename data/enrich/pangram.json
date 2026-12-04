@@ -1,0 +1,76 @@
+{
+  "slug": "pangram",
+  "checked": "Dec 4, 2026",
+  "depth": "light",
+  "founded": 2023,
+  "hq": "Brooklyn, NY",
+  "headcount_est": {
+    "value": "~30",
+    "as_of": "Dec 2026",
+    "source": "https://content.pitchbook.com/profiles/company/626236-93"
+  },
+  "leadership": [
+    {
+      "name": "Max Spero",
+      "title": "Co-founder & CEO (ex-Nuro, Google)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.pangram.com/blog/series-a"
+    },
+    {
+      "name": "Bradley Emi",
+      "title": "Co-founder & CTO (ex-Tesla Autopilot, Absci)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$50M",
+      "valuation": "$250M (reported)",
+      "lead": "Andreessen Horowitz",
+      "source": "https://www.pangram.com/blog/series-a"
+    },
+    {
+      "round": "Seed",
+      "date": "2026-07",
+      "amount": "$9M",
+      "valuation": "~$50M (reported)",
+      "lead": "Menlo Ventures",
+      "source": "https://techcrunch.com/2026/07/29/as-ai-content-floods-the-internet-pangram-raises-9m-to-detect-it/"
+    }
+  ],
+  "total_raised": "~$63M",
+  "revenue_est": "~$2.8M/yr (Inven estimate, Nov 2026); revenue rate up 35x in a year (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $50M Series A led by a16z at a reported $250M valuation",
+      "url": "https://www.capitalbrief.com/briefing/ai-detector-valued-at-usd250m-in-a16z-series-a-1cc72ff2-3579-469c-b099-07d2be283adb"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Launches Pangram Image 1.0 for AI image and video detection",
+      "url": "https://www.trueup.io/co/pangram"
+    },
+    {
+      "date": "2026-09",
+      "headline": "WIRED: Pangram emerges as the gold standard of AI detection",
+      "url": "https://www.wired.com/story/pangram-has-emerged-as-the-gold-standard-of-ai-detection/"
+    },
+    {
+      "date": "2026-07",
+      "headline": "Raises $9M seed led by Menlo Ventures",
+      "url": "https://techcrunch.com/2026/07/29/as-ai-content-floods-the-internet-pangram-raises-9m-to-detect-it/"
+    }
+  ],
+  "competitors": [
+    "GPTZero (Superhuman)",
+    "Turnitin",
+    "Originality.ai",
+    "Copyleaks"
+  ]
+}

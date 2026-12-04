@@ -1,0 +1,83 @@
+{
+  "slug": "method-security",
+  "checked": "Dec 4, 2026",
+  "depth": "light",
+  "founded": 2023,
+  "hq": "New York, NY (and Washington, DC)",
+  "headcount_est": {
+    "value": "~40",
+    "as_of": "Dec 2026",
+    "source": "https://www.bankinfosecurity.com/method-security-gets-140m-for-ai-infrastructure-for-defense-a-33601"
+  },
+  "leadership": [
+    {
+      "name": "Sam Jones",
+      "title": "Co-founder & CEO (ex-Palantir cybersecurity lead)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.method.security/blog/series-b"
+    },
+    {
+      "name": "Sean Hacker",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/"
+    },
+    {
+      "name": "Daniel Kelly",
+      "title": "Co-founder & President",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B",
+      "date": "2026-12",
+      "amount": "$140M",
+      "valuation": "$1.4B",
+      "lead": "Elad Gil, Thrive Capital",
+      "source": "https://www.method.security/blog/series-b"
+    },
+    {
+      "round": "Seed + Series A",
+      "date": "2025-11",
+      "amount": "$26M",
+      "valuation": null,
+      "lead": "Andreessen Horowitz (seed), General Catalyst (A)",
+      "source": "https://aifundingtracker.com/method-security-funding/"
+    }
+  ],
+  "total_raised": "$166M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $140M Series B at $1.4B led by Elad Gil and Thrive",
+      "url": "https://www.method.security/blog/series-b"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Platform reaches FedRAMP High via Palantir FedStart",
+      "url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/"
+    },
+    {
+      "date": "2026-09",
+      "headline": "US Space Force awards $30M STRATFI",
+      "url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/"
+    },
+    {
+      "date": "2025-11",
+      "headline": "Raises $26M seed and Series A (a16z, General Catalyst)",
+      "url": "https://aifundingtracker.com/method-security-funding/"
+    }
+  ],
+  "competitors": [
+    "Horizon3.ai",
+    "Pentera",
+    "XBOW",
+    "Cathedral"
+  ]
+}

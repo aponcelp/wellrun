@@ -2525,6 +2525,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "method-security": {
+  "url": "https://www.method.security/content/seo/method-graphic-social-1200x628.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-04"
+ },
  "midi-health": {
   "url": "https://images.prismic.io/joinmidi-marketing/EFAH_Ivr-NgE0k2D_Home-hero-image-clean.jpg?auto=format,compress&rect=0,79,3960,2079&w=2400&h=1260",
   "kind": "og",
@@ -2992,6 +2998,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "pangram": {
+  "url": "https://pangram-public.s3.us-east-1.amazonaws.com/web/Home+Page/og-pangram.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-04"
  },
  "papa": {
   "url": "https://images.papa.com/wp-content/uploads/2025/01/papa-share-image.png",
