@@ -1,0 +1,216 @@
+{
+ "week": "2026-12-06",
+ "title": "Baseten and Cognition raise $6B, and December aging reshuffles the 100",
+ "lede": "Two giants closed rounds this week: Baseten's $3B Series G at $30B and Cognition's $3B+ at $78B. Both were already at full funding points, so they only nudge up a spot or two. The real movement: Outset and Augment climbed on fresh rounds, and a batch of May 2026 rounds hit six months and lost half a point, pushing seven companies out of the 100.",
+ "sections": [
+  {
+   "heading": "The climbers",
+   "items": [
+    {
+     "slug": "augment",
+     "name": "Augment",
+     "move": "#499 → #195",
+     "score": "2.75 → 4.25",
+     "zone": "Steady → Race",
+     "why": "A $100M Series B led by Generation Investment Management (Dec 1) replaced a 15-month-old Series A in the funding points. Revenue is up 20x this year."
+    },
+    {
+     "slug": "outset",
+     "name": "Outset",
+     "move": "#179 → #83",
+     "score": "4.5 → 5.0",
+     "zone": "Race → Sprint",
+     "why": "An $80M Series C led by Scale Venture Partners (Dec 2), with Dropbox, Figma and HubSpot investing. Enters the 100."
+    },
+    {
+     "slug": "fabric",
+     "name": "Fabric",
+     "move": "#537 → #290",
+     "score": "2.5 → 3.75",
+     "zone": "Steady → Tempo",
+     "why": "An undisclosed Series B confirmed to Axios Pro (Dec 4), plus the PlushCare acquisition. Hiring points moved slightly down with 19 roles."
+    },
+    {
+     "slug": "whop",
+     "name": "Whop",
+     "move": "#276 → #180",
+     "score": "3.75 → 4.25",
+     "zone": "Tempo → Race",
+     "why": "Open roles doubled from 12 to 24, one step up in hiring points."
+    },
+    {
+     "slug": "armadin",
+     "name": "Armadin",
+     "move": "#183 → #117",
+     "score": "4.5 → 4.75",
+     "zone": "Race → Sprint",
+     "why": "Open roles grew from 25 to 33, full hiring points."
+    }
+   ]
+  },
+  {
+   "heading": "The big deals",
+   "items": [
+    {
+     "slug": "baseten",
+     "name": "Baseten",
+     "move": "#11 → #10",
+     "score": "5.5 → 5.5",
+     "zone": "Sprint → Sprint",
+     "why": "A $3B Series G at $30B (Dec 3), led by Sands Capital and Altimeter, in tranches at $26B and $30B. Run-rate revenue tripled since June. Already at full funding points."
+    },
+    {
+     "slug": "cognition",
+     "name": "Cognition",
+     "move": "#7 → #5",
+     "score": "5.5 → 5.5",
+     "zone": "Sprint → Sprint",
+     "why": "More than $3B at $78B (Dec 3), led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir, three months after $48B. Run-rate revenue is over $1.4B."
+    },
+    {
+     "slug": "terrafirma",
+     "name": "TerraFirma",
+     "move": "#122 → #114",
+     "score": "4.75 → 4.75",
+     "zone": "Sprint → Sprint",
+     "why": "A $290M Series B at $2.9B led by Felicis (Dec 1), under five months after its Series A. Funding points unchanged."
+    },
+    {
+     "slug": "gaiia",
+     "name": "gaiia",
+     "move": "#172 → #163",
+     "score": "4.5 → 4.5",
+     "zone": "Race → Race",
+     "why": "Added $22.5M to its Series B (now $62.5M), co-led by JMI and Inovia, after revenue doubled in under six months."
+    }
+   ]
+  },
+  {
+   "heading": "The drops",
+   "items": [
+    {
+     "slug": "function-health",
+     "name": "Function Health",
+     "move": "#98 → #274",
+     "score": "4.75 → 3.75",
+     "zone": "Sprint → Tempo",
+     "why": "Open roles fell from 29 to 12 (one point of hiring and aging combined) and its Nov 2025 round aged a bucket."
+    },
+    {
+     "slug": "cresta",
+     "name": "Cresta",
+     "move": "#143 → #342",
+     "score": "4.5 → 3.5",
+     "zone": "Race → Tempo",
+     "why": "Its $125M round turned 25 months old and dropped a full point of funding credit. Salesforce has agreed to acquire it."
+    },
+    {
+     "slug": "flex-rent",
+     "name": "Flex",
+     "move": "#250 → #466",
+     "score": "4.0 → 3.0",
+     "zone": "Tempo → Steady",
+     "why": "Its Nov 2024 round aged out of funding points."
+    },
+    {
+     "slug": "faire",
+     "name": "Faire",
+     "move": "#604 → #766",
+     "score": "1.75 → 1.25",
+     "zone": "Steady → Warm-up",
+     "why": "Its Nov 2025 tender aged a bucket."
+    }
+   ]
+  },
+  {
+   "heading": "The red flags",
+   "items": [
+    {
+     "slug": "flock-safety",
+     "name": "Flock Safety",
+     "move": "#627 → #767",
+     "score": "1.5 → 1.25",
+     "zone": "Steady → Warm-up",
+     "why": "Cut 28% of staff (391 jobs per its WARN notice) on Dec 2, after an 18% voluntary buyout in October. The layoff was already flagged; the score moved on roles and aging."
+    },
+    {
+     "slug": "scale-ai",
+     "name": "Scale AI",
+     "move": "—",
+     "score": "—",
+     "zone": "Steady",
+     "why": "Confirmed cuts of dozens on its frontier data team (Dec 4). Watch item only, not scored."
+    },
+    {
+     "slug": "character-ai",
+     "name": "Character.AI",
+     "move": "—",
+     "score": "—",
+     "zone": "Cool-down",
+     "why": "Bankruptcy auction won by Smirks and Pangs at $24.7M cash (about $32M with other consideration). Court approval still pending."
+    }
+   ]
+  },
+  {
+   "heading": "The exits",
+   "items": [
+    {
+     "slug": "deepinfra",
+     "name": "DeepInfra",
+     "move": "#51 → #101",
+     "score": "5.25 → 4.75",
+     "zone": "Sprint → Sprint",
+     "why": "Its May 2026 round hit six months and lost half a point of funding credit. Just outside the 100."
+    },
+    {
+     "slug": "pace",
+     "name": "Pace",
+     "move": "#77 → #151",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "May 2026 round aged six months, half a point lost."
+    },
+    {
+     "slug": "lambda",
+     "name": "Lambda",
+     "move": "#76 → #148",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "Nov 2025 round aged past 12 months, half a point lost."
+    },
+    {
+     "slug": "hippocratic-ai",
+     "name": "Hippocratic AI",
+     "move": "#75 → #147",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "Nov 2025 round aged past 12 months, half a point lost."
+    },
+    {
+     "slug": "dust",
+     "name": "Dust",
+     "move": "#69 → #139",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "May 2026 round aged six months, half a point lost."
+    },
+    {
+     "slug": "sardine",
+     "name": "Sardine",
+     "move": "#79 → #153",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "May 2026 round aged six months, half a point lost."
+    },
+    {
+     "slug": "tessera-labs",
+     "name": "Tessera Labs",
+     "move": "#91 → #173",
+     "score": "5.0 → 4.5",
+     "zone": "Sprint → Race",
+     "why": "May 2026 round aged six months, half a point lost."
+    }
+   ]
+  }
+ ]
+}
