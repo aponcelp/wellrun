@@ -46063,5 +46063,58 @@
    "New York",
    "Washington, DC"
   ]
+ },
+ {
+  "name": "Catena Labs",
+  "slug": "catena-labs",
+  "site": "https://catena.com",
+  "careers_url": "https://jobs.ashbyhq.com/catena",
+  "what_they_do": "Accounts, payments and spending controls for AI agents; building a national trust bank",
+  "problem": "Businesses can't safely let AI agents move money without identity, limits, approvals and an audit trail",
+  "industry": "Agentic finance / stablecoin banking infrastructure",
+  "stage": "Series A",
+  "last_round": "$30M",
+  "last_round_date": "May 2026",
+  "lead_investors": "Acrew Capital, a16z crypto",
+  "total_open_roles": "5",
+  "ops_roles": "Trust Operations Manager; BSA Operations Manager; Compliance Program Manager",
+  "hiring_trend": "Headcount ~9 (May 2025) → ~11 (May 2026) → ~20-22 on LinkedIn (Dec 2026); 5 open roles",
+  "headcount": "~20",
+  "latest_news": "Noah launches Agentic Finance Platform using Catena for agent identity and spending controls",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena",
+  "traction": "Private access since May 2026; OCC conditional trust-bank approval Sep 2026; Noah partnership; no revenue disclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "2.5",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 7, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Early: a ~20-person Series A company in private access with no disclosed customers or volume; the trust charter (if it opens) would be a real moat, but Coinbase, Stripe/Bridge, Circle and Skyfire are all chasing agent payments.",
+  "distance_sources": [
+   {
+    "label": "OCC Corporate Decision #1392: preliminary conditional approval for Catena Trust Bank, N.A. (Sep 2026)",
+    "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1392.pdf"
+   },
+   {
+    "label": "Fortune: Catena Labs $30M Series A (May 2026)",
+    "url": "https://fortune.com/2026/05/20/catena-labs-series-a-sean-neville-ai-native-bank"
+   },
+   {
+    "label": "The Paypers: Noah launches agentic finance platform with Catena (Dec 2026)",
+    "url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Remote (US)"
+  ]
  }
 ]
