@@ -1,216 +1,263 @@
 {
- "week": "2026-12-06",
- "title": "Baseten and Cognition raise $6B, and December aging reshuffles the 100",
- "lede": "Two giants closed rounds this week: Baseten's $3B Series G at $30B and Cognition's $3B+ at $78B. Both were already at full funding points, so they only nudge up a spot or two. The real movement: Outset and Augment climbed on fresh rounds, and a batch of May 2026 rounds hit six months and lost half a point, pushing seven companies out of the 100.",
- "sections": [
-  {
-   "heading": "The climbers",
-   "items": [
+  "week": "2026-12-06",
+  "title": "Baseten and Cognition raise $6B, and December aging reshuffles the 100",
+  "lede": "Two giants closed rounds this week: Baseten's $3B Series G at $30B and Cognition's $3B+ at $78B. Both were already at full funding points, so they only nudge up a spot or two. The real movement: Outset and Augment climbed on fresh rounds, and a batch of May 2026 rounds hit six months and lost half a point, pushing seven companies out of the 100.",
+  "sections": [
     {
-     "slug": "augment",
-     "name": "Augment",
-     "move": "#499 → #195",
-     "score": "2.75 → 4.25",
-     "zone": "Steady → Race",
-     "why": "A $100M Series B led by Generation Investment Management (Dec 1) replaced a 15-month-old Series A in the funding points. Revenue is up 20x this year."
+      "heading": "The climbers",
+      "items": [
+        {
+          "slug": "augment",
+          "name": "Augment",
+          "move": "#499 → #195",
+          "score": "2.75 → 4.25",
+          "zone": "Steady → Race",
+          "why": "A $100M Series B led by Generation Investment Management (Dec 1) replaced a 15-month-old Series A in the funding points. Revenue is up 20x this year."
+        },
+        {
+          "slug": "outset",
+          "name": "Outset",
+          "move": "#179 → #83",
+          "score": "4.5 → 5.0",
+          "zone": "Race → Sprint",
+          "why": "An $80M Series C led by Scale Venture Partners (Dec 2), with Dropbox, Figma and HubSpot investing. Enters the 100."
+        },
+        {
+          "slug": "fabric",
+          "name": "Fabric",
+          "move": "#537 → #290",
+          "score": "2.5 → 3.75",
+          "zone": "Steady → Tempo",
+          "why": "An undisclosed Series B confirmed to Axios Pro (Dec 4), plus the PlushCare acquisition. Hiring points moved slightly down with 19 roles."
+        },
+        {
+          "slug": "whop",
+          "name": "Whop",
+          "move": "#276 → #180",
+          "score": "3.75 → 4.25",
+          "zone": "Tempo → Race",
+          "why": "Open roles doubled from 12 to 24, one step up in hiring points."
+        },
+        {
+          "slug": "armadin",
+          "name": "Armadin",
+          "move": "#183 → #117",
+          "score": "4.5 → 4.75",
+          "zone": "Race → Sprint",
+          "why": "Open roles grew from 25 to 33, full hiring points."
+        }
+      ]
     },
     {
-     "slug": "outset",
-     "name": "Outset",
-     "move": "#179 → #83",
-     "score": "4.5 → 5.0",
-     "zone": "Race → Sprint",
-     "why": "An $80M Series C led by Scale Venture Partners (Dec 2), with Dropbox, Figma and HubSpot investing. Enters the 100."
+      "heading": "The big deals",
+      "items": [
+        {
+          "slug": "baseten",
+          "name": "Baseten",
+          "move": "#11 → #10",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "A $3B Series G at $30B (Dec 3), led by Sands Capital and Altimeter, in tranches at $26B and $30B. Run-rate revenue tripled since June. Already at full funding points."
+        },
+        {
+          "slug": "cognition",
+          "name": "Cognition",
+          "move": "#7 → #5",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "More than $3B at $78B (Dec 3), led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir, three months after $48B. Run-rate revenue is over $1.4B."
+        },
+        {
+          "slug": "terrafirma",
+          "name": "TerraFirma",
+          "move": "#122 → #114",
+          "score": "4.75 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "A $290M Series B at $2.9B led by Felicis (Dec 1), under five months after its Series A. Funding points unchanged."
+        },
+        {
+          "slug": "gaiia",
+          "name": "gaiia",
+          "move": "#172 → #163",
+          "score": "4.5 → 4.5",
+          "zone": "Race → Race",
+          "why": "Added $22.5M to its Series B (now $62.5M), co-led by JMI and Inovia, after revenue doubled in under six months."
+        }
+      ]
     },
     {
-     "slug": "fabric",
-     "name": "Fabric",
-     "move": "#537 → #290",
-     "score": "2.5 → 3.75",
-     "zone": "Steady → Tempo",
-     "why": "An undisclosed Series B confirmed to Axios Pro (Dec 4), plus the PlushCare acquisition. Hiring points moved slightly down with 19 roles."
+      "heading": "The drops",
+      "items": [
+        {
+          "slug": "function-health",
+          "name": "Function Health",
+          "move": "#98 → #274",
+          "score": "4.75 → 3.75",
+          "zone": "Sprint → Tempo",
+          "why": "Open roles fell from 29 to 12 (one point of hiring and aging combined) and its Nov 2025 round aged a bucket."
+        },
+        {
+          "slug": "cresta",
+          "name": "Cresta",
+          "move": "#143 → #342",
+          "score": "4.5 → 3.5",
+          "zone": "Race → Tempo",
+          "why": "Its $125M round turned 25 months old and dropped a full point of funding credit. Salesforce has agreed to acquire it."
+        },
+        {
+          "slug": "flex-rent",
+          "name": "Flex",
+          "move": "#250 → #466",
+          "score": "4.0 → 3.0",
+          "zone": "Tempo → Steady",
+          "why": "Its Nov 2024 round aged out of funding points."
+        },
+        {
+          "slug": "faire",
+          "name": "Faire",
+          "move": "#604 → #766",
+          "score": "1.75 → 1.25",
+          "zone": "Steady → Warm-up",
+          "why": "Its Nov 2025 tender aged a bucket."
+        }
+      ]
     },
     {
-     "slug": "whop",
-     "name": "Whop",
-     "move": "#276 → #180",
-     "score": "3.75 → 4.25",
-     "zone": "Tempo → Race",
-     "why": "Open roles doubled from 12 to 24, one step up in hiring points."
+      "heading": "The red flags",
+      "items": [
+        {
+          "slug": "flock-safety",
+          "name": "Flock Safety",
+          "move": "#627 → #767",
+          "score": "1.5 → 1.25",
+          "zone": "Steady → Warm-up",
+          "why": "Cut 28% of staff (391 jobs per its WARN notice) on Dec 2, after an 18% voluntary buyout in October. The layoff was already flagged; the score moved on roles and aging."
+        },
+        {
+          "slug": "scale-ai",
+          "name": "Scale AI",
+          "move": "—",
+          "score": "—",
+          "zone": "Steady",
+          "why": "Confirmed cuts of dozens on its frontier data team (Dec 4). Watch item only, not scored."
+        },
+        {
+          "slug": "character-ai",
+          "name": "Character.AI",
+          "move": "—",
+          "score": "—",
+          "zone": "Cool-down",
+          "why": "Bankruptcy auction won by Smirks and Pangs at $24.7M cash (about $32M with other consideration). Court approval still pending."
+        }
+      ]
     },
     {
-     "slug": "armadin",
-     "name": "Armadin",
-     "move": "#183 → #117",
-     "score": "4.5 → 4.75",
-     "zone": "Race → Sprint",
-     "why": "Open roles grew from 25 to 33, full hiring points."
+      "heading": "The exits",
+      "items": [
+        {
+          "slug": "deepinfra",
+          "name": "DeepInfra",
+          "move": "#51 → #101",
+          "score": "5.25 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Its May 2026 round hit six months and lost half a point of funding credit. Just outside the 100."
+        },
+        {
+          "slug": "pace",
+          "name": "Pace",
+          "move": "#77 → #151",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "May 2026 round aged six months, half a point lost."
+        },
+        {
+          "slug": "lambda",
+          "name": "Lambda",
+          "move": "#76 → #148",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Nov 2025 round aged past 12 months, half a point lost."
+        },
+        {
+          "slug": "hippocratic-ai",
+          "name": "Hippocratic AI",
+          "move": "#75 → #147",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Nov 2025 round aged past 12 months, half a point lost."
+        },
+        {
+          "slug": "dust",
+          "name": "Dust",
+          "move": "#69 → #139",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "May 2026 round aged six months, half a point lost."
+        },
+        {
+          "slug": "sardine",
+          "name": "Sardine",
+          "move": "#79 → #153",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "May 2026 round aged six months, half a point lost."
+        },
+        {
+          "slug": "tessera-labs",
+          "name": "Tessera Labs",
+          "move": "#91 → #173",
+          "score": "5.0 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "May 2026 round aged six months, half a point lost."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "heading": "The big deals",
-   "items": [
-    {
-     "slug": "baseten",
-     "name": "Baseten",
-     "move": "#11 → #10",
-     "score": "5.5 → 5.5",
-     "zone": "Sprint → Sprint",
-     "why": "A $3B Series G at $30B (Dec 3), led by Sands Capital and Altimeter, in tranches at $26B and $30B. Run-rate revenue tripled since June. Already at full funding points."
-    },
-    {
-     "slug": "cognition",
-     "name": "Cognition",
-     "move": "#7 → #5",
-     "score": "5.5 → 5.5",
-     "zone": "Sprint → Sprint",
-     "why": "More than $3B at $78B (Dec 3), led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir, three months after $48B. Run-rate revenue is over $1.4B."
-    },
-    {
-     "slug": "terrafirma",
-     "name": "TerraFirma",
-     "move": "#122 → #114",
-     "score": "4.75 → 4.75",
-     "zone": "Sprint → Sprint",
-     "why": "A $290M Series B at $2.9B led by Felicis (Dec 1), under five months after its Series A. Funding points unchanged."
-    },
-    {
-     "slug": "gaiia",
-     "name": "gaiia",
-     "move": "#172 → #163",
-     "score": "4.5 → 4.5",
-     "zone": "Race → Race",
-     "why": "Added $22.5M to its Series B (now $62.5M), co-led by JMI and Inovia, after revenue doubled in under six months."
-    }
-   ]
-  },
-  {
-   "heading": "The drops",
-   "items": [
-    {
-     "slug": "function-health",
-     "name": "Function Health",
-     "move": "#98 → #274",
-     "score": "4.75 → 3.75",
-     "zone": "Sprint → Tempo",
-     "why": "Open roles fell from 29 to 12 (one point of hiring and aging combined) and its Nov 2025 round aged a bucket."
-    },
-    {
-     "slug": "cresta",
-     "name": "Cresta",
-     "move": "#143 → #342",
-     "score": "4.5 → 3.5",
-     "zone": "Race → Tempo",
-     "why": "Its $125M round turned 25 months old and dropped a full point of funding credit. Salesforce has agreed to acquire it."
-    },
-    {
-     "slug": "flex-rent",
-     "name": "Flex",
-     "move": "#250 → #466",
-     "score": "4.0 → 3.0",
-     "zone": "Tempo → Steady",
-     "why": "Its Nov 2024 round aged out of funding points."
-    },
-    {
-     "slug": "faire",
-     "name": "Faire",
-     "move": "#604 → #766",
-     "score": "1.75 → 1.25",
-     "zone": "Steady → Warm-up",
-     "why": "Its Nov 2025 tender aged a bucket."
-    }
-   ]
-  },
-  {
-   "heading": "The red flags",
-   "items": [
-    {
-     "slug": "flock-safety",
-     "name": "Flock Safety",
-     "move": "#627 → #767",
-     "score": "1.5 → 1.25",
-     "zone": "Steady → Warm-up",
-     "why": "Cut 28% of staff (391 jobs per its WARN notice) on Dec 2, after an 18% voluntary buyout in October. The layoff was already flagged; the score moved on roles and aging."
-    },
-    {
-     "slug": "scale-ai",
-     "name": "Scale AI",
-     "move": "—",
-     "score": "—",
-     "zone": "Steady",
-     "why": "Confirmed cuts of dozens on its frontier data team (Dec 4). Watch item only, not scored."
-    },
-    {
-     "slug": "character-ai",
-     "name": "Character.AI",
-     "move": "—",
-     "score": "—",
-     "zone": "Cool-down",
-     "why": "Bankruptcy auction won by Smirks and Pangs at $24.7M cash (about $32M with other consideration). Court approval still pending."
-    }
-   ]
-  },
-  {
-   "heading": "The exits",
-   "items": [
-    {
-     "slug": "deepinfra",
-     "name": "DeepInfra",
-     "move": "#51 → #101",
-     "score": "5.25 → 4.75",
-     "zone": "Sprint → Sprint",
-     "why": "Its May 2026 round hit six months and lost half a point of funding credit. Just outside the 100."
-    },
-    {
-     "slug": "pace",
-     "name": "Pace",
-     "move": "#77 → #151",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "May 2026 round aged six months, half a point lost."
-    },
-    {
-     "slug": "lambda",
-     "name": "Lambda",
-     "move": "#76 → #148",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "Nov 2025 round aged past 12 months, half a point lost."
-    },
-    {
-     "slug": "hippocratic-ai",
-     "name": "Hippocratic AI",
-     "move": "#75 → #147",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "Nov 2025 round aged past 12 months, half a point lost."
-    },
-    {
-     "slug": "dust",
-     "name": "Dust",
-     "move": "#69 → #139",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "May 2026 round aged six months, half a point lost."
-    },
-    {
-     "slug": "sardine",
-     "name": "Sardine",
-     "move": "#79 → #153",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "May 2026 round aged six months, half a point lost."
-    },
-    {
-     "slug": "tessera-labs",
-     "name": "Tessera Labs",
-     "move": "#91 → #173",
-     "score": "5.0 → 4.5",
-     "zone": "Sprint → Race",
-     "why": "May 2026 round aged six months, half a point lost."
-    }
-   ]
+  ],
+  "spotlight": {
+    "label": "Featured this week",
+    "slug": "poetic",
+    "name": "Poetic",
+    "tagline": "AI that learns a company's procedures from the documents it already has, then runs them the same way every time.",
+    "facts": [
+      {
+        "k": "Does",
+        "v": "A team uploads its SOPs, training videos, screenshots and past cases. Poetic drafts the process as a workflow, the team's best operators correct it until it reaches production quality, and then Poetic runs the work end to end. When an internal tool changes, like a renamed tab, it repairs the workflow on its own."
+      },
+      {
+        "k": "Money",
+        "v": "A $50M Series A at a $500M valuation led by Kleiner Perkins (Jun 2026), with Founders Fund, First Harmonic and OpenAI."
+      },
+      {
+        "k": "Traction",
+        "v": "SoFi, AIG and Chime. At SoFi it reached 99%+ quality on fraud investigations in five weeks, and more than 500,000 Chime disputes have gone through Poetic-supported workflows. It reached an eight-figure run rate in 2025 with four employees."
+      },
+      {
+        "k": "Team",
+        "v": "Founded in 2023 by Markie Wagner (CEO) and based in San Francisco; it was called Forge until this year. About 50 people now, and the TruckSmarter team joined in October, with its former CEO Dan Kao leading operations."
+      },
+      {
+        "k": "Risk",
+        "v": "Nearly all of its proof so far is in banking and insurance, and deployments lean on forward-deployed engineers. UiPath and many agent startups are going after the same budgets."
+      },
+      {
+        "k": "Board",
+        "v": "Tempo, 4.0"
+      }
+    ],
+    "why": "A lot of operations work is writing processes down: SOPs, checklists, training docs. Then someone has to keep them current, train people on them and check they are followed, mostly by hand. That is why I think the opportunity to automate process creation is huge. Poetic reads the documents and recordings a team already has, drafts the process and learns from its best operators' corrections. Then it runs the process too, so it is AI workflows plus the actual execution. Others are building in this space; on the board, Sola turns a recorded task into an automation, Maisa builds auditable digital workers and Notch runs back-office work for insurers and banks.",
+    "sources": [
+      {
+        "label": "Poetic product",
+        "url": "https://poetic.com/product"
+      },
+      {
+        "label": "Poetic",
+        "url": "https://poetic.com/"
+      },
+      {
+        "label": "Series A (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/poetic-raises-50m-series-a-to-automate-the-worlds-most-complex-enterprise-processes-with-reliable-ai-302796939.html"
+      }
+    ]
   }
- ]
 }
