@@ -695,6 +695,12 @@
   "type": "image/png",
   "checked": "2026-11-12"
  },
+ "catena-labs": {
+  "url": "https://catena.com/images/og/pages/home.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-07"
+ },
  "causa-prima": {
   "url": "https://causaprima.com/og-card.jpg",
   "kind": "og",

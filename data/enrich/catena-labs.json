@@ -1,0 +1,81 @@
+{
+  "slug": "catena-labs",
+  "checked": "Dec 7, 2026",
+  "depth": "light",
+  "founded": 2022,
+  "hq": "Boston, MA (trust bank planned in New York, NY)",
+  "headcount_est": {
+    "value": "~20",
+    "as_of": "Dec 2026",
+    "source": "https://linkedin.com/company/catenalabs"
+  },
+  "leadership": [
+    {
+      "name": "Sean Neville",
+      "title": "Co-founder & CEO (Circle co-founder, architect of USDC)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://catena.com/about"
+    },
+    {
+      "name": "Matt Venables",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://catena.com/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2026-05",
+      "amount": "$30M",
+      "valuation": null,
+      "lead": "Acrew Capital, a16z crypto",
+      "source": "https://fortune.com/2026/05/20/catena-labs-series-a-sean-neville-ai-native-bank"
+    },
+    {
+      "round": "Seed",
+      "date": "2025-05",
+      "amount": "$18M",
+      "valuation": null,
+      "lead": "a16z crypto",
+      "source": "https://fortune.com/crypto/2025/05/20/sean-neville-catena-labs-18-million-a16z-breyer-circle-coinbase-tom-brady/"
+    }
+  ],
+  "total_raised": "$48M",
+  "revenue_est": null,
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Noah launches Agentic Finance Platform with Catena controls",
+      "url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Launches Catena Assure, reimbursing agent payments its controls should have blocked",
+      "url": "https://catena.com/blog/introducing-catena-assure"
+    },
+    {
+      "date": "2026-09",
+      "headline": "OCC grants preliminary conditional approval for Catena Trust Bank, N.A.",
+      "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1392.pdf"
+    },
+    {
+      "date": "2026-05",
+      "headline": "Raises $30M Series A (Acrew, a16z crypto); files national trust bank charter",
+      "url": "https://fortune.com/2026/05/20/catena-labs-series-a-sean-neville-ai-native-bank"
+    },
+    {
+      "date": "2025-05",
+      "headline": "Exits stealth with $18M seed led by a16z crypto",
+      "url": "https://fortune.com/crypto/2025/05/20/sean-neville-catena-labs-18-million-a16z-breyer-circle-coinbase-tom-brady/"
+    }
+  ],
+  "competitors": [
+    "Skyfire",
+    "Coinbase (x402/agent payments)",
+    "Stripe/Bridge",
+    "Payman"
+  ]
+}
