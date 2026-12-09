@@ -2489,6 +2489,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "mecka": {
+  "url": "https://www.mecka.ai/og.jpg",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-12-09"
+ },
  "medra": {
   "url": "https://cdn.prod.website-files.com/68bf1d91684fd08a07b0d8e3/68c24f55e957b241f6c53bba_Teaser.png",
   "kind": "og",

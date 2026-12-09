@@ -46164,5 +46164,69 @@
   "hiring_locations": [
    "San Francisco"
   ]
+ },
+ {
+  "name": "Mecka",
+  "slug": "mecka",
+  "site": "https://www.mecka.ai",
+  "careers_url": "https://jobs.ashbyhq.com/mecka.ai",
+  "what_they_do": "Sensor gloves and capture fleets that record human demonstrations to train robots",
+  "problem": "Robotics labs lack real-world data on how hands move, grip and apply force; it can't be scraped from the web",
+  "industry": "Robotics training data / physical AI infrastructure",
+  "stage": "Series C",
+  "last_round": "$126M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Lightspeed Venture Partners (CapitalG, Sequoia)",
+  "total_open_roles": "41",
+  "ops_roles": "Strategic Project Lead, Delivery Ops; Technical Product Manager, Delivery Ops; Region Launch Lead; Special Projects Lead, Sciences",
+  "hiring_trend": "~85 staff on LinkedIn, +262% YoY (PitchBook 113); 41 open roles across NY, SF and Toronto",
+  "headcount": "~85-113",
+  "latest_news": "Raised $126M Series C led by Lightspeed at $1.4B, two months after a $60M Sequoia-led B",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+  "traction": "$100M+ run-rate revenue since Jun 2026 (company, via Forbes/TechCrunch); targets $300M by year-end; frontier labs and Mag 7 buyers",
+  "red_flags": "Watch (not scored): Glassdoor 1.3 on 4 reviews (contractors cite late pay, 7-day weeks, chaotic culture); press scrutiny of gig-worker pay and a privacy policy that doesn't mention video capture (Oct 2026); revenue figures are company-reported.",
+  "red_flags_sources": [
+   {
+    "label": "Glassdoor: Mecka AI reviews (1.3 on 4, Dec 2025-Nov 2026)",
+    "url": "https://www.glassdoor.com/Overview/Working-at-Mecka-AI-EI_IE10641381.11,19.htm"
+   },
+   {
+    "label": "Globe and Mail: Startups are hiring low-paid gig workers to train robots (Oct 2026)",
+    "url": "https://www.theglobeandmail.com/business/article-startups-are-hiring-low-paid-gig-workers-to-train-robots-on-manual"
+   },
+   {
+    "label": "Talika Signal: Mecka privacy policy never mentions video, no published pay rate (Oct 2026)",
+    "url": "https://talika.ai/signal/mecka-ai-sequoia-60-million-robot-motion-data-100-million-run-rate-demonstrator-pay-unpublished-2026"
+   }
+  ],
+  "score": "5.5",
+  "zone": "Sprint",
+  "status": "new",
+  "glassdoor_rating": "1.3",
+  "glassdoor_reviews": "4",
+  "glassdoor_url": "https://www.glassdoor.com/Overview/Working-at-Mecka-AI-EI_IE10641381.11,19.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Data",
+  "distance": "Half",
+  "distance_why": "Likely the revenue leader in human-demonstration data for robotics ($100M+ run rate within months) with its own tactile hardware and research lab, but buyers are concentrated among a few labs and big-tech firms, and rivals can recruit the same capture workers.",
+  "distance_sources": [
+   {
+    "label": "Mecka: $60M Series B led by Sequoia, $100M run rate (Oct 2026)",
+    "url": "https://www.mecka.ai/news/series-b"
+   },
+   {
+    "label": "Altis Research: Mecka robot training data profile",
+    "url": "https://www.altis.vc/research/company/mecka"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Toronto GTA",
+   "San Francisco",
+   "Remote (Canada)"
+  ]
  }
 ]
