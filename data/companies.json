@@ -46228,5 +46228,69 @@
    "San Francisco",
    "Remote (Canada)"
   ]
+ },
+ {
+  "name": "Karta",
+  "slug": "karta",
+  "site": "https://www.conkarta.com",
+  "careers_url": "https://jobs.ashbyhq.com/karta",
+  "what_they_do": "US-issued premium credit card and WhatsApp AI concierge for wealthy non-US residents",
+  "problem": "Affluent foreigners with US assets can't get US credit without an SSN; home-country cards abroad cost heavy FX and taxes",
+  "industry": "Fintech / cross-border premium credit cards",
+  "stage": "Series B",
+  "last_round": "$50M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Norwest (Galaxy Ventures, Illuminate, Canary, F-Prime, VanEck)",
+  "total_open_roles": "8",
+  "ops_roles": "Product Operations (hybrid Miami or remote LatAm); Partner Lifecycle Analyst (Miami hybrid)",
+  "hiring_trend": "~30-33 staff (Tracxn Sep 2026, LinkedIn), +110% YoY; 8 open roles, most Miami hybrid or remote US",
+  "headcount": "~30-33",
+  "latest_news": "Raised $50M Series B led by Norwest to expand to Europe, Middle East and APAC",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+  "traction": "Run-rate revenue up 7x+ in 8 months (company); 130+ bank/wealth partners; ~20K cardholders; revenue undisclosed",
+  "red_flags": "Watch (not scored): card book funded by a single $125M warehouse facility (CIM); compliance-leadership churn (CCO left May 2026 after 7 months; Head of Compliance and General Counsel both open); growth figures are company-reported. No layoffs, lawsuits or regulatory actions found.",
+  "red_flags_sources": [
+   {
+    "label": "Fortune: Karta $15M Series A and $125M CIM debt facility (Jun 2026)",
+    "url": "https://fortune.com/2026/06/17/karta-15-million-whatsapp-run-us-credit-cards-global-travelers/"
+   },
+   {
+    "label": "Karta job board: Head of Compliance, General Counsel open (Dec 2026)",
+    "url": "https://jobs.ashbyhq.com/karta"
+   },
+   {
+    "label": "LinkedIn: former Karta Chief Compliance Officer, Oct 2025-May 2026",
+    "url": "https://linkedin.com/in/matteosegalla"
+   }
+  ],
+  "score": "3.25",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Distribution through 130+ private banks and wealth managers is a real edge in a niche American Express is leaving, but it is early (Series B, ~20K cardholders), LatAm-heavy, and depends on sponsor issuers and one credit facility.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Karta $50M Series B, AmEx retreat and partner-led distribution (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+   },
+   {
+    "label": "Business Wire: Karta Series B release (Dec 2026)",
+    "url": "https://www.businesswire.com/news/home/20261209974918/en/Karta-Raises-%2450M-Series-B-to-Expand-its-Borderless-Credit-Card-and-AI-Concierge-for-International-Clients"
+   }
+  ],
+  "hiring_locations": [
+   "Miami",
+   "Mexico City",
+   "São Paulo",
+   "Remote (US)"
+  ]
  }
 ]
