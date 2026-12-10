@@ -1,0 +1,72 @@
+{
+  "slug": "obin",
+  "checked": "Dec 9, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "New York, NY",
+  "headcount_est": {
+    "value": "~70",
+    "as_of": "Dec 2026",
+    "source": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+  },
+  "leadership": [
+    {
+      "name": "Apoorv Saxena",
+      "title": "Co-founder & CEO (ex-Silver Lake, JPMorgan head of AI, Google AI)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/apoorv",
+      "source": "https://www.obin.ai/about"
+    },
+    {
+      "name": "Valliappa (Lak) Lakshmanan",
+      "title": "Co-founder & CTO (ex-Silver Lake, Google AI; author of AI books)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/valliappalakshmanan",
+      "source": "https://www.obin.ai/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$28M",
+      "valuation": null,
+      "lead": "Peak XV Partners",
+      "source": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+    },
+    {
+      "round": "Seed",
+      "date": "2026-03",
+      "amount": "$7M",
+      "valuation": null,
+      "lead": "Motive Partners",
+      "source": "https://www.businesswire.com/news/home/20260318899337/en/Obin-AI-Emerges-from-Stealth-to-Build-Agentic-Workforce-for-Financial-Institutions"
+    }
+  ],
+  "total_raised": "$35M",
+  "revenue_est": "Undisclosed; production customers include a global alternatives manager and a top US insurance network; clients manage $1T+ AUM combined (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $28M Series A led by Peak XV; New York Life strategic investor",
+      "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Joins Anthropic's Claude Partner Network as a Select Partner",
+      "url": "https://www.obin.ai/blog/obin-ai-joins-anthropics-claude-partner-network"
+    },
+    {
+      "date": "2026-03",
+      "headline": "Emerges from stealth with $7M seed led by Motive Partners",
+      "url": "https://www.businesswire.com/news/home/20260318899337/en/Obin-AI-Emerges-from-Stealth-to-Build-Agentic-Workforce-for-Financial-Institutions"
+    }
+  ],
+  "competitors": [
+    "Hebbia",
+    "Palantir",
+    "Accenture / consulting firms",
+    "Rogo",
+    "Brightwave"
+  ]
+}

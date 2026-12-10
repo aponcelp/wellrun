@@ -46116,5 +46116,301 @@
    "New York",
    "Remote (US)"
   ]
+ },
+ {
+  "name": "Formal",
+  "slug": "formal",
+  "site": "https://www.formal.ai",
+  "careers_url": "https://jobs.ashbyhq.com/formal",
+  "what_they_do": "Network proxy that enforces least-privilege access for AI agents and employees",
+  "problem": "Agents and people inherit broad permissions to databases and systems, and security teams can't control what they actually do once inside",
+  "industry": "Cybersecurity / AI agent access control (PAM, network security)",
+  "stage": "Series A",
+  "last_round": "$35M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Andreessen Horowitz (a16z)",
+  "total_open_roles": "11",
+  "ops_roles": "",
+  "hiring_trend": "~23 staff (CEO, Dec 2026), up from ~15 in Dec 2024; 11 open roles, all SF; opening NYC office",
+  "headcount": "~23",
+  "latest_news": "Raised $35M Series A led by a16z with Thrive, YC and Definition Capital",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+  "traction": "Customers incl. Cursor (~600K sessions/week), Notion, Asana, Mercury, Decagon, Lovable; revenue undisclosed",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "3.5",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Sits in the data path at marquee AI-native customers (Cursor, Notion, Mercury), which makes it sticky, but a ~23-person company with undisclosed revenue pitching against Teleport, StrongDM, CyberArk and Zscaler at once.",
+  "distance_sources": [
+   {
+    "label": "FounderMag: Formal $35M Series A, customers and rivals (Dec 2026)",
+    "url": "https://foundermag.co/startup-spotlight/formal-series-a-35m-a16z-ai-agent-network-security/"
+   },
+   {
+    "label": "a16z: Investing in Formal (Dec 2026)",
+    "url": "https://a16z.com/announcement/investing-in-formal/"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "name": "Mecka",
+  "slug": "mecka",
+  "site": "https://www.mecka.ai",
+  "careers_url": "https://jobs.ashbyhq.com/mecka.ai",
+  "what_they_do": "Sensor gloves and capture fleets that record human demonstrations to train robots",
+  "problem": "Robotics labs lack real-world data on how hands move, grip and apply force; it can't be scraped from the web",
+  "industry": "Robotics training data / physical AI infrastructure",
+  "stage": "Series C",
+  "last_round": "$126M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Lightspeed Venture Partners (CapitalG, Sequoia)",
+  "total_open_roles": "41",
+  "ops_roles": "Strategic Project Lead, Delivery Ops; Technical Product Manager, Delivery Ops; Region Launch Lead; Special Projects Lead, Sciences",
+  "hiring_trend": "~85 staff on LinkedIn, +262% YoY (PitchBook 113); 41 open roles across NY, SF and Toronto",
+  "headcount": "~85-113",
+  "latest_news": "Raised $126M Series C led by Lightspeed at $1.4B, two months after a $60M Sequoia-led B",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+  "traction": "$100M+ run-rate revenue since Jun 2026 (company, via Forbes/TechCrunch); targets $300M by year-end; frontier labs and Mag 7 buyers",
+  "red_flags": "Watch (not scored): Glassdoor 1.3 on 4 reviews (contractors cite late pay, 7-day weeks, chaotic culture); press scrutiny of gig-worker pay and a privacy policy that doesn't mention video capture (Oct 2026); revenue figures are company-reported.",
+  "red_flags_sources": [
+   {
+    "label": "Glassdoor: Mecka AI reviews (1.3 on 4, Dec 2025-Nov 2026)",
+    "url": "https://www.glassdoor.com/Overview/Working-at-Mecka-AI-EI_IE10641381.11,19.htm"
+   },
+   {
+    "label": "Globe and Mail: Startups are hiring low-paid gig workers to train robots (Oct 2026)",
+    "url": "https://www.theglobeandmail.com/business/article-startups-are-hiring-low-paid-gig-workers-to-train-robots-on-manual"
+   },
+   {
+    "label": "Talika Signal: Mecka privacy policy never mentions video, no published pay rate (Oct 2026)",
+    "url": "https://talika.ai/signal/mecka-ai-sequoia-60-million-robot-motion-data-100-million-run-rate-demonstrator-pay-unpublished-2026"
+   }
+  ],
+  "score": "5.5",
+  "zone": "Sprint",
+  "status": "new",
+  "glassdoor_rating": "1.3",
+  "glassdoor_reviews": "4",
+  "glassdoor_url": "https://www.glassdoor.com/Overview/Working-at-Mecka-AI-EI_IE10641381.11,19.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Data",
+  "distance": "Half",
+  "distance_why": "Likely the revenue leader in human-demonstration data for robotics ($100M+ run rate within months) with its own tactile hardware and research lab, but buyers are concentrated among a few labs and big-tech firms, and rivals can recruit the same capture workers.",
+  "distance_sources": [
+   {
+    "label": "Mecka: $60M Series B led by Sequoia, $100M run rate (Oct 2026)",
+    "url": "https://www.mecka.ai/news/series-b"
+   },
+   {
+    "label": "Altis Research: Mecka robot training data profile",
+    "url": "https://www.altis.vc/research/company/mecka"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Toronto GTA",
+   "San Francisco",
+   "Remote (Canada)"
+  ]
+ },
+ {
+  "name": "Karta",
+  "slug": "karta",
+  "site": "https://www.conkarta.com",
+  "careers_url": "https://jobs.ashbyhq.com/karta",
+  "what_they_do": "US-issued premium credit card and WhatsApp AI concierge for wealthy non-US residents",
+  "problem": "Affluent foreigners with US assets can't get US credit without an SSN; home-country cards abroad cost heavy FX and taxes",
+  "industry": "Fintech / cross-border premium credit cards",
+  "stage": "Series B",
+  "last_round": "$50M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Norwest (Galaxy Ventures, Illuminate, Canary, F-Prime, VanEck)",
+  "total_open_roles": "8",
+  "ops_roles": "Product Operations (hybrid Miami or remote LatAm); Partner Lifecycle Analyst (Miami hybrid)",
+  "hiring_trend": "~30-33 staff (Tracxn Sep 2026, LinkedIn), +110% YoY; 8 open roles, most Miami hybrid or remote US",
+  "headcount": "~30-33",
+  "latest_news": "Raised $50M Series B led by Norwest to expand to Europe, Middle East and APAC",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+  "traction": "Run-rate revenue up 7x+ in 8 months (company); 130+ bank/wealth partners; ~20K cardholders; revenue undisclosed",
+  "red_flags": "Watch (not scored): card book funded by a single $125M warehouse facility (CIM); compliance-leadership churn (CCO left May 2026 after 7 months; Head of Compliance and General Counsel both open); growth figures are company-reported. No layoffs, lawsuits or regulatory actions found.",
+  "red_flags_sources": [
+   {
+    "label": "Fortune: Karta $15M Series A and $125M CIM debt facility (Jun 2026)",
+    "url": "https://fortune.com/2026/06/17/karta-15-million-whatsapp-run-us-credit-cards-global-travelers/"
+   },
+   {
+    "label": "Karta job board: Head of Compliance, General Counsel open (Dec 2026)",
+    "url": "https://jobs.ashbyhq.com/karta"
+   },
+   {
+    "label": "LinkedIn: former Karta Chief Compliance Officer, Oct 2025-May 2026",
+    "url": "https://linkedin.com/in/matteosegalla"
+   }
+  ],
+  "score": "3.25",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Distribution through 130+ private banks and wealth managers is a real edge in a niche American Express is leaving, but it is early (Series B, ~20K cardholders), LatAm-heavy, and depends on sponsor issuers and one credit facility.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Karta $50M Series B, AmEx retreat and partner-led distribution (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+   },
+   {
+    "label": "Business Wire: Karta Series B release (Dec 2026)",
+    "url": "https://www.businesswire.com/news/home/20261209974918/en/Karta-Raises-%2450M-Series-B-to-Expand-its-Borderless-Credit-Card-and-AI-Concierge-for-International-Clients"
+   }
+  ],
+  "hiring_locations": [
+   "Miami",
+   "Mexico City",
+   "São Paulo",
+   "Remote (US)"
+  ]
+ },
+ {
+  "name": "Hercules",
+  "slug": "hercules",
+  "site": "https://hercules.app",
+  "careers_url": "https://jobs.ashbyhq.com/hercules",
+  "what_they_do": "AI app builder that creates custom CRMs, ERPs and ops software for businesses",
+  "problem": "Ops-heavy SMBs bend their workflows to off-the-shelf CRM/ERP or pay agencies six figures for custom builds",
+  "industry": "AI app builder / custom business software",
+  "stage": "Series A",
+  "last_round": "$41M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "General Catalyst (a16z, Square Peg, Skip Capital, Athletic Ventures)",
+  "total_open_roles": "30",
+  "ops_roles": "Technical Customer Support Engineer, North America (Remote); Technical Customer Support Engineer, North America Weekend Coverage (Remote)",
+  "hiring_trend": "~7-11 staff (careers page; LinkedIn 11, +1200% YoY); 30 open roles, 7 of them remote support",
+  "headcount": "~7-11",
+  "latest_news": "Raised $41M Series A led by General Catalyst; ex-SAP/Dropbox CTO Quentin Clark joins board",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "traction": "Run rate ~$1M (Jan) to tens of millions (Nov 2026) per CEO; ~$3M revenue per employee; 100K+ businesses",
+  "red_flags": "Watch (not scored): revenue is CEO-reported and undisclosed; Glassdoor 1.0 on 2 reviews; user forum complaints about AI-credit burn and no-refund policy; SOC 2 still in progress; vibe-coding peers Anything and Rocket shut down in Nov-Dec 2026. No layoffs, lawsuits or breaches found.",
+  "red_flags_sources": [
+   {
+    "label": "TechCrunch: revenue claims are Falk's; headcount and revenue undisclosed; vibe-coding shutdowns (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "Hercules forum: users ask for credit top-ups and review of credit consumption (Jun 2026)",
+    "url": "https://forum.hercules.app/t/request-for-credit-top-up-feature-and-review-of-credit-consumption/414"
+   },
+   {
+    "label": "Hercules docs: SOC 2 Type II and ISO 27001 in progress",
+    "url": "https://hercules.app/docs/company/security"
+   }
+  ],
+  "score": "4.25",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "1.0",
+  "glassdoor_reviews": "2",
+  "glassdoor_url": "https://www.glassdoor.com/job-listing/jv?jl=1010306861821",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "10K",
+  "distance_why": "Fast growth and large custom apps hosted on its own stack create stickiness, but it is a small follower in a crowded, consolidating AI app-builder field (Lovable, Replit) and takes on Salesforce and SAP; code export lowers switching costs.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Hercules $41M Series A, customers moving off Salesforce, code export (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "Hercules blog: Series A announcement (Dec 2026)",
+    "url": "https://hercules.app/blog/series-a"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "Western Europe",
+   "Eastern Australia",
+   "Remote (North America)",
+   "Remote (APAC)"
+  ]
+ },
+ {
+  "name": "Obin",
+  "slug": "obin",
+  "site": "https://www.obin.ai",
+  "careers_url": "https://jobs.gem.com/obin-ai",
+  "what_they_do": "Governed AI agents that run banking, insurance and asset-management workflows end to end",
+  "problem": "Financial firms can't move AI past pilots because generic tools miss edge cases and fail audit and model-risk rules",
+  "industry": "Enterprise AI agents for financial services",
+  "stage": "Series A",
+  "last_round": "$28M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Peak XV Partners (New York Life, Motive Partners)",
+  "total_open_roles": "22",
+  "ops_roles": "Technical Project Manager (NYC hybrid); AI Strategist, Transformation (NYC hybrid)",
+  "hiring_trend": "~41 staff (Tracxn, Sep 2026) to 70 (company, Dec 2026); 22 open roles, all NYC",
+  "headcount": "~70",
+  "latest_news": "Raised $28M Series A led by Peak XV with New York Life as strategic investor",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.obin.ai/blog/obin-raises-35m-series-a",
+  "traction": "Production at a top alternatives manager and a US insurer; every customer expanded to multiple units; revenue undisclosed",
+  "red_flags": "Watch (not scored): revenue undisclosed and customers mostly unnamed (a few large institutions, concentration risk); Glassdoor 5.0 on 17 reviews posted in clusters (Sep 24, Nov 13), likely solicited. No layoffs, lawsuits or down round found.",
+  "red_flags_sources": [
+   {
+    "label": "Obin blog: Series A, unnamed customers, 70 staff (Dec 2026)",
+    "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   },
+   {
+    "label": "Glassdoor: Obin reviews (5.0, 17 reviews)",
+    "url": "https://www.glassdoor.com/Reviews/Obin-Reviews-E11203639.htm"
+   }
+  ],
+  "score": "4.0",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "5.0",
+  "glassdoor_reviews": "17",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Obin-Reviews-E11203639.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Deep, governed deployments inside customers' own clouds expand across business units and are hard to rip out, but it is a year out of stealth with a handful of named-only-by-type institutions, competing with consultancies, Palantir-style builders and the labs' own finance offerings.",
+  "distance_sources": [
+   {
+    "label": "Obin blog: Series A, customers expanding across business units (Dec 2026)",
+    "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   },
+   {
+    "label": "Business Wire: Obin emerges from stealth with $7M seed (Mar 2026)",
+    "url": "https://www.businesswire.com/news/home/20260318899337/en/Obin-AI-Emerges-from-Stealth-to-Build-Agentic-Workforce-for-Financial-Institutions"
+   }
+  ],
+  "hiring_locations": []
  }
 ]

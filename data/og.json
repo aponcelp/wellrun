@@ -1625,6 +1625,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "formal": {
+  "url": "https://www.formal.ai/og-image.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-09"
+ },
  "formic": {
   "url": "https://formic.co/formic-og.jpg",
   "kind": "og",
@@ -1943,6 +1949,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "hercules": {
+  "url": "https://hercules.app/og/home",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-10"
+ },
  "hex": {
   "url": "https://cdn.sanity.io/images/e92memrj/production/c423fc65085353820503111c97d9add8c3d5ca05-1200x630.png",
   "kind": "og",
@@ -2158,6 +2170,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "karta": {
+  "url": "https://www.conkarta.com/opengraph-image-35z9bs?1a77ba02ba7117c2",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-09"
  },
  "kastle": {
   "url": "https://framerusercontent.com/images/nWHdKftAnklKiPSskgcJquexg.png",
@@ -2482,6 +2500,12 @@
   "kind": "og",
   "type": "image/jpeg",
   "checked": "2026-10-19"
+ },
+ "mecka": {
+  "url": "https://www.mecka.ai/og.jpg",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-12-09"
  },
  "medra": {
   "url": "https://cdn.prod.website-files.com/68bf1d91684fd08a07b0d8e3/68c24f55e957b241f6c53bba_Teaser.png",
@@ -2854,6 +2878,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "obin": {
+  "url": "https://framerusercontent.com/images/lZd9bNmNe4XbjzOeVy4qvfYpmy4.png",
+  "kind": "icon",
+  "type": "image/png",
+  "checked": "2026-12-10"
  },
  "odeko": {
   "url": "https://www.odeko.com/assets/graphics/og-image.png",

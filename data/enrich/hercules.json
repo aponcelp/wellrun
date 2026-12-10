@@ -1,0 +1,75 @@
+{
+  "slug": "hercules",
+  "checked": "Dec 9, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "San Francisco, CA (221 Kearny St); staff also in India and Czechia",
+  "headcount_est": {
+    "value": "~7-11",
+    "as_of": "Oct-Dec 2026",
+    "source": "https://hercules.app/careers"
+  },
+  "leadership": [
+    {
+      "name": "Brendan Falk",
+      "title": "Co-founder & CEO (founded Fig, sold to AWS 2023; led Amazon Q Developer product, AWS GenAI PE lead)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/brendanfalk",
+      "source": "https://hercules.app/docs/company/who-we-are"
+    },
+    {
+      "name": "Grant Gurvis",
+      "title": "Co-founder & CTO (Fig founding engineer)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://hercules.app/docs/company/who-we-are"
+    },
+    {
+      "name": "Quentin Clark",
+      "title": "Board member (ex-CTO SAP and Dropbox; General Catalyst)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://hercules.app/blog/series-a"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$41M",
+      "valuation": null,
+      "lead": "General Catalyst",
+      "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "round": "Seed",
+      "date": "2025-05",
+      "amount": "$5M",
+      "valuation": null,
+      "lead": "Andreessen Horowitz",
+      "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    }
+  ],
+  "total_raised": "$46M",
+  "revenue_est": "Tens of millions annualized run rate (Nov 2026), up from ~$1M in Jan 2026 (CEO, undisclosed exact)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $41M Series A led by General Catalyst; Quentin Clark joins board",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Falk: seven-person company doing tens of millions in revenue",
+      "url": "https://www.codeship.com/articles/founders-room-brendan-falk-hercules"
+    }
+  ],
+  "competitors": [
+    "Lovable",
+    "Replit",
+    "Salesforce",
+    "SAP",
+    "ServiceNow",
+    "Retool"
+  ]
+}

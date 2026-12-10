@@ -1,0 +1,113 @@
+{
+  "slug": "karta",
+  "checked": "Dec 9, 2026",
+  "depth": "light",
+  "founded": 2022,
+  "hq": "Miami, FL (Brickell); operations in São Paulo",
+  "headcount_est": {
+    "value": "~30-33",
+    "as_of": "Sep-Dec 2026",
+    "source": "https://tracxn.com/d/companies/karta/__rE2-djF1EQP2r-8_zNKLDino3Ts9zrNRofn2CvWaBSs"
+  },
+  "leadership": [
+    {
+      "name": "Freddy Juez",
+      "title": "Co-founder & CEO (previously ran a payroll-lending fintech in Ecuador)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/freddy-juez-479596207",
+      "source": "https://www.globenewswire.com/news-release/2026/06/17/3313525/0/en/karta-raises-140m-led-by-galaxy-ventures-and-community-investment-management-llc-cim-to-bring-u-s-credit-cards-to-global-travelers.html"
+    },
+    {
+      "name": "Orlando Espinoza",
+      "title": "Co-founder (YC-backed founder of MIPOS; built and sold Gacela logistics)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/orlandoespinoza",
+      "source": "https://www.globenewswire.com/news-release/2026/06/17/3313525/0/en/karta-raises-140m-led-by-galaxy-ventures-and-community-investment-management-llc-cim-to-bring-u-s-credit-cards-to-global-travelers.html"
+    },
+    {
+      "name": "Jacob Kelman",
+      "title": "CFO",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.theofficialboard.com/org-chart/karta"
+    },
+    {
+      "name": "Fernando Dalceggio",
+      "title": "Head of Commercial & Customer Experience (ex-AmEx International Dollar Cards, ~25 yrs)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/06/17/3313525/0/en/karta-raises-140m-led-by-galaxy-ventures-and-community-investment-management-llc-cim-to-bring-u-s-credit-cards-to-global-travelers.html"
+    },
+    {
+      "name": "Michelle Pelletier",
+      "title": "General Counsel (since May 2026)",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/michellempelletier",
+      "source": "https://linkedin.com/in/michellempelletier"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B",
+      "date": "2026-12",
+      "amount": "$50M",
+      "valuation": null,
+      "lead": "Norwest",
+      "source": "https://www.businesswire.com/news/home/20261209974918/en/Karta-Raises-%2450M-Series-B-to-Expand-its-Borderless-Credit-Card-and-AI-Concierge-for-International-Clients"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-06",
+      "amount": "$15M",
+      "valuation": null,
+      "lead": "Galaxy Ventures",
+      "source": "https://fortune.com/2026/06/17/karta-15-million-whatsapp-run-us-credit-cards-global-travelers/"
+    },
+    {
+      "round": "Debt facility",
+      "date": "2026-06",
+      "amount": "$125M",
+      "valuation": null,
+      "lead": "Community Investment Management (CIM)",
+      "source": "https://fortune.com/2026/06/17/karta-15-million-whatsapp-run-us-credit-cards-global-travelers/"
+    },
+    {
+      "round": "Seed",
+      "date": "2025-07",
+      "amount": "$5.4M",
+      "valuation": null,
+      "lead": "Canary",
+      "source": "https://www.gunder.com/en/news-insights/client-news/miami-based-fintech-karta-announces-dollar5m-financing"
+    }
+  ],
+  "total_raised": "$80M+ equity (company figure) plus a $125M debt facility",
+  "revenue_est": "Undisclosed; run rate up 7x+ in 8 months and growing 20-30% month over month (company, Dec 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $50M Series B led by Norwest; 130+ partners, run rate up 7x in 8 months",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+    },
+    {
+      "date": "2026-06",
+      "headline": "Raises $15M Series A led by Galaxy plus $125M credit facility from CIM",
+      "url": "https://fortune.com/2026/06/17/karta-15-million-whatsapp-run-us-credit-cards-global-travelers/"
+    },
+    {
+      "date": "2025-10",
+      "headline": "Officially launches with a dozen-plus US financial institution partners",
+      "url": "https://www.globenewswire.com/news-release/2025/10/16/3168047/0/en/karta-officially-launches-partners-with-more-than-a-dozen-financial-institutions-to-offer-first-u-s-issued-premium-credit-card-designed-for-global-non-residents-with-a-u-s-bank-acc.html"
+    },
+    {
+      "date": "2025-07",
+      "headline": "Raises $5.4M seed led by Canary as AmEx exits international dollar cards",
+      "url": "https://www.gunder.com/en/news-insights/client-news/miami-based-fintech-karta-announces-dollar5m-financing"
+    }
+  ],
+  "competitors": [
+    "American Express International Dollar Card (retreating)",
+    "UBS and Swiss private-bank cards",
+    "Zolve",
+    "Nova Credit"
+  ]
+}

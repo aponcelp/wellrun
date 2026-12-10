@@ -1,0 +1,119 @@
+{
+  "slug": "mecka",
+  "checked": "Dec 9, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "New York, NY (engineering in Toronto)",
+  "headcount_est": {
+    "value": "~85-113",
+    "as_of": "Dec 2026",
+    "source": "https://pitchbook.com/profiles/company/607289-59"
+  },
+  "leadership": [
+    {
+      "name": "Josh Gao",
+      "title": "Co-founder & CEO (previously sold a restaurant payments startup)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training"
+    },
+    {
+      "name": "Jason Chong",
+      "title": "Co-founder & CTO (Utopia Labs, acquired by Coinbase)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup"
+    },
+    {
+      "name": "Duy Nguyen",
+      "title": "Co-founder & COO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup"
+    },
+    {
+      "name": "Mogen Cheng",
+      "title": "Co-founder & CPO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series C",
+      "date": "2026-12",
+      "amount": "$126M",
+      "valuation": "$1.4B",
+      "lead": "Lightspeed Venture Partners",
+      "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round"
+    },
+    {
+      "round": "Series B",
+      "date": "2026-10",
+      "amount": "$60M",
+      "valuation": null,
+      "lead": "Sequoia Capital",
+      "source": "https://www.mecka.ai/news/series-b"
+    },
+    {
+      "round": "Series A extension",
+      "date": "2026-06",
+      "amount": "$35M",
+      "valuation": null,
+      "lead": "Framework Ventures",
+      "source": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training"
+    },
+    {
+      "round": "Series A",
+      "date": "2025-11",
+      "amount": "$25M",
+      "valuation": null,
+      "lead": "Framework Ventures",
+      "source": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training"
+    },
+    {
+      "round": "Seed",
+      "date": "2025-08",
+      "amount": "$8M",
+      "valuation": null,
+      "lead": "Neo",
+      "source": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup"
+    }
+  ],
+  "total_raised": "~$254M",
+  "revenue_est": "$100M+ run rate since Jun 2026; projects $300M by end of 2026 (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $126M Series C led by Lightspeed at $1.4B valuation",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round"
+    },
+    {
+      "date": "2026-12",
+      "headline": "Forbes: How a 27-year-old sci-fi fan built a $1.4B robotics startup",
+      "url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Raises $60M Series B led by Sequoia; NVIDIA, M12, Qualcomm, Samsung join",
+      "url": "https://www.mecka.ai/news/series-b"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Globe and Mail scrutinizes pay for gig workers recording robot-training data",
+      "url": "https://www.theglobeandmail.com/business/article-startups-are-hiring-low-paid-gig-workers-to-train-robots-on-manual"
+    },
+    {
+      "date": "2026-06",
+      "headline": "Discloses $60M Series A across two rounds led by Framework Ventures",
+      "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training"
+    }
+  ],
+  "competitors": [
+    "Scale AI (physical AI data)",
+    "Encord",
+    "Atlas Capture",
+    "Teleoperation data vendors"
+  ]
+}
