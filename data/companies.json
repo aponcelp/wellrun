@@ -46292,5 +46292,125 @@
    "São Paulo",
    "Remote (US)"
   ]
+ },
+ {
+  "name": "Hercules",
+  "slug": "hercules",
+  "site": "https://hercules.app",
+  "careers_url": "https://jobs.ashbyhq.com/hercules",
+  "what_they_do": "AI app builder that creates custom CRMs, ERPs and ops software for businesses",
+  "problem": "Ops-heavy SMBs bend their workflows to off-the-shelf CRM/ERP or pay agencies six figures for custom builds",
+  "industry": "AI app builder / custom business software",
+  "stage": "Series A",
+  "last_round": "$41M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "General Catalyst (a16z, Square Peg, Skip Capital, Athletic Ventures)",
+  "total_open_roles": "30",
+  "ops_roles": "Technical Customer Support Engineer, North America (Remote); Technical Customer Support Engineer, North America Weekend Coverage (Remote)",
+  "hiring_trend": "~7-11 staff (careers page; LinkedIn 11, +1200% YoY); 30 open roles, 7 of them remote support",
+  "headcount": "~7-11",
+  "latest_news": "Raised $41M Series A led by General Catalyst; ex-SAP/Dropbox CTO Quentin Clark joins board",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "traction": "Run rate ~$1M (Jan) to tens of millions (Nov 2026) per CEO; ~$3M revenue per employee; 100K+ businesses",
+  "red_flags": "Watch (not scored): revenue is CEO-reported and undisclosed; Glassdoor 1.0 on 2 reviews; user forum complaints about AI-credit burn and no-refund policy; SOC 2 still in progress; vibe-coding peers Anything and Rocket shut down in Nov-Dec 2026. No layoffs, lawsuits or breaches found.",
+  "red_flags_sources": [
+   {
+    "label": "TechCrunch: revenue claims are Falk's; headcount and revenue undisclosed; vibe-coding shutdowns (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "Hercules forum: users ask for credit top-ups and review of credit consumption (Jun 2026)",
+    "url": "https://forum.hercules.app/t/request-for-credit-top-up-feature-and-review-of-credit-consumption/414"
+   },
+   {
+    "label": "Hercules docs: SOC 2 Type II and ISO 27001 in progress",
+    "url": "https://hercules.app/docs/company/security"
+   }
+  ],
+  "score": "4.25",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "1.0",
+  "glassdoor_reviews": "2",
+  "glassdoor_url": "https://www.glassdoor.com/job-listing/jv?jl=1010306861821",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "10K",
+  "distance_why": "Fast growth and large custom apps hosted on its own stack create stickiness, but it is a small follower in a crowded, consolidating AI app-builder field (Lovable, Replit) and takes on Salesforce and SAP; code export lowers switching costs.",
+  "distance_sources": [
+   {
+    "label": "TechCrunch: Hercules $41M Series A, customers moving off Salesforce, code export (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "label": "Hercules blog: Series A announcement (Dec 2026)",
+    "url": "https://hercules.app/blog/series-a"
+   }
+  ],
+  "hiring_locations": [
+   "San Francisco",
+   "Western Europe",
+   "Eastern Australia",
+   "Remote (North America)",
+   "Remote (APAC)"
+  ]
+ },
+ {
+  "name": "Obin",
+  "slug": "obin",
+  "site": "https://www.obin.ai",
+  "careers_url": "https://jobs.gem.com/obin-ai",
+  "what_they_do": "Governed AI agents that run banking, insurance and asset-management workflows end to end",
+  "problem": "Financial firms can't move AI past pilots because generic tools miss edge cases and fail audit and model-risk rules",
+  "industry": "Enterprise AI agents for financial services",
+  "stage": "Series A",
+  "last_round": "$28M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Peak XV Partners (New York Life, Motive Partners)",
+  "total_open_roles": "22",
+  "ops_roles": "Technical Project Manager (NYC hybrid); AI Strategist, Transformation (NYC hybrid)",
+  "hiring_trend": "~41 staff (Tracxn, Sep 2026) to 70 (company, Dec 2026); 22 open roles, all NYC",
+  "headcount": "~70",
+  "latest_news": "Raised $28M Series A led by Peak XV with New York Life as strategic investor",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.obin.ai/blog/obin-raises-35m-series-a",
+  "traction": "Production at a top alternatives manager and a US insurer; every customer expanded to multiple units; revenue undisclosed",
+  "red_flags": "Watch (not scored): revenue undisclosed and customers mostly unnamed (a few large institutions, concentration risk); Glassdoor 5.0 on 17 reviews posted in clusters (Sep 24, Nov 13), likely solicited. No layoffs, lawsuits or down round found.",
+  "red_flags_sources": [
+   {
+    "label": "Obin blog: Series A, unnamed customers, 70 staff (Dec 2026)",
+    "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   },
+   {
+    "label": "Glassdoor: Obin reviews (5.0, 17 reviews)",
+    "url": "https://www.glassdoor.com/Reviews/Obin-Reviews-E11203639.htm"
+   }
+  ],
+  "score": "4.0",
+  "zone": "Tempo",
+  "status": "new",
+  "glassdoor_rating": "5.0",
+  "glassdoor_reviews": "17",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Obin-Reviews-E11203639.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 9, 2026",
+  "engine": "Lock-in",
+  "distance": "Unproven",
+  "distance_why": "Deep, governed deployments inside customers' own clouds expand across business units and are hard to rip out, but it is a year out of stealth with a handful of named-only-by-type institutions, competing with consultancies, Palantir-style builders and the labs' own finance offerings.",
+  "distance_sources": [
+   {
+    "label": "Obin blog: Series A, customers expanding across business units (Dec 2026)",
+    "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+   },
+   {
+    "label": "Business Wire: Obin emerges from stealth with $7M seed (Mar 2026)",
+    "url": "https://www.businesswire.com/news/home/20260318899337/en/Obin-AI-Emerges-from-Stealth-to-Build-Agentic-Workforce-for-Financial-Institutions"
+   }
+  ],
+  "hiring_locations": []
  }
 ]
