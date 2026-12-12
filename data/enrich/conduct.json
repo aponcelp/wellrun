@@ -1,0 +1,87 @@
+{
+  "slug": "conduct",
+  "checked": "Dec 12, 2026",
+  "depth": "light",
+  "founded": 2024,
+  "hq": "London, UK (second HQ New York, NY)",
+  "headcount_est": {
+    "value": "~90",
+    "as_of": "Dec 2026",
+    "source": "https://dealroom.co/companies/conduct-2"
+  },
+  "leadership": [
+    {
+      "name": "Jan Philipp (JP) Haas",
+      "title": "Co-founder & CEO (ex-Palantir, led commercial in German-speaking Europe)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/janphilipphaas",
+      "source": "https://conduct.ai/about"
+    },
+    {
+      "name": "Philipp Höfer",
+      "title": "Co-founder & Chief Product Officer (ex-Palantir AI product strategy, Europe)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/phoefer",
+      "source": "https://conduct.ai/about"
+    },
+    {
+      "name": "Henry Thompson",
+      "title": "Co-founder & CTO (ex-Palantir enterprise technical lead, Japan)",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/henryithompson",
+      "source": "https://conduct.ai/about"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B",
+      "date": "2026-12",
+      "amount": "$100M",
+      "valuation": "$1.35B post",
+      "lead": "ICONIQ",
+      "source": "https://conduct.ai/blog/conduct-raises-100-million"
+    },
+    {
+      "round": "Series A",
+      "date": "2026-06",
+      "amount": "$60M",
+      "valuation": "$300M post",
+      "lead": "Index Ventures, ICONIQ",
+      "source": "https://conduct.ai/blog/series-a"
+    },
+    {
+      "round": "Seed",
+      "date": "2025-09",
+      "amount": "$12M",
+      "valuation": null,
+      "lead": "Creandum",
+      "source": "https://tech.eu/2026/06/17/former-palantir-employees-raise-60m-for-ai-enterprise-startup-conduct"
+    }
+  ],
+  "total_raised": "$172M",
+  "revenue_est": "Undisclosed; revenue 25x since Jan 2026 and several dozen paying enterprises, several Fortune 500 contracts over $1M/yr (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $100M Series B at $1.35B led by ICONIQ",
+      "url": "https://conduct.ai/blog/conduct-raises-100-million"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Report: SAP staffer allegedly passed Conduct's demo to rival Qorelo",
+      "url": "https://thenextweb.com/news/sap-employee-conduct-qorelo-espionage-complaint"
+    },
+    {
+      "date": "2026-06",
+      "headline": "Raises $60M Series A co-led by Index and ICONIQ, SAP invests",
+      "url": "https://conduct.ai/blog/series-a"
+    }
+  ],
+  "competitors": [
+    "Qorelo",
+    "SAP LeanIX",
+    "Celonis",
+    "ServiceNow",
+    "Systems integrators (Accenture, Deloitte)"
+  ]
+}

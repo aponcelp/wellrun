@@ -46412,5 +46412,63 @@
    }
   ],
   "hiring_locations": []
+ },
+ {
+  "name": "Conduct",
+  "slug": "conduct",
+  "site": "https://conduct.ai",
+  "careers_url": "https://jobs.ashbyhq.com/conduct",
+  "what_they_do": "AI platform that reads enterprise code and processes to plan and ship SAP/ERP changes",
+  "problem": "Changing custom code in core ERP systems takes months of manual discovery, testing and sign-off before anything goes live",
+  "industry": "Enterprise IT / AI for SAP and ERP change",
+  "stage": "Series B",
+  "last_round": "$100M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "ICONIQ (Index Ventures, Creandum)",
+  "total_open_roles": "26",
+  "ops_roles": "Deployment Strategist (NYC onsite); Deal Lead (NYC or London onsite); People Operations (London); Executive Assistant to founders (London)",
+  "hiring_trend": "~35 staff (Jun 2026) to ~83-90 (Dec 2026), +340% YoY on LinkedIn; 26 open roles, all onsite London/NYC; aims for 500 by end-2027",
+  "headcount": "~85-90",
+  "latest_news": "Raised $100M Series B at $1.35B led by ICONIQ, under six months after its Series A",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://conduct.ai/blog/conduct-raises-100-million",
+  "traction": "Revenue 25x since Jan 2026 (company, undisclosed base); several dozen enterprise customers incl. Rio Tinto, DHL, Continental",
+  "red_flags": "Watch (not scored): growth figures have no disclosed base; demand leans on SAP ECC end of mainstream support (Dec 2027); SAP is investor and partner but also works with rival Qorelo, and an SAP staffer allegedly leaked Conduct's demo to Qorelo (Nov 2026; Conduct is the alleged victim). No layoffs, lawsuits against Conduct or down round found.",
+  "red_flags_sources": [
+   {
+    "label": "TNW: SAP staffer allegedly gave Conduct's demo to rival Qorelo (Nov 2026)",
+    "url": "https://thenextweb.com/news/sap-employee-conduct-qorelo-espionage-complaint"
+   },
+   {
+    "label": "TechCrunch: Conduct at $1.35B, revenue undisclosed (Dec 2026)",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss"
+   }
+  ],
+  "score": "4.5",
+  "zone": "Race",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Conduct-Reviews-E10902015.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 12, 2026",
+  "engine": "Lock-in",
+  "distance": "Half",
+  "distance_why": "Early leader in AI for changing SAP systems, embedded in core ERP at Rio Tinto, DHL, Continental and Daimler Truck with SAP, PwC and BCG as partners; exposure is SAP's own tools (LeanIX), Celonis, rival Qorelo and the 2027 ECC deadline driving much of demand.",
+  "distance_sources": [
+   {
+    "label": "Conduct: $100M Series B, customers and partners (Dec 2026)",
+    "url": "https://conduct.ai/blog/conduct-raises-100-million"
+   },
+   {
+    "label": "ICONIQ: Doubling down on Conduct (Dec 2026)",
+    "url": "https://www.iconiq.com/growth/insights/doubling-down-on-conduct-unlocking-the-systems-that-run-the-enterprise"
+   }
+  ],
+  "hiring_locations": [
+   "London",
+   "New York"
+  ]
  }
 ]
