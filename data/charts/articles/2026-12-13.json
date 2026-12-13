@@ -1,0 +1,176 @@
+{
+  "week": "2026-12-13",
+  "title": "Five $100M+ rounds shake up the top 50",
+  "lede": "Brain Co., Exa, Rogo and Viktor all closed big rounds this week, and each one pushed up to 5.25-5.5 on the fresh funding points. Brain Co. made the biggest leap, from #256 to #43. They crowd the top of the chart, so four Sprint-zone companies slipped just below #100 without much changing for them.",
+  "sections": [
+    {
+      "heading": "The climbers",
+      "items": [
+        {
+          "slug": "brain-co",
+          "name": "Brain Co.",
+          "move": "#256 → #43",
+          "score": "4.0 → 5.5",
+          "zone": "Tempo → Sprint",
+          "why": "A $150M Series B at a $1B valuation led by Kleiner Perkins (Dec 8) replaced a 15-month-old $30M Series A in the funding points. It also has 40 open roles."
+        },
+        {
+          "slug": "viktor",
+          "name": "Viktor",
+          "move": "#198 → #53",
+          "score": "4.25 → 5.25",
+          "zone": "Race → Sprint",
+          "why": "A $100M Series B at $2B led by DST Global (Dec 7), seven months after its Series A. Full funding points for a $100M+ round."
+        },
+        {
+          "slug": "augment",
+          "name": "Augment",
+          "move": "#195 → #103",
+          "score": "4.25 → 4.75",
+          "zone": "Race → Sprint",
+          "why": "Open roles grew from 5 to 14, adding hiring points on top of last week's $100M Series B. Just outside the 100."
+        },
+        {
+          "slug": "foundry-robotics",
+          "name": "Foundry Robotics",
+          "move": "#176 → #120",
+          "score": "4.5 → 4.75",
+          "zone": "Race → Sprint",
+          "why": "Open roles grew from 26 to 30, the top hiring tier."
+        },
+        {
+          "slug": "peak-energy",
+          "name": "Peak Energy",
+          "move": "#178 → #123",
+          "score": "4.5 → 4.75",
+          "zone": "Race → Sprint",
+          "why": "Open roles grew from 23 to 30, the top hiring tier."
+        }
+      ]
+    },
+    {
+      "heading": "The big deals",
+      "items": [
+        {
+          "slug": "exa",
+          "name": "Exa",
+          "move": "#67 → #29",
+          "score": "5.0 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "A $500M Series D at $7B led by Menlo Ventures (Dec 9), seven months after a $250M Series C at $2.2B. Annual recurring revenue is past $100M."
+        },
+        {
+          "slug": "rogo",
+          "name": "Rogo",
+          "move": "#66 → #28",
+          "score": "5.0 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "A $400M Series E at $3.75B co-led by Bessemer and General Catalyst (Dec 10). Annual recurring revenue passed $100M, up nearly 6x since January."
+        },
+        {
+          "slug": "runlayer",
+          "name": "Runlayer",
+          "move": "#393 → #330",
+          "score": "3.5 → 3.75",
+          "zone": "Tempo → Tempo",
+          "why": "A $90M Series B at $850M led by ICONIQ (Dec 10), with Satya Nadella and Mustafa Suleyman investing. Funding points were unchanged; the move comes from open roles growing from 17 to 20."
+        },
+        {
+          "slug": "setpoint",
+          "name": "Setpoint",
+          "move": "#594 → #509",
+          "score": "2.0 → 2.75",
+          "zone": "Steady → Steady",
+          "why": "About $330M in growth equity from Hg (Dec 9), its first outside money since the 2024 Series B. Growth equity earns half a point less than venture, and the deal closes in Q1 2027."
+        }
+      ]
+    },
+    {
+      "heading": "The drops",
+      "items": [
+        {
+          "slug": "general-intuition",
+          "name": "General Intuition",
+          "move": "#217 → #326",
+          "score": "4.25 → 3.75",
+          "zone": "Race → Tempo",
+          "why": "Open roles fell from 15 to 7, two hiring tiers lower."
+        },
+        {
+          "slug": "tenex",
+          "name": "Tenex",
+          "move": "#113 → #180",
+          "score": "4.75 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Open roles fell from 22 to 16, one hiring tier lower."
+        },
+        {
+          "slug": "broccoli-ai",
+          "name": "Broccoli AI",
+          "move": "#102 → #164",
+          "score": "4.75 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Open roles slipped from 20 to 19, dropping below the 20-role tier."
+        },
+        {
+          "slug": "airops",
+          "name": "AirOps",
+          "move": "#474 → #558",
+          "score": "3.0 → 2.5",
+          "zone": "Steady → Steady",
+          "why": "Open roles fell from 6 to 1."
+        }
+      ]
+    },
+    {
+      "heading": "The red flags",
+      "items": [
+        {
+          "slug": "openai",
+          "name": "OpenAI",
+          "move": "#1 → #1",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint",
+          "why": "Watch item only, not scored: the FTC sent civil investigative demands to OpenAI and Anthropic, and new lawsuits tied to the Tumbler Ridge shooting name OpenAI and Sam Altman."
+        }
+      ]
+    },
+    {
+      "heading": "The exits",
+      "items": [
+        {
+          "slug": "synthesia",
+          "name": "Synthesia",
+          "move": "#91 → #136",
+          "score": "4.75 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Open roles fell from 21 to 19, one hiring tier lower."
+        },
+        {
+          "slug": "omni",
+          "name": "Omni",
+          "move": "#82 → #111",
+          "score": "5.0 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Open roles fell from 31 to 28, which cost a quarter point of hiring."
+        },
+        {
+          "slug": "nevis",
+          "name": "Nevis",
+          "move": "#98 → #101",
+          "score": "4.75 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Score unchanged. Pushed out by the new rounds above it."
+        },
+        {
+          "slug": "ridgeline",
+          "name": "Ridgeline",
+          "move": "#99 → #102",
+          "score": "4.75 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Score unchanged. Pushed out by the new rounds above it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 {
- "latest": "2026-12-06",
+ "latest": "2026-12-13",
  "weeks": [
+  {
+   "week": "2026-12-13",
+   "title": "Week of December 13, 2026",
+   "tracking": "Tracking Dec 7 – Dec 13, 2026",
+   "short": "Dec 13, 2026"
+  },
   {
    "week": "2026-12-06",
    "title": "Week of December 6, 2026",
