@@ -172,5 +172,52 @@
         }
       ]
     }
-  ]
+  ],
+  "spotlight": {
+    "label": "Featured this week",
+    "slug": "vesta",
+    "name": "Vesta",
+    "tagline": "A mortgage loan system where people and AI agents work the same loan file.",
+    "facts": [
+      {
+        "k": "Does",
+        "v": "Vesta replaces the lender's core loan origination system. Each loan is split into tasks, and every task can go to a rule, an AI agent or a person in the same workflow. Agents scrub applications, verify employment, review credit and appraisals, clear conditions and review closing packages, and they hand anything that needs judgment to a person. Every step is logged, including the agent's reasoning."
+      },
+      {
+        "k": "Money",
+        "v": "A $30M Series B led by Conversion Capital (Oct 2026), with three of its own customers investing: Pennymac, New American Funding and nbkc bank. Citi Ventures and a16z also joined. $85M raised in total."
+      },
+      {
+        "k": "Traction",
+        "v": "Revenue is up more than 12x in a year, and about 40% of tasks on Vesta are now done by agents and automated workflows. Pennymac says the platform alone made its teams 30 to 50% more efficient before any agents were turned on, and its cost to originate is down 25%. Verus went live in July; New American Funding starts rolling out in 2027."
+      },
+      {
+        "k": "Team",
+        "v": "Founded in 2020 by Mike Yu (CEO) and Devon Yang (CTO), both early at Blend. Head of Product Chris Irwin, also ex-Blend, designed the task-based system and was named a HousingWire Tech Trendsetter this year."
+      },
+      {
+        "k": "Risk",
+        "v": "ICE's Encompass runs about half of US mortgage lending, and moving a lender onto a new system still takes most of a year. Mortgage volume also swings with interest rates, and Vesta says it is under 5% of the market."
+      },
+      {
+        "k": "Board",
+        "v": "Race, 4.25"
+      }
+    ],
+    "why": "Getting a mortgage is still mostly manual work. A loan moves through processors, underwriters and closers, each keying in data and waiting on the person before them. Vesta rebuilt the system around tasks instead of screens, so a lender can hand an agent one task at a time, under the same rules a new processor would follow, and watch every step before giving it more. Pennymac's numbers show why the order matters: the biggest first gain came from fixing the workflow, before any agent was switched on. Get the process right, then automate it.",
+    "sources": [
+      {
+        "label": "Series B (Vesta)",
+        "url": "https://www.vesta.com/blog/vesta-raises-30-million-to-scale-its-ai-agents-across-mortgage-lending"
+      },
+      {
+        "label": "Pennymac on AI agents (HousingWire)",
+        "url": "https://www.housingwire.com/videos/ai-mortgage-automation-pennymac-vesta/"
+      },
+      {
+        "label": "Chris Irwin, Tech Trendsetter (HousingWire)",
+        "url": "https://www.housingwire.com/winner-profile/2026-tech-trendsetter-chris-irwin/"
+      }
+    ]
+  }
 }
