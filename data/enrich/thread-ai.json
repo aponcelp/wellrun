@@ -1,0 +1,46 @@
+{
+ "slug": "thread-ai",
+ "checked": "Dec 16, 2026",
+ "depth": "light",
+ "founded": 2023,
+ "hq": "New York, NY",
+ "headcount_est": 38,
+ "leadership": [
+  {
+   "name": "Angela McNeal",
+   "title": "Co-founder & CEO",
+   "founder": true,
+   "linkedin": null,
+   "source": "https://www.businesswire.com/news/home/20250605564102/en/Thread-AI-Secures-%2420M-Series-A-to-Transform-Enterprise-AI-Workflows"
+  },
+  {
+   "name": "Mayada Gonimah",
+   "title": "Co-founder & CTO",
+   "founder": true,
+   "linkedin": null,
+   "source": "https://www.businesswire.com/news/home/20250605564102/en/Thread-AI-Secures-%2420M-Series-A-to-Transform-Enterprise-AI-Workflows"
+  }
+ ],
+ "funding_history": [
+  {
+   "round": "Seed",
+   "date": "2024-10",
+   "amount": "$6M",
+   "valuation": null,
+   "lead": "Index Ventures",
+   "source": "https://www.indexventures.com/perspectives/thread-ai-emerges-from-stealth-to-help-enterprises-design-implement-and-manage-ai-workflows/"
+  },
+  {
+   "round": "Series A",
+   "date": "2025-06",
+   "amount": "$20M",
+   "valuation": null,
+   "lead": "Greycroft",
+   "source": "https://www.businesswire.com/news/home/20250605564102/en/Thread-AI-Secures-%2420M-Series-A-to-Transform-Enterprise-AI-Workflows"
+  }
+ ],
+ "total_raised": "$26M",
+ "revenue_est": null,
+ "news_timeline": [],
+ "competitors": []
+}

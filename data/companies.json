@@ -2685,21 +2685,34 @@
   "lead_investors": "Greylock",
   "total_open_roles": "1",
   "ops_roles": "",
-  "hiring_trend": "~100 staff, 21 open roles; opened London office (est.)",
+  "hiring_trend": "~100 staff before Dec 2026 layoffs; 1 open role",
   "headcount": "~100",
-  "latest_news": "Launched AI Ads to track and run ads inside ChatGPT answers",
-  "latest_news_date": "Sep 2026",
-  "latest_news_url": "https://www.airops.com/blog/introducing-ai-ads-in-airops",
+  "latest_news": "Restructured after Dec 2026 layoffs; refocusing on AI search measurement and media buying",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://tipsheet.ai/news/geo-agentic-marketing/",
   "glassdoor_rating": "3.4",
   "glassdoor_reviews": "32",
   "glassdoor_url": "",
   "traction": "ARR ~$2.5M → ~$13-15M (~5x); customers Asana, Rippling, Chime",
-  "red_flags": "",
-  "score": "2.5",
+  "red_flags": "Company-wide layoffs in Dec 2026, reported by former staff as about half the company, after a smaller cut in Jul 2026; CEO announced a restructuring toward measurement and AI media buying",
+  "score": "1.5",
   "zone": "Steady",
   "keep": "yes",
   "is_new": false,
-  "red_flags_sources": [],
+  "red_flags_sources": [
+   {
+    "label": "TipSheet, Dec 2026",
+    "url": "https://tipsheet.ai/news/geo-agentic-marketing/"
+   },
+   {
+    "label": "Josh Spilker on LinkedIn, Dec 2026",
+    "url": "https://www.linkedin.com/posts/joshspilker_hey-several-talented-people-are-looking-activity-7536065119370424321-IgRS"
+   },
+   {
+    "label": "Glassdoor review, Dec 2026",
+    "url": "https://www.glassdoor.com/Reviews/Employee-Review-AirOps-E9384660-RVW106568121.htm"
+   }
+  ],
   "engine": "Data",
   "distance": "10K",
   "distance_why": "Real workflow depth, but AI search engines set the rules and SEO suites can copy it.",
@@ -2715,7 +2728,7 @@
    "London",
    "Remote (US)"
   ],
-  "last_checked": "Dec 13, 2026"
+  "last_checked": "Dec 16, 2026"
  },
  {
   "name": "Curri",
@@ -46590,6 +46603,50 @@
    "San Francisco",
    "Washington, DC",
    "Remote"
+  ]
+ },
+ {
+  "name": "Thread AI",
+  "slug": "thread-ai",
+  "site": "https://www.threadai.com",
+  "careers_url": "https://jobs.ashbyhq.com/thread-ai",
+  "what_they_do": "Lemma, a platform to build, run and govern AI workflows and agents in regulated operations",
+  "problem": "Enterprises and government can't move AI into core operations without control, audit and security guarantees",
+  "industry": "AI infrastructure / workflow orchestration",
+  "stage": "Series A",
+  "last_round": "$20M",
+  "last_round_date": "Jun 2025",
+  "lead_investors": "Greycroft, Index Ventures",
+  "total_open_roles": "18",
+  "ops_roles": "Federal Deployment Lead",
+  "hiring_trend": "~38 staff, roughly doubled YoY (+21); 18 open roles, many evergreen, federal push Oct 2026",
+  "headcount": "~38-40",
+  "latest_news": "Joined Microsoft for Startups Pegasus; Lemma now on Microsoft Marketplace",
+  "latest_news_date": "Nov 2026",
+  "latest_news_url": "https://www.threadai.com/resources/microsoft-for-startups-pegasus",
+  "traction": "Headcount ~2x YoY; customers include Ricoh, US Army, VaynerMedia (70% faster RFPs)",
+  "red_flags": "",
+  "red_flags_sources": [],
+  "score": "2.75",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 16, 2026",
+  "engine": "Data",
+  "distance": "10K",
+  "distance_why": "Strong ex-Palantir team and federal foothold, but orchestration is crowded (UiPath, n8n, LangChain, hyperscalers).",
+  "distance_sources": [
+   {
+    "label": "Startuply: Thread AI bear case (Apr 2026)",
+    "url": "https://startuply.vc/article/thread-ai-wants-every-fortune-500-workflow-wired-through-one-drag-and-drop-canva-1l2wdx"
+   }
+  ],
+  "hiring_locations": [
+   "New York"
   ]
  }
 ]
