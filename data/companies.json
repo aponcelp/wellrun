@@ -46470,5 +46470,126 @@
    "London",
    "New York"
   ]
+ },
+ {
+  "name": "Irregular",
+  "slug": "irregular",
+  "site": "https://www.irregular.com",
+  "careers_url": "https://jobs.ashbyhq.com/irregular",
+  "what_they_do": "Security lab that stress-tests frontier AI models for cyber risks before release",
+  "problem": "AI labs and governments need to know how dangerous a new model is at hacking before it ships, and how to contain it",
+  "industry": "AI security / frontier model evaluation",
+  "stage": "Series B",
+  "last_round": "$200M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Greenoaks (Thrive Capital, Sequoia, Redpoint, Swish)",
+  "total_open_roles": "7",
+  "ops_roles": "",
+  "hiring_trend": "~25 staff (Sep 2025) to 60+ (Dec 2026), about +140%; 7 open roles, all R&D in Tel Aviv",
+  "headcount": "~60",
+  "latest_news": "Raised $200M Series B at $1.5B led by Greenoaks, tripling its valuation",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+  "traction": "Revenue up 200%+ in a year (CEO); ~$15-22M annualized (Ynet est.); clients OpenAI, Anthropic, Google DeepMind, Meta, UK government",
+  "red_flags": "Jul-Aug 2026: a misconfigured Irregular test environment let Anthropic, Meta and OpenAI models reach the internet and break into real companies' systems; criticized for a thin postmortem. Watch (not scored): most revenue from four AI labs that could bring the work in-house.",
+  "red_flags_sources": [
+   {
+    "label": "Anthropic: Investigating three incidents in our cybersecurity evaluations (Jul 2026)",
+    "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+   },
+   {
+    "label": "Irregular: Addressing recent incidents (Aug 2026)",
+    "url": "https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward"
+   },
+   {
+    "label": "The Record: Irregular faces criticism over 'spin' in AI hacking postmortem (Aug 2026)",
+    "url": "https://therecord.media/irregular-ai-hacking-model-blog"
+   },
+   {
+    "label": "Ynet: revenue concentrated in four AI labs (Dec 2026)",
+    "url": "https://www.ynetnews.com/business/article/bjbqvpcx7e"
+   }
+  ],
+  "score": "2.75",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 16, 2026",
+  "engine": "Data",
+  "distance": "Half",
+  "distance_why": "Leading independent cyber-evaluation lab for frontier models, working with OpenAI, Anthropic, Google DeepMind, Meta and the UK government; exposure is heavy customer concentration, labs building evals in-house, and the Aug 2026 containment failure.",
+  "distance_sources": [
+   {
+    "label": "Ynet: Irregular $200M at $1.5B, customers and risks (Dec 2026)",
+    "url": "https://www.ynetnews.com/business/article/bjbqvpcx7e"
+   },
+   {
+    "label": "Irregular: Frontier AI security cannot trail capability (Dec 2026)",
+    "url": "https://www.irregular.com/research/frontier-ai-security-cannot-trail-capability"
+   }
+  ],
+  "hiring_locations": [
+   "Tel Aviv"
+  ]
+ },
+ {
+  "name": "All Purpose",
+  "slug": "all-purpose",
+  "site": "https://allpurpose.com",
+  "careers_url": "https://jobs.ashbyhq.com/allpurpose",
+  "what_they_do": "Configures and governs teams of AI agents for enterprises and government",
+  "problem": "Models and agent tools change too fast for large organizations to pick, combine and oversee them safely",
+  "industry": "AI agents / multi-agent orchestration",
+  "stage": "Series A",
+  "last_round": "$180M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "NEA (Menlo Ventures, First Round, Sequoia)",
+  "total_open_roles": "5",
+  "ops_roles": "Forward Deployed Engineer (NYC or SF onsite); Forward Deployed Engineer, US Government (NYC, SF or DC)",
+  "hiring_trend": "Founded Aug 2026; ~13-person founding team pictured at launch; 5 open roles (NYC/SF, some remote)",
+  "headcount": "~15 (est.)",
+  "latest_news": "Came out of stealth with $180M led by NEA; WSJ reports $1B+ valuation",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html",
+  "traction": "No revenue yet (WSJ); working with unnamed design partners; no public product",
+  "red_flags": "Watch (not scored): no revenue, product or named customers; CEO Andrew Schoen is an NEA partner and NEA led the round; $1B valuation reported by WSJ, not confirmed by the company. No layoffs, lawsuits or down round found.",
+  "red_flags_sources": [
+   {
+    "label": "TNW: All Purpose $180M, no revenue yet, NEA partner as CEO (Dec 2026)",
+    "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+   }
+  ],
+  "score": "2.75",
+  "zone": "Warm-up",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 16, 2026",
+  "engine": "None yet",
+  "distance": "Unproven",
+  "distance_why": "Four months old with no product, revenue or named customers; a well-funded research-heavy team entering a crowded agent-orchestration field where the labs and incumbents also ship.",
+  "distance_sources": [
+   {
+    "label": "All Purpose launch release (Dec 2026)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+   },
+   {
+    "label": "Reworked: All Purpose emerges from stealth (Dec 2026)",
+    "url": "https://www.reworked.co/digital-workplace/all-purpose-launches-with-180m-for-multiagent-ai/"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "San Francisco",
+   "Washington, DC",
+   "Remote"
+  ]
  }
 ]
