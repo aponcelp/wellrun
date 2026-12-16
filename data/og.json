@@ -149,6 +149,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "all-purpose": {
+  "url": "https://allpurpose.com/AllPurpose_OpenGraphImage.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-16"
+ },
  "allara": {
   "url": "https://cdn.prod.website-files.com/637f55cdd2e0aa051d497c52/63d3a2a593749b5155d761a3_services-hero.webp",
   "kind": "og",
@@ -2092,6 +2098,12 @@
   "kind": "og",
   "type": "image/png",
   "checked": "2026-10-19"
+ },
+ "irregular": {
+  "url": "https://framerusercontent.com/images/fVNMWw3KT6LQJrjgPpUEKyOEY.png",
+  "kind": "og",
+  "type": "image/png",
+  "checked": "2026-12-16"
  },
  "iru": {
   "url": "https://www.iru.com/hubfs/assets/favicons/og-image.png",

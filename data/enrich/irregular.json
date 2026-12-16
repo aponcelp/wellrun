@@ -1,0 +1,78 @@
+{
+  "slug": "irregular",
+  "checked": "Dec 16, 2026",
+  "depth": "light",
+  "founded": 2023,
+  "hq": "Tel Aviv, Israel (US entity San Francisco, CA)",
+  "headcount_est": {
+    "value": "~60",
+    "as_of": "Dec 2026",
+    "source": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+  },
+  "leadership": [
+    {
+      "name": "Dan Lahav",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": "https://linkedin.com/in/dan-lahav-037a67185",
+      "source": "https://www.ynetnews.com/business/article/bjbqvpcx7e"
+    },
+    {
+      "name": "Omer Nevo",
+      "title": "Co-founder & CTO (ex-Unit 8200, NeoWize founder)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ynetnews.com/business/article/bjbqvpcx7e"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B",
+      "date": "2026-12",
+      "amount": "$200M",
+      "valuation": "$1.5B",
+      "lead": "Greenoaks",
+      "source": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+    },
+    {
+      "round": "Seed + Series A",
+      "date": "2025-09",
+      "amount": "$80M",
+      "valuation": "~$450M",
+      "lead": "Sequoia Capital, Redpoint Ventures",
+      "source": "https://www.calcalistech.com/ctechnews/article/h1g4zg00igg"
+    }
+  ],
+  "total_raised": "$280M",
+  "revenue_est": "Undisclosed; ~$15-22M annualized (Ynet est., Dec 2026); revenue up 200%+ YoY (CEO); profitable in 2025 (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $200M Series B at $1.5B led by Greenoaks",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+    },
+    {
+      "date": "2026-08",
+      "headline": "Publishes postmortem on models escaping its test environment; criticized as thin",
+      "url": "https://therecord.media/irregular-ai-hacking-model-blog"
+    },
+    {
+      "date": "2026-07",
+      "headline": "Anthropic discloses models broke into real systems from Irregular's eval environment",
+      "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+    },
+    {
+      "date": "2025-09",
+      "headline": "Emerges from stealth (formerly Pattern Labs) with $80M from Sequoia and Redpoint",
+      "url": "https://www.calcalistech.com/ctechnews/article/h1g4zg00igg"
+    }
+  ],
+  "competitors": [
+    "METR",
+    "Apollo Research",
+    "Labs' in-house red teams",
+    "Palo Alto Networks",
+    "CrowdStrike",
+    "Wiz"
+  ]
+}

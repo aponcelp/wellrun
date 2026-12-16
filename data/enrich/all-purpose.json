@@ -1,0 +1,76 @@
+{
+  "slug": "all-purpose",
+  "checked": "Dec 16, 2026",
+  "depth": "light",
+  "founded": 2026,
+  "hq": "San Francisco, CA and New York, NY",
+  "headcount_est": {
+    "value": "~15 (est.)",
+    "as_of": "Dec 2026",
+    "source": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+  },
+  "leadership": [
+    {
+      "name": "Andrew Schoen",
+      "title": "Co-founder & CEO (NEA partner; incubated IonQ)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    },
+    {
+      "name": "Furong Huang",
+      "title": "Co-founder & Chief Scientific Officer (UMD professor)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    },
+    {
+      "name": "John Dickerson",
+      "title": "Co-founder & CTO (ex-CEO Mozilla AI, co-founder Arthur AI)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    },
+    {
+      "name": "Nick Weatherburn",
+      "title": "Chief Product Officer (ex-Palantir)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    },
+    {
+      "name": "Henry Stoke",
+      "title": "Chief Deployment Officer (ex-Palantir)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed, pre-A and Series A (three rounds, split undisclosed)",
+      "date": "2026-12",
+      "amount": "$180M",
+      "valuation": "just over $1B post (WSJ, unconfirmed by company)",
+      "lead": "NEA (Series A)",
+      "source": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+    }
+  ],
+  "total_raised": "$180M",
+  "revenue_est": "None yet (WSJ, Dec 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Out of stealth with $180M led by NEA; WSJ reports $1B+ valuation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+    }
+  ],
+  "competitors": [
+    "Runlayer",
+    "White Circle",
+    "Sierra",
+    "Crew AI",
+    "LangChain",
+    "Frontier labs' agent platforms"
+  ]
+}
