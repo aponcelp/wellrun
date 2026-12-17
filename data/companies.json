@@ -46648,5 +46648,101 @@
   "hiring_locations": [
    "New York"
   ]
+ },
+ {
+  "name": "SuperDial",
+  "slug": "superdial",
+  "site": "https://www.superdial.com",
+  "careers_url": "https://jobs.ashbyhq.com/superdial",
+  "what_they_do": "AI agents that call insurers and work payer portals for healthcare billing teams",
+  "problem": "Billing teams lose hours on hold with insurers checking benefits, prior auths and claim status",
+  "industry": "Healthcare revenue cycle / voice AI",
+  "stage": "Series B",
+  "last_round": "$38.5M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "N47 (SignalFire; venture debt Customers Bank)",
+  "total_open_roles": "9",
+  "ops_roles": "Chief Operating Officer (NYC onsite); Deployment Strategist Lead (NYC or Burlingame onsite); Account Manager, Healthcare RCM (Remote); Agent Product Manager (Burlingame onsite)",
+  "hiring_trend": "11 (2022) to ~67 staff (Oct 2026, Tracxn/LinkedIn); 9 open roles, high churn (8 posted, 10 closed in 28 days)",
+  "headcount": "~67",
+  "latest_news": "Raised $38.5M Series B (equity + debt) led by N47; total funding past $50M",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
+  "traction": "11M+ payer calls (1M in Jun 2025); customers Omega Healthcare, Guardian, Riverside; revenue undisclosed ($1M+ run rate Jan 2025)",
+  "red_flags": "Watch (not scored): CMS rule requires payers to expose prior-auth APIs by Jan 2027, which could shrink phone-call volume (SuperDial is pivoting to multichannel and agent-to-agent); crowded field (Infinitus $100M+ raised, Notable, FinThrive); ops roles (Operations Lead, Operations Associate, BizOps & Strategy Associate) pulled Dec 9, 2026; Glassdoor 3.0 on 2 reviews. No layoffs (no WARN notices), lawsuits or down round found.",
+  "red_flags_sources": [],
+  "score": "3.25",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "3.0",
+  "glassdoor_reviews": "2",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/SuperDial-Reviews-E10705218.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 17, 2026",
+  "engine": "Data",
+  "distance": "10K",
+  "distance_why": "Payer knowledge from 11M calls and deep RCM workflow deployments are real, but it trails better-funded Infinitus in a crowded category, and payer API mandates could commoditize the phone channel it started on.",
+  "distance_sources": [
+   {
+    "label": "Sacra: SuperDial competition and risks",
+    "url": "https://sacra.com/c/superdial/"
+   },
+   {
+    "label": "Forbes: SuperDial Series B, customers and rivals (Dec 2026)",
+    "url": "https://forbesliberia.com/article?slug=meet-the-start-up-promising-to-slash-us-healthcare-costs-by-billions"
+   }
+  ],
+  "hiring_locations": [
+   "New York",
+   "Burlingame",
+   "Remote"
+  ]
+ },
+ {
+  "name": "Launchpoint",
+  "slug": "launchpoint",
+  "site": "https://www.launchpointhq.com",
+  "careers_url": "https://www.launchpointhq.com/careers",
+  "what_they_do": "Buys creator and UGC video at a fixed price per view, run end to end by AI",
+  "problem": "Brands want creator content at ad scale but finding, contracting, vetting and paying thousands of creators is manual",
+  "industry": "Creator marketing / adtech",
+  "stage": "Series A",
+  "last_round": "$45M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Goodwater Capital, GV (Lerer Hippeau)",
+  "total_open_roles": "3",
+  "ops_roles": "Customer Success Manager, UGC Campaigns (NYC onsite 5 days)",
+  "hiring_trend": "10 staff (Apr 2026) to ~30-40 (Dec 2026); CEO says 2 to 40 this year; 3 open roles, all NYC onsite",
+  "headcount": "~30-40",
+  "latest_news": "Raised $45M Series A co-led by Goodwater Capital and GV",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/",
+  "traction": "Revenue doubled in Oct 2026 'again' (CEO); clients Uber, Capital One, Dr Pepper, Higgsfield; $1.7M+ paid to creators",
+  "red_flags": "Watch (not scored): creator complaints on Trustpilot/App Store about late reviews and unpaid campaigns, and terms that take content and likeness in perpetuity; revenue, valuation and fraud-check claims are self-reported; pivoted from a college-athlete NIL app in 2025-26. No layoffs, lawsuits or down round found.",
+  "red_flags_sources": [],
+  "score": "3.0",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 17, 2026",
+  "engine": "Network",
+  "distance": "Unproven",
+  "distance_why": "A two-sided creator and brand marketplace with named enterprise clients, but under two years old in its current form, revenue undisclosed, and in a crowded influencer-software category.",
+  "distance_sources": [
+   {
+    "label": "Net Influencer: Launchpoint $45M Series A (Dec 2026)",
+    "url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/"
+   },
+   {
+    "label": "TinyCPMs: Is LaunchPoint worth it for brands? (Sep 2026)",
+    "url": "https://tinycpms.com/blog/is-launchpoint-worth-it-for-brands"
+   }
+  ],
+  "hiring_locations": []
  }
 ]

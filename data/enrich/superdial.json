@@ -1,0 +1,90 @@
+{
+  "slug": "superdial",
+  "checked": "Dec 17, 2026",
+  "depth": "light",
+  "founded": 2021,
+  "hq": "San Francisco Bay Area, CA (Burlingame office) + New York City office",
+  "headcount_est": {
+    "value": "~67",
+    "as_of": "Oct 2026",
+    "source": "https://tracxn.com/d/companies/superdial/__wMb5lrL98A9U-tGPVvlwr1c50B1aqkW1bTsl2WQRdas"
+  },
+  "leadership": [
+    {
+      "name": "Sam Schwager",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html"
+    },
+    {
+      "name": "Harrison Caruthers",
+      "title": "Co-founder",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html"
+    },
+    {
+      "name": "Daryl Suharli",
+      "title": "VP, Agent Deployment & Operations",
+      "founder": false,
+      "linkedin": "https://linkedin.com/in/darylsuharli",
+      "source": "https://linkedin.com/in/darylsuharli"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series B (equity + debt)",
+      "date": "2026-12",
+      "amount": "$38.5M",
+      "valuation": null,
+      "lead": "N47",
+      "source": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html"
+    },
+    {
+      "round": "Series A (equity + $3M debt)",
+      "date": "2025-06",
+      "amount": "$15M",
+      "valuation": null,
+      "lead": "SignalFire",
+      "source": "https://www.fiercehealthcare.com/ai-and-machine-learning/voice-ai-company-superdial-picks-15m-series-automate-insurance-calls"
+    }
+  ],
+  "total_raised": "$50M+",
+  "revenue_est": "Undisclosed; $1M+ run rate Jan 2025 with a $10M year-end target (CEO via Forbes); usage-based, priced per completed call",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $38.5M Series B led by N47; total funding past $50M",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html"
+    },
+    {
+      "date": "2026-11",
+      "headline": "Passes 10M payer calls, launches Agent-to-Agent RCM",
+      "url": "https://www.superdial.com/blog/superdial-10-million-payer-calls-agent-to-agent-rcm"
+    },
+    {
+      "date": "2026-03",
+      "headline": "Commercial partnership with Omega Healthcare",
+      "url": "https://www.superdial.com/blog/superdial-and-omega-healthcare-partner-to-scale-voice-ai-automation"
+    },
+    {
+      "date": "2025-06",
+      "headline": "Raises $15M Series A led by SignalFire",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/voice-ai-company-superdial-picks-15m-series-automate-insurance-calls"
+    },
+    {
+      "date": "2025-01",
+      "headline": "Acquires MajorBoost",
+      "url": "https://www.forbes.com/sites/davidprosser/2025/01/13/superdial-acquires-majorboost-to--enhance-its-healthcare-ai-agents/"
+    }
+  ],
+  "competitors": [
+    "Infinitus Systems",
+    "Notable",
+    "FinThrive",
+    "Thoughtful AI",
+    "HealOS",
+    "Outbound AI"
+  ]
+}
