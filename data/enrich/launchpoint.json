@@ -1,0 +1,85 @@
+{
+  "slug": "launchpoint",
+  "checked": "Dec 17, 2026",
+  "depth": "light",
+  "founded": 2024,
+  "hq": "New York, NY (36 Cooper Sq)",
+  "headcount_est": {
+    "value": "~30-40",
+    "as_of": "Dec 2026",
+    "source": "https://www.adexchanger.com/marketers/what-happens-when-creator-marketing-goes-programmatic/"
+  },
+  "leadership": [
+    {
+      "name": "Tristan Rhee",
+      "title": "Co-founder & CEO",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/tristanrhee",
+      "source": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV"
+    },
+    {
+      "name": "Adam Barr-Neuwirth",
+      "title": "Co-founder & CTO",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://seedtable.com/companies/launchpoint"
+    },
+    {
+      "name": "Richard Ahn",
+      "title": "CMO (joined via Kashie.AI acquisition)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://findclout.com/blog/launchpoint-review"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A",
+      "date": "2026-12",
+      "amount": "$45M",
+      "valuation": null,
+      "lead": "Goodwater Capital, GV",
+      "source": "https://www.axios.com/pro/enterprise-software-deals/2026/12/16/launchpoint-creator-marketing"
+    },
+    {
+      "round": "Seed",
+      "date": null,
+      "amount": null,
+      "valuation": null,
+      "lead": "Lerer Hippeau",
+      "source": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/"
+    }
+  ],
+  "total_raised": "$45M",
+  "revenue_est": "Undisclosed; CEO says revenue doubled again in Oct 2026; $1.7M+ paid out to 3,200+ creators (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $45M Series A co-led by Goodwater Capital and GV",
+      "url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/"
+    },
+    {
+      "date": "2026-11",
+      "headline": "CEO: team grew from 2 to 40 this year",
+      "url": "https://x.com/Tristanrhee3/status/2123517325445914767"
+    },
+    {
+      "date": "2026-01",
+      "headline": "Acquires Kashie.AI for $300K",
+      "url": "https://findclout.com/blog/launchpoint-review"
+    },
+    {
+      "date": "2024-08",
+      "headline": "Launches college-athlete NIL app at Ohio State",
+      "url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/"
+    }
+  ],
+  "competitors": [
+    "Whop Content Rewards",
+    "Billo",
+    "Insense",
+    "CreatorIQ",
+    "Grin",
+    "Nectar Social"
+  ]
+}
