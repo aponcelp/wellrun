@@ -1,0 +1,200 @@
+{
+  "week": "2026-12-20",
+  "title": "Doppel and Crux leap 230 spots on $100M rounds",
+  "lede": "Doppel and Crux each closed a $100M+ round and jumped from about #290 into the top 55, the biggest moves of the week. ClickHouse's $500M Series E took it from #65 to #13. Ramp ($3B at $78B), Databricks ($4B at $236B) and Cyera ($1B at $20B) also raised, but their funding points were already maxed, so they barely moved. Numeral and Augment re-entered the 100 on hiring growth, pushing Float, Albert Invent, LangChain and Granola just below it.",
+  "sections": [
+    {
+      "heading": "The climbers",
+      "items": [
+        {
+          "slug": "doppel",
+          "name": "Doppel",
+          "move": "#291 → #54",
+          "score": "3.75 → 5.25",
+          "zone": "Tempo → Sprint",
+          "why": "A $150M Series D at $1.25B led by 9Yards Capital (Dec 15) replaced a 13-month-old $70M round in the funding points. It has 23 open roles."
+        },
+        {
+          "slug": "crux",
+          "name": "Crux",
+          "move": "#289 → #52",
+          "score": "3.75 → 5.25",
+          "zone": "Tempo → Sprint",
+          "why": "A $100M Series C led by G2 Venture Partners and CalSTRS (Dec 17) replaced an April 2025 $50M round. About 20 open roles."
+        },
+        {
+          "slug": "coinflow",
+          "name": "Coinflow",
+          "move": "#589 → #438",
+          "score": "2.25 → 3.25",
+          "zone": "Steady → Steady",
+          "why": "A $42M strategic round led by HSG (Dec 15) refreshed a 14-month-old $25M round. Payment run-rate is past $12B."
+        },
+        {
+          "slug": "physical-intelligence",
+          "name": "Physical Intelligence",
+          "move": "#400 → #278",
+          "score": "3.5 → 4.0",
+          "zone": "Tempo → Tempo",
+          "why": "A $1.5B round at $20.6B led by Avenir and Lux Capital (Dec 16), up from $11.5B earlier this year, alongside its new Pi 1 robot model."
+        },
+        {
+          "slug": "goodfire",
+          "name": "Goodfire",
+          "move": "#328 → #221",
+          "score": "3.75 → 4.25",
+          "zone": "Tempo → Race",
+          "why": "A $200M Series C led by NEA (Dec 15) at a reported $2.1B, ten months after its $150M Series B."
+        },
+        {
+          "slug": "hyphenate",
+          "name": "Hyphenate",
+          "move": "#377 → #264",
+          "score": "3.5 → 4.0",
+          "zone": "Tempo → Tempo",
+          "why": "No new round. Open roles grew from 12 to 20, two hiring tiers higher."
+        }
+      ]
+    },
+    {
+      "heading": "The big deals",
+      "items": [
+        {
+          "slug": "clickhouse",
+          "name": "ClickHouse",
+          "move": "#65 → #13",
+          "score": "5.0 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "A $500M Series E at $25B led by Goldman Sachs Alternatives (Dec 14) replaced a January $400M round and added the $100M+ bonus."
+        },
+        {
+          "slug": "ramp",
+          "name": "Ramp",
+          "move": "#3 → #3",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "$3B at a $78B valuation led by Coatue (Dec 16), its third round of 2026. Funding points were already at the maximum."
+        },
+        {
+          "slug": "databricks",
+          "name": "Databricks",
+          "move": "#2 → #2",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "$4B at $236B led by TPG (Dec 16) with revenue run-rate past $8B. No score change: already at the maximum."
+        },
+        {
+          "slug": "cyera",
+          "name": "Cyera",
+          "move": "#18 → #19",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "A $1B Series H at $20B led by Cyberstarts (Dec 16), up from $12B in June. Already at maximum funding points."
+        }
+      ]
+    },
+    {
+      "heading": "The drops",
+      "items": [
+        {
+          "slug": "steno",
+          "name": "Steno",
+          "move": "#388 → #491",
+          "score": "3.5 → 3.0",
+          "zone": "Tempo → Steady",
+          "why": "Open roles fell from 20 to 14, two hiring tiers lower."
+        },
+        {
+          "slug": "composio",
+          "name": "Composio",
+          "move": "#483 → #566",
+          "score": "3.0 → 2.5",
+          "zone": "Steady → Steady",
+          "why": "Open roles fell from 33 to 19, from the top hiring tier to the 15-19 tier."
+        },
+        {
+          "slug": "gigs",
+          "name": "Gigs",
+          "move": "#244 → #298",
+          "score": "4.0 → 3.75",
+          "zone": "Tempo → Tempo",
+          "why": "Open roles fell from 37 to 21, from the top hiring tier to the 20-29 tier."
+        },
+        {
+          "slug": "deepinfra",
+          "name": "DeepInfra",
+          "move": "#104 → #165",
+          "score": "4.75 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Open roles slipped from 21 to 19, below the 20-role tier."
+        },
+        {
+          "slug": "character-ai",
+          "name": "Character.AI",
+          "move": "#808 → #870",
+          "score": "1.25 → 0",
+          "zone": "Cool-down",
+          "why": "Open roles fell from 13 to 0 after a court approved the sale of its business for $25M."
+        }
+      ]
+    },
+    {
+      "heading": "The red flags",
+      "items": [
+        {
+          "slug": "openai",
+          "name": "OpenAI",
+          "move": "#1 → #1",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint",
+          "why": "Watch item only, not scored: four state attorneys general sued the frontier labs on Dec 16 seeking to halt training of new models until safety is proven, and Newsweek sued on behalf of publishers."
+        },
+        {
+          "slug": "vanta",
+          "name": "Vanta",
+          "move": "#128 → #131",
+          "score": "4.5 → 4.5",
+          "zone": "Race",
+          "why": "Watch item only, not scored: cut about 16% of staff (300+ people) on Dec 15, a week after crossing $400M in annual recurring revenue."
+        }
+      ]
+    },
+    {
+      "heading": "The exits",
+      "items": [
+        {
+          "slug": "float",
+          "name": "Float",
+          "move": "#97 → #144",
+          "score": "4.75 → 4.5",
+          "zone": "Sprint → Race",
+          "why": "Open roles fell from 20 to 19, below the 20-role tier."
+        },
+        {
+          "slug": "albert-invent",
+          "name": "Albert Invent",
+          "move": "#72 → #101",
+          "score": "5.0 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Open roles fell from 30 to 28, which cost a quarter point of hiring."
+        },
+        {
+          "slug": "langchain",
+          "name": "LangChain",
+          "move": "#99 → #103",
+          "score": "4.75 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Score unchanged. Pushed out by the new entries above it."
+        },
+        {
+          "slug": "granola",
+          "name": "Granola",
+          "move": "#98 → #102",
+          "score": "4.75 → 4.75",
+          "zone": "Sprint → Sprint",
+          "why": "Score unchanged. Pushed out by the new entries above it."
+        }
+      ]
+    }
+  ]
+}
