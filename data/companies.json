@@ -4342,9 +4342,9 @@
   "glassdoor_reviews": "244",
   "glassdoor_url": "",
   "traction": "$300M ARR (Apr 2026), +63% YoY; 16,000 customers",
-  "red_flags": "Watch (not scored): cut ~16% of staff (~315+ people) on Dec 15, 2026, a week after crossing $400M ARR; CEO cites overlapping teams and revenue per employee.",
-  "score": "4.5",
-  "zone": "Race",
+  "red_flags": "Cut ~16% of staff (~315+ people) on Dec 15, 2026, a week after crossing $400M ARR; CEO cites overlapping teams and revenue per employee.",
+  "score": "3.5",
+  "zone": "Tempo",
   "keep": "yes",
   "is_new": false,
   "red_flags_sources": [
