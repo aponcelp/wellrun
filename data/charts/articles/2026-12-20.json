@@ -196,5 +196,52 @@
         }
       ]
     }
-  ]
+  ],
+  "spotlight": {
+    "label": "Featured this week",
+    "slug": "david-ai",
+    "name": "David AI",
+    "tagline": "The data and tests that teach AI agents to talk, not just type.",
+    "facts": [
+      {
+        "k": "Does",
+        "v": "David AI pays people to hold real, unscripted conversations, records each speaker on a separate microphone, and licenses those datasets to teams training voice models. It has added an evals business that shows where a voice model fails, then curates data from its catalog to fix exactly that. Its public benchmarks include DAIS-2, which ranks 34 speech recognition systems on everyday conversations in 21 languages."
+      },
+      {
+        "k": "Money",
+        "v": "A $50M Series B led by Meritech with NVIDIA (Oct 2025), at a reported $500M valuation. That followed a $25M Series A from Alt Capital and Amplify and a $5M seed led by First Round. $80.5M raised in total."
+      },
+      {
+        "k": "Traction",
+        "v": "It crossed an eight-figure revenue run rate within a year of founding. Most of the largest US tech companies and nearly every leading audio AI lab buy from it."
+      },
+      {
+        "k": "Team",
+        "v": "Founded in 2024 by Tomer Cohen (CEO) and Ben Wiley, both from Scale AI, where Tomer was chief of staff. About 70 people in San Francisco and New York, with 24 open roles, including Chief of Staff to the CEO."
+      },
+      {
+        "k": "Risk",
+        "v": "Its buyers are a short list of big labs and tech companies, and AI data is a crowded field. No new round in 2026 so far."
+      },
+      {
+        "k": "Board",
+        "v": "Steady, 3.25"
+      }
+    ],
+    "why": "Most AI agents still live in a chat box. The next ones will answer the phone, sit in the car and talk you through a task, and real conversation is messy: people interrupt, talk over each other and switch languages. Text data never had to deal with that. David AI's own bet is that audio is the front end for AI in the real world, so it sells the conversations voice agents learn from and the tests that show where they still break.",
+    "sources": [
+      {
+        "label": "Company profile (Contrary Research)",
+        "url": "https://research.contrary.com/company/david-ai"
+      },
+      {
+        "label": "DAIS-2 benchmark (David AI)",
+        "url": "https://research.withdavid.ai/blog/dais"
+      },
+      {
+        "label": "Tomer Cohen on In Depth (First Round)",
+        "url": "https://review.firstround.com/podcast/disrupting-the-services-model-behind-ai-data-tomer-cohen-co-founder-ceo-of-david-ai/"
+      }
+    ]
+  }
 }
