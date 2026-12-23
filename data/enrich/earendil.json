@@ -1,0 +1,85 @@
+{
+  "slug": "earendil",
+  "checked": "Dec 22, 2026",
+  "depth": "light",
+  "founded": 2025,
+  "hq": "Vienna, Austria (Earendil Works GmbH, Thurngasse 3, 1090 Wien; parent Earendil Inc., a US public benefit corporation); roles also in SF and London",
+  "headcount_est": {
+    "value": "~14",
+    "as_of": "Dec 2026",
+    "source": "https://linkedin.com/in/colindhanna"
+  },
+  "leadership": [
+    {
+      "name": "Colin Daymond Hanna",
+      "title": "Co-founder & CEO (ex-Balderton partner)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/colindhanna/",
+      "source": "https://techfundingnews.com/earendil-25m-seed-usv-accel-balderton-pi-roam-ai-agents/"
+    },
+    {
+      "name": "Armin Ronacher",
+      "title": "Co-founder (creator of Flask, ex-Sentry)",
+      "founder": true,
+      "linkedin": "https://at.linkedin.com/in/arminronacher",
+      "source": "https://earendil.com/purpose/"
+    },
+    {
+      "name": "Mario Zechner",
+      "title": "Creator of Pi; leads Pi technical direction, shareholder",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://mariozechner.at/posts/2026-04-08-ive-sold-out/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Seed",
+      "date": "2026-12",
+      "amount": "$25M",
+      "valuation": null,
+      "lead": "USV, Accel, Balderton",
+      "source": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "round": "Seed (initial, angels incl. Tobi Lutke, Cal Henderson, David Cramer, Peter Steinberger)",
+      "date": "2026-04",
+      "amount": null,
+      "valuation": null,
+      "lead": "Accel, Balderton",
+      "source": "https://app.dealroom.co/companies/earendil_1"
+    }
+  ],
+  "total_raised": "$25M+",
+  "revenue_est": "Undisclosed; paid Radius inference/hosting service launched late 2026 (company)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $25M seed led by USV, Accel and Balderton; launches Pi Roam",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "date": "2026-12",
+      "headline": "Users push back on full-screen Radius ad in Pi terminal",
+      "url": "https://adriancollier.com/articles/pi-showed-an-ad-in-your-terminal-the-internet-noticed"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Releases Pi Durable for long-running agents",
+      "url": "https://earendil.com/posts/pi-durable/"
+    },
+    {
+      "date": "2026-04",
+      "headline": "Acquires Pi open-source project; Mario Zechner joins; launches Lefos",
+      "url": "https://earendil.com/posts/announcing-pi-and-lefos"
+    }
+  ],
+  "competitors": [
+    "LangChain",
+    "Mastra",
+    "NanoCo (NanoClaw)",
+    "Claude Code",
+    "OpenAI Codex",
+    "OpenCode"
+  ]
+}
