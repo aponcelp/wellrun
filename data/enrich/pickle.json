@@ -1,0 +1,100 @@
+{
+  "slug": "pickle",
+  "checked": "Dec 23, 2026",
+  "depth": "light",
+  "founded": 2024,
+  "hq": "San Francisco, CA (Korean founders; product and users in South Korea; Seoul studio and Shenzhen hardware space per careers page)",
+  "headcount_est": {
+    "value": "~6",
+    "as_of": "Dec 2026",
+    "source": "https://dbr.donga.com/kfocus/view/en/article_no/4175"
+  },
+  "leadership": [
+    {
+      "name": "Chaekeun (Daniel) Park",
+      "title": "Co-founder & CEO (Kyung Hee medical school dropout, born 1998)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ycombinator.com/founders/daniel-park"
+    },
+    {
+      "name": "Hojin Yu",
+      "title": "Co-founder & CTO (ML)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ycombinator.com/founders/hojin-yu"
+    },
+    {
+      "name": "Sanio Jung",
+      "title": "Co-founder (ML engineering & infrastructure)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ycombinator.com/founders/sanio-jung"
+    },
+    {
+      "name": "Emmett Kim",
+      "title": "Co-founder (product)",
+      "founder": true,
+      "linkedin": null,
+      "source": "https://www.ycombinator.com/founders/emmett-kim"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "Series A (SAFE; $73M is the total raised since seed, new money not itemized)",
+      "date": "2026-12",
+      "amount": "$73M",
+      "valuation": "Not disclosed; SAFE with reported $300M cap",
+      "lead": "Altos Ventures",
+      "source": "https://www.news1.kr/it-science/internet-platform/6395421"
+    },
+    {
+      "round": "Seed (pre-pivot, AI avatar product)",
+      "date": "2025-06",
+      "amount": "$4.35M (~6B won)",
+      "valuation": null,
+      "lead": null,
+      "source": "https://en.wowtale.net/2025/06/05/231265/"
+    },
+    {
+      "round": "Pre-seed (Y Combinator W25, NFX)",
+      "date": "2025-02",
+      "amount": null,
+      "valuation": null,
+      "lead": "Y Combinator, NFX",
+      "source": "https://en.wowtale.net/2025/02/07/229245/"
+    }
+  ],
+  "total_raised": "~$77M (~$73M Series A since seed plus $4.35M seed)",
+  "revenue_est": "None yet; free app, usage-based subscription under review for 2027 (Dealsite, Dec 2026)",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $73M led by Altos Ventures; Korean MAU passes 1M",
+      "url": "https://en.wowtale.net/2026/12/22/236640"
+    },
+    {
+      "date": "2026-12",
+      "headline": "Series A reportedly cut to 70B won from 100B target amid cash burn",
+      "url": "https://dealsite.co.kr/articles/174786"
+    },
+    {
+      "date": "2026-12",
+      "headline": "Naver, Coupang, Musinsa and telcos restrict Pickle access",
+      "url": "https://en.yna.co.kr/view/AEN20261204003900320"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Korean beta launches Oct 14 with ~40K MAU",
+      "url": "https://en.wowtale.net/2026/12/22/236640"
+    }
+  ],
+  "competitors": [
+    "OpenAI (Dots)",
+    "Naver",
+    "Kakao (Kanana Space)",
+    "'AI for All' consortia (SKT, KT, Kakao)",
+    "Meta (Muse)",
+    "Instinct"
+  ]
+}
