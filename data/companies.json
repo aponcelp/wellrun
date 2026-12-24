@@ -46803,5 +46803,72 @@
    }
   ],
   "hiring_locations": []
+ },
+ {
+  "name": "Pickle",
+  "slug": "pickle",
+  "site": "https://pickle.com",
+  "careers_url": "https://builder.pickle.com",
+  "what_they_do": "Consumer AI agent app that makes calls, bookings and purchases for users in Korea",
+  "problem": "People waste time on phone calls, reservations, refunds and errands across many apps and sites",
+  "industry": "Consumer AI agents / personal assistant",
+  "stage": "Series A",
+  "last_round": "$73M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "Altos Ventures (lead), HongShan",
+  "total_open_roles": "2",
+  "ops_roles": "",
+  "hiring_trend": "Tiny team: 6 staff per CEO and YC (YC listed 15 before Oct 2026; LinkedIn ~13); 2 open engineering roles",
+  "headcount": "~6-13",
+  "latest_news": "Raised $73M led by Altos Ventures; Korean monthly users passed 1M two months after launch",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://en.wowtale.net/2026/12/22/236640",
+  "traction": "Korea MAU ~40K (Oct 14) to 1M+ (Dec 10, 2026); free app, no revenue yet",
+  "red_flags": "Dec 2026 platform backlash: Naver, Coupang, Musinsa, Korail, the three telcos and Saramin blocked or restricted Pickle's agent access, citing privacy, identity and security concerns; Kakao link pulled a day after launch; government reviewing AI-agent rules. Watch (not scored): Series A reportedly cut from a 100B won target amid heavy AI/cloud burn and friction with Korean VCs (Dealsite); free product, monetization only planned for 2027; Dec 2026 user tip on stored financial documents (Pickle denies any lapse); age-verification gaps (Asia Economy); two of seven co-founders left 2024-25 and the company pivoted several times (avatars, AR glasses) before this product.",
+  "red_flags_sources": [
+   {
+    "label": "Yonhap: S. Korean companies restrict Pickle app (Dec 2026)",
+    "url": "https://en.yna.co.kr/view/AEN20261204003900320"
+   },
+   {
+    "label": "IT Chosun: Coupang, Naver block AI assistant Pickle (Dec 2026)",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002632"
+   },
+   {
+    "label": "Dealsite: platforms limit Pickle; Korail blocks ticketing (Dec 2026)",
+    "url": "https://dealsite.co.kr/articles/174272"
+   },
+   {
+    "label": "Dealsite: Series A cut from 100B to 70B won amid cash burn (watch, Dec 2026)",
+    "url": "https://dealsite.co.kr/articles/174786"
+   },
+   {
+    "label": "Dailysecu: user raises concern over stored financial documents; Pickle disputes (watch, Dec 2026)",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357"
+   }
+  ],
+  "score": "1.75",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "",
+  "glassdoor_reviews": "",
+  "glassdoor_url": "",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 23, 2026",
+  "engine": "None yet",
+  "distance": "10K",
+  "distance_why": "No. 1 personal AI agent in Korea by monthly users, but it works by logging into other apps, and Naver, Coupang, Korail and the telcos are already blocking it while Naver, Kakao, OpenAI and the government-backed 'AI for All' services ship rival agents; free usage with heavy AI costs adds burn risk.",
+  "distance_sources": [
+   {
+    "label": "Dealsite: platforms block Pickle, rivals use official APIs (Dec 2026)",
+    "url": "https://dealsite.co.kr/articles/174272"
+   },
+   {
+    "label": "Dealsite: Series A downsized amid cash burn (Dec 2026)",
+    "url": "https://dealsite.co.kr/articles/174786"
+   }
+  ],
+  "hiring_locations": []
  }
 ]

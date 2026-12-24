@@ -3203,6 +3203,12 @@
   "type": "image/jpeg",
   "checked": "2026-10-19"
  },
+ "pickle": {
+  "url": "https://pickle.com/og/main_thumbnail_agent.jpg",
+  "kind": "og",
+  "type": "image/jpeg",
+  "checked": "2026-12-23"
+ },
  "picogrid": {
   "url": "https://cdn.sanity.io/images/zv22ki6f/production/aa41dea0a524aec7639a7ea7cb5c27e34ea0a334-1200x630.png?w=1200&h=630&fit=max&auto=format",
   "kind": "og",
