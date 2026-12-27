@@ -1,0 +1,126 @@
+{
+  "week": "2026-12-27",
+  "title": "A quiet holiday week: hiring moves the board",
+  "lede": "No board company announced a new priced round this week, so every move came from open roles. Glia gained five roles and jumped from #96 to #68, while Thatch, Crux and Fractile each slipped under a hiring tier and fell. SAP said it is in exclusive talks to buy Pigment, reportedly for about $3B. Nobody entered or left the Well Run 100.",
+  "sections": [
+    {
+      "heading": "The climbers",
+      "items": [
+        {
+          "slug": "glia",
+          "name": "Glia",
+          "move": "#96 → #68",
+          "score": "4.75 → 5.0",
+          "zone": "Sprint → Sprint",
+          "why": "No new round. Open roles grew from 26 to 31, which crossed the 30-role tier."
+        },
+        {
+          "slug": "conduct",
+          "name": "Conduct",
+          "move": "#148 → #103",
+          "score": "4.5 → 4.75",
+          "zone": "Race → Sprint",
+          "why": "No new round. Open roles grew from 27 to 33, which crossed the 30-role tier. Just outside the 100."
+        },
+        {
+          "slug": "actively",
+          "name": "Actively",
+          "move": "#257 → #199",
+          "score": "4.0 → 4.25",
+          "zone": "Tempo → Race",
+          "why": "No new round. Open roles grew from 18 to 21, which crossed the 20-role tier."
+        },
+        {
+          "slug": "grow-therapy",
+          "name": "Grow Therapy",
+          "move": "#280 → #225",
+          "score": "3.75 → 4.0",
+          "zone": "Tempo → Tempo",
+          "why": "No new round. Open roles grew from 24 to 34."
+        },
+        {
+          "slug": "lead-bank",
+          "name": "Lead Bank",
+          "move": "#407 → #346",
+          "score": "3.25 → 3.5",
+          "zone": "Steady → Tempo",
+          "why": "No new round. Open roles grew from 13 to 15."
+        },
+        {
+          "slug": "resend",
+          "name": "Resend",
+          "move": "#429 → #372",
+          "score": "3.25 → 3.5",
+          "zone": "Steady → Tempo",
+          "why": "No new round. Open roles grew from 11 to 15."
+        }
+      ]
+    },
+    {
+      "heading": "The big deals",
+      "items": [
+        {
+          "slug": "pigment",
+          "name": "Pigment",
+          "move": "unchanged",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "SAP announced exclusive talks to acquire it on Dec 22 (reported around $3B, closing expected in the first half of 2027). Its October $250M Series E already earns full funding points."
+        },
+        {
+          "slug": "tractian",
+          "name": "Tractian",
+          "move": "unchanged",
+          "score": "5.5 → 5.5",
+          "zone": "Sprint → Sprint",
+          "why": "Qatar Investment Authority joined its $130M Series D at $1.4B (Dec 21). The Sapphire-led round was already counted, so the score did not move."
+        }
+      ]
+    },
+    {
+      "heading": "The drops",
+      "items": [
+        {
+          "slug": "thatch",
+          "name": "Thatch",
+          "move": "#38 → #54",
+          "score": "5.5 → 5.25",
+          "zone": "Sprint → Sprint",
+          "why": "No new round. Open roles fell from 32 to 28, below the 30-role tier."
+        },
+        {
+          "slug": "crux",
+          "name": "Crux",
+          "move": "#52 → #75",
+          "score": "5.25 → 5.0",
+          "zone": "Sprint → Sprint",
+          "why": "Open roles fell from 20 to 18, below the 20-role tier. The $100M Series C is still in its funding points."
+        },
+        {
+          "slug": "fractile",
+          "name": "Fractile",
+          "move": "#60 → #92",
+          "score": "5.25 → 5.0",
+          "zone": "Sprint → Sprint",
+          "why": "Open roles fell from 20 to 19, below the 20-role tier, just enough to lose a quarter point."
+        },
+        {
+          "slug": "arcana",
+          "name": "Arcana",
+          "move": "#169 → #302",
+          "score": "4.5 → 3.75",
+          "zone": "Race → Tempo",
+          "why": "Open roles fell from 31 to 14 on its Greenhouse board."
+        },
+        {
+          "slug": "netlify",
+          "name": "Netlify",
+          "move": "#652 → #779",
+          "score": "1.5 → 1.25",
+          "zone": "Steady → Warm-up",
+          "why": "Open roles fell from 5 to 2."
+        }
+      ]
+    }
+  ]
+}
