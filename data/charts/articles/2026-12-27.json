@@ -122,5 +122,56 @@
         }
       ]
     }
-  ]
+  ],
+  "spotlight": {
+    "label": "Featured this week",
+    "slug": "crux",
+    "name": "Crux",
+    "tagline": "A marketplace that exists because one line of the tax code changed.",
+    "facts": [
+      {
+        "k": "Does",
+        "v": "Crux runs a platform where clean energy and manufacturing developers sell their federal tax credits for cash to companies that owe taxes. It started with tax credit transfers and now also arranges tax equity and debt, with AI agents that help with financial modeling and diligence. The company says deals on Crux close about 30% faster than the industry average."
+      },
+      {
+        "k": "Money",
+        "v": "A $100M Series C led by G2 Venture Partners and CalSTRS (Dec 2026), with a16z, Lowercarbon and Acrew joining. Before that: a $50M Series B led by Lowercarbon (Apr 2025), an $18.2M Series A led by a16z (Jan 2024) and about $9M in seed money (2023)."
+      },
+      {
+        "k": "Traction",
+        "v": "The market it trades in grew from about $28B in 2024 to $42B in 2025, by Crux's own data, and it expects $47.5B to $49B in 2026. It has signed over $1B in tax equity term sheets and set up a $500M facility with Nuveen (May 2026)."
+      },
+      {
+        "k": "Team",
+        "v": "Founded in 2023 in New York by Alfred Johnson (CEO) and Allen Kramer (COO). Roughly doubled to about 120 people in a year, with 18 open roles, all remote in the US."
+      },
+      {
+        "k": "Risk",
+        "v": "It's a super vertical business built on one policy. The One Big Beautiful Bill (July 2025) kept transferability but phased out wind and solar credits sooner and cut corporate tax bills, so buyers paused and prices dipped. Moving into tax equity and debt spreads that risk."
+      },
+      {
+        "k": "Board",
+        "v": "Sprint, 5.0"
+      }
+    ],
+    "why": "Until 2022, a developer who earned a clean energy tax credit but owed little tax had one real option: a complex tax equity partnership with a big bank. The Inflation Reduction Act added Section 6418, which lets that developer simply sell the credit for cash. One line of tax code created a brand-new market, and Crux was founded the next year to be its exchange. It's a niche, and it depends on Washington, but for now it's a huge one: one in four Fortune 1000 companies bought credits in 2025, and power demand from AI data centers keeps the projects coming. When regulation changes, new markets open, and the startups that move first get to build the rails.",
+    "sources": [
+      {
+        "label": "Crux raises $100M Series C (TechCrunch)",
+        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+      },
+      {
+        "label": "Guide to transferable tax credits (Crux)",
+        "url": "https://www.crux.com/blog/transferable-tax-credits"
+      },
+      {
+        "label": "What the OBBB did to the transferability market (Latitude Media)",
+        "url": "https://www.latitudemedia.com/news/what-did-the-obbb-actually-do-to-the-transferability-market/"
+      },
+      {
+        "label": "Tax credit transfers in the IRA (Congress.gov)",
+        "url": "https://www.congress.gov/crs-product/IF12596"
+      }
+    ]
+  }
 }
