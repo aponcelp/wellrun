@@ -1,0 +1,104 @@
+{
+  "slug": "savitar",
+  "checked": "Dec 28, 2026",
+  "depth": "light",
+  "founded": 2017,
+  "hq": "Pleasant Hill, CA (group HQ); Paxon field unit HQ Houston, TX; Sequantix in Bangalore; staff also in Mexico, Middle East, Singapore",
+  "headcount_est": {
+    "value": "~500",
+    "as_of": "Dec 2026",
+    "source": "https://finance.yahoo.com/technology/ai/articles/savitar-enterprises-announces-us-45-140000473.html"
+  },
+  "leadership": [
+    {
+      "name": "Ashish Kataria",
+      "title": "Founder, Chairman & CEO (also founder & interim CEO, Epik Solutions)",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/ashish-kataria-06103485",
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "Nitesh Monga",
+      "title": "Chief of Staff",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "DC Wright",
+      "title": "Chief Commercial Officer",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "Pesach Davidoff",
+      "title": "Chief Financial Officer",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "Blake Braswell",
+      "title": "CEO, Paxon Energy & Infrastructure",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "Arun Nair",
+      "title": "CEO, Sequantix (data & AI)",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    },
+    {
+      "name": "Jimmy Crawford",
+      "title": "COO, Paxon",
+      "founder": false,
+      "linkedin": null,
+      "source": "https://www.savitarenterprises.com/leadership/"
+    }
+  ],
+  "funding_history": [
+    {
+      "round": "PE growth (unlabeled; PitchBook: PE Growth)",
+      "date": "2026-12",
+      "amount": "$45M",
+      "valuation": null,
+      "lead": "RMB Capitalworks",
+      "source": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities"
+    }
+  ],
+  "total_raised": "$45M (first outside round per PitchBook)",
+  "revenue_est": "Undisclosed; company says 45% annual growth for 3 years and $100M+ billed to one utility since 2022",
+  "news_timeline": [
+    {
+      "date": "2026-12",
+      "headline": "Raises $45M from RMB Capitalworks; plans up to 1,000 India hires over 3 years",
+      "url": "https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Court preliminarily approves Paxon's $415K California wage settlement",
+      "url": "https://openclassactions.com/settlements/paga/paxon-energy-infrastructure-california-wage-paga-class-action-settlement.php"
+    },
+    {
+      "date": "2026-01",
+      "headline": "Epik Solutions, Sequantix and Paxon partner on Intelligent Field Engineering",
+      "url": "https://paxonengineering.com/epik-solutions-sequantix-paxon-partner-to-power-intelligent-field-engineering-for-energy-utilities"
+    },
+    {
+      "date": "2025-06",
+      "headline": "Epik Solutions settles DOJ claim over H-1B-preferring job ads ($71,916)",
+      "url": "https://americanbazaaronline.com/2025/06/11/epik-solutions-fined-71916-for-preferring-h-1b-workers-463564"
+    }
+  ],
+  "competitors": [
+    "ASI",
+    "BrightAI",
+    "Sharper Shape",
+    "Quanta Services (field services)",
+    "Terragrit"
+  ]
+}
