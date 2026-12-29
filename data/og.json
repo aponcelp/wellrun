@@ -3785,6 +3785,12 @@
   "type": "image/png",
   "checked": "2026-10-19"
  },
+ "savitar": {
+  "url": "https://www.savitarenterprises.com/wp-content/uploads/2026/03/fav-icon.png",
+  "kind": "icon",
+  "type": "image/png",
+  "checked": "2026-12-28"
+ },
  "scale-ai": {
   "url": "https://scale.com/static/images/og_scale_home_v1.png",
   "kind": "og",

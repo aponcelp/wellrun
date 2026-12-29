@@ -46870,5 +46870,64 @@
    }
   ],
   "hiring_locations": []
+ },
+ {
+  "name": "Savitar",
+  "slug": "savitar",
+  "site": "https://www.savitarenterprises.com",
+  "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da505bab-0035-4b51-a315-54e9bb974792&ccId=19000101_000001&lang=en_US",
+  "what_they_do": "Field inspection crews, workflow software and AI for utility and pipeline operators",
+  "problem": "Utilities must inspect, maintain and prove compliance on aging grid and gas assets without enough people or clean data",
+  "industry": "Energy & utilities infrastructure software + field services",
+  "stage": "PE growth",
+  "last_round": "$45M",
+  "last_round_date": "Dec 2026",
+  "lead_investors": "RMB Capitalworks",
+  "total_open_roles": "7",
+  "ops_roles": "",
+  "hiring_trend": "~500 staff (company, Dec 2026); plans up to 1,000 in India over 3 years from early 2027; 7 public US field postings (Paxon ADP)",
+  "headcount": "~500",
+  "latest_news": "Raised $45M growth investment from RMB Capitalworks to expand in US, Middle East and India",
+  "latest_news_date": "Dec 2026",
+  "latest_news_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities",
+  "traction": "45% annual group growth for 3 years; 5 of top 10 US utilities; $100M+ billed to one utility since 2022 (company)",
+  "red_flags": "Employment compliance: Paxon unit's $415K California wage-and-hour/PAGA class settlement (preliminarily approved Oct 2026, final hearing Feb 2027); Epik unit paid $71,916 in a Jun 2025 DOJ settlement over job ads preferring H-1B workers (no admission of wrongdoing).",
+  "red_flags_sources": [
+   {
+    "label": "OpenClassActions: Paxon Energy $415K California wage & PAGA settlement (Dec 2026)",
+    "url": "https://openclassactions.com/settlements/paga/paxon-energy-infrastructure-california-wage-paga-class-action-settlement.php"
+   },
+   {
+    "label": "Settlement site: Jacobs v. Paxon Energy FAQ (Alameda Superior Court 24CV080650)",
+    "url": "https://paxonenergysettlement.com/faq"
+   },
+   {
+    "label": "American Bazaar: Epik Solutions fined $71,916 for preferring H-1B workers (Jun 2025)",
+    "url": "https://americanbazaaronline.com/2025/06/11/epik-solutions-fined-71916-for-preferring-h-1b-workers-463564"
+   }
+  ],
+  "score": "2.5",
+  "zone": "Steady",
+  "status": "new",
+  "glassdoor_rating": "2.6",
+  "glassdoor_reviews": "11",
+  "glassdoor_url": "https://www.glassdoor.com/Reviews/Paxon-Reviews-E2611448.htm",
+  "keep": "yes",
+  "is_new": true,
+  "last_checked": "Dec 28, 2026",
+  "engine": "Lock-in",
+  "distance": "10K",
+  "distance_why": "Long utility relationships (one since 2017, five of the top 10 US utilities) make it sticky, but revenue is services-heavy, figures are company-only, and better-funded field-AI players (ASI, BrightAI) chase the same buyers.",
+  "distance_sources": [
+   {
+    "label": "Savitar press release via Yahoo Finance (Dec 2026)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/savitar-enterprises-announces-us-45-140000473.html"
+   },
+   {
+    "label": "The Next Web: Savitar sells AI and field crews to utilities (Dec 2026)",
+    "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai"
+   }
+  ],
+  "hiring_locations": []
  }
 ]
